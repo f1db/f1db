@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+
+**When to use:** Page/layout work or any new component.
+
+**Do**
+- Start mobile-first; scale up with fluid grids (CSS Grid/Flex) and container queries where available.
+- Define clear breakpoints; prefer content-driven, not device-driven.
+- Use responsive images (`<picture>`, `srcset`, `sizes`), avoid layout shifts (width/height).
+
+**Don’t**
+- Don’t hide critical content on small screens; don’t hard-code heights.
+
+**Checklist**
+- [ ] Uses fluid units; [ ] Breakpoints documented; [ ] Images responsive; [ ] CLS minimized.
+
+---

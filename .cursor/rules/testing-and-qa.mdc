@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+## Rule: Testing & QA
+testing-and-qa
+**When to use:** Before merge & release.
+
+**Do**
+- Unit test critical logic; e2e key flows; a11y audits (axe) and performance budgets in CI.
+- Test with screen readers (NVDA/VoiceOver) and keyboard-only; real mobile devices.
+
+**Don’t**
+- Don’t rely solely on snapshots; don’t skip manual a11y checks.
+
+**Checklist**
+- [ ] Unit/e2e pass; [ ] Axe clean; [ ] Lighthouse budget met; [ ] Keyboard/screen reader OK.
+
+---
+

@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+
+## Rule: Alt Text & Media Accessibility
+alt-text-and-media-accessibility
+**When to use:** Any image, video, or SVG conveying information.
+
+**Do**
+- Write concise, contextual alt text (<125 chars). Use empty `alt` for decorative images.
+- Provide captions for video and transcripts for audio. Prefer `<video>` over animated GIFs.
+
+**Don’t**
+- Don’t repeat adjacent text; don’t use “image of …”.
+
+**Checklist**
+- [ ] Alt present/meaningful; [ ] Captions/transcripts; [ ] Decorative images `alt=""`.
+
+---

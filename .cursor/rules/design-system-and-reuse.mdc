@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+## Rule: Design System & Reuse
+design-system-and-reuse
+**When to use:** New components or refactors.
+
+**Do**
+- Centralize tokens (color, radius, spacing, typography); enforce variants and states.
+- Prefer composition over deep prop drilling; document usage and accessibility notes.
+
+**Don’t**
+- Don’t fork visual patterns per-page; don’t add variants without rationale.
+
+**Checklist**
+- [ ] Tokenized; [ ] Variants documented; [ ] A11y baked-in.
+
+---

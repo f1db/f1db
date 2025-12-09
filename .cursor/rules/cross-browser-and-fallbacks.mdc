@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+## Rule: Cross‑Browser & Fallbacks
+cross‑browser-and-fallbacks
+**When to use:** New APIs, CSS features, or interaction models.
+
+**Do**
+- Use feature detection (`@supports`, `in window`) and progressive enhancement.
+- Provide CSS fallbacks; ship polyfills only when needed; test on real devices.
+
+**Don’t**
+- Don’t do UA sniffing; don’t ship heavy polyfill bundles to all users.
+
+**Checklist**
+- [ ] `@supports` guards; [ ] Fallback styles; [ ] Tested on target browsers.
+
+---

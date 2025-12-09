@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+
+## Rule: Scrollytelling & Sticky Sections
+scrollytelling-and-sticky-sections
+**When to use:** Long-form narratives, feature explainers.
+
+**Do**
+- Combine progressive reveal, sticky containers, and parallax depth sparingly.
+- Keep copy legible; pin context while content updates; chunk into chapters.
+- Use Intersection Observer for triggers; throttle/`requestAnimationFrame` updates.
+
+**Don’t**
+- Don’t hijack scroll; avoid horizontal scroll on desktop without strong rationale.
+
+**Checklist**
+- [ ] Clear chapters; [ ] Sticky used for context; [ ] Smooth, performant scroll logic.
+
+---

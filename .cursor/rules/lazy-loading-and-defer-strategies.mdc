@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+## Rule: Lazy Loading & Defer Strategies
+lazy-loading-and-defer-strategies
+**When to use:** Images below the fold, offscreen modules, heavy widgets.
+
+**Do**
+- Use native `loading="lazy"` and `decode` for images; Intersection Observer for custom logic.
+- Defer hydration and import modules on interaction (e.g., modals, charts).
+
+**Don’t**
+- Don’t lazy critical-above-the-fold content; don’t defer accessibility essentials.
+
+**Checklist**
+- [ ] Critical path lean; [ ] Offscreen assets lazy; [ ] Idle tasks scheduled.
+
+---

@@ -1,0 +1,17 @@
+---
+alwaysApply: if applicable
+## Rule: E‑commerce/Product UX (if applicable)
+e‑commerce-product-ux
+**When to use:** Product detail, carts, checkout.
+
+**Do**
+- Use interactive media (360°, short video) with accessibility; progressive image enhancement.
+- Animate CTAs subtly; persist cart; show shipping/taxes early; reduce abandonment with progress indicators.
+
+**Don’t**
+- Don’t hide fees; don’t block flows with popups.
+
+**Checklist**
+- [ ] Media accessible; [ ] Clear CTA; [ ] Transparent costs.
+
+---

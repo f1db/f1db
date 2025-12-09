@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+
+## Rule: Interaction & Motion
+interaction-and-motion
+**When to use:** Animations, transitions, micro‑interactions.
+
+**Do**
+- Use subtle, purposeful motion to clarify state changes; keep durations 150–400ms.
+- Gate motion behind `prefers-reduced-motion`; provide non-animated fallbacks.
+- Use CSS for simple transitions; JavaScript for scroll-linked or complex sequences.
+
+**Don’t**
+- Don’t animate layout-heavy properties; don’t distract from primary tasks.
+
+**Checklist**
+- [ ] Motion purposeful; [ ] Reduced-motion honored; [ ] Only `transform/opacity` animated.
+
+---

@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+## Rule: Commit Hygiene & Docs
+commit-hygiene-and-docs
+**When to use:** Always.
+
+**Do**
+- Write clear, scoped commits; link issues; maintain changelogs and component docs.
+- Record decisions (ADR) for significant UX/tech tradeoffs.
+
+**Don’t**
+- Don’t squash meaningful history without reason.
+
+**Checklist**
+- [ ] Commits meaningful; [ ] Docs updated; [ ] ADRs for big decisions.
+
+---

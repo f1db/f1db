@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+
+## Rule: Content Loading & Skeletons
+content-loading-and-skeletons
+**When to use:** Data fetching, SSR/CSR hybrids.
+
+**Do**
+- Use suspense/fallback states and skeletons that mirror eventual layout to avoid CLS.
+- Preserve space for content; show optimistic updates when safe.
+
+**Don’t**
+- Don’t flash layout shifts; don’t block interactions for non-critical data.
+
+**Checklist**
+- [ ] Fallback mirrors layout; [ ] CLS avoided; [ ] Optimistic UI safe.
+
+---
+

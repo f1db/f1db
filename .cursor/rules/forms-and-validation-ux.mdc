@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+## Rule: Forms & Validation UX
+forms-and-validation-ux
+**When to use:** Any input, form, or wizard.
+
+**Do**
+- Use explicit labels, helpful placeholders, and inline, accessible error messaging.
+- Provide input types and attributes (`autocomplete`, `inputmode`) and show progress for multi-step flows.
+
+**Don’t**
+- Don’t rely on color alone; don’t block submission without clear guidance.
+
+**Checklist**
+- [ ] Labels connected; [ ] Errors announced; [ ] Keyboard-only usable.
+
+---

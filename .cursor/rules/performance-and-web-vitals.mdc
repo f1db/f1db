@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+
+## Rule: Performance & Web Vitals
+**When to use:** Any feature that loads assets or JS.
+
+**Do**
+- Minimize client JS; prefer SSR/SSG/RSC where possible. Code-split, lazy-load non-critical UI.
+- Optimize media (WebP/AVIF); use image CDNs and sizes; preconnect/preload thoughtfully.
+- Avoid expensive reflows: animate `opacity`/`transform` only.
+
+**Don’t**
+- Don’t block main thread with heavy effects; don’t ship unused polyfills.
+
+**Checklist**
+- [ ] LCP <2.5s; [ ] CLS <0.1; [ ] JS split; [ ] Images optimized; [ ] Animations GPU-friendly.
+
+---

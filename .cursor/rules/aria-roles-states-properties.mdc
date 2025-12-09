@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+
+## Rule: ARIA Roles, States, Properties
+aria-roles-states-properties
+**When to use:** Custom widgets beyond native semantics.
+
+**Do**
+- Apply correct role (`button`, `dialog`, `tablist`) and keep states (`aria-expanded`, `aria-selected`) in sync.
+- Use `aria-labelledby`/`aria-describedby` for labeling; maintain keyboard patterns per ARIA APG.
+
+**Don’t**
+- Don’t override native semantics; don’t leave ARIA out-of-sync with UI state.
+
+**Checklist**
+- [ ] Role fits pattern; [ ] States update; [ ] Keyboard interactions implemented.
+
+---

@@ -4,37 +4,37 @@
     {
       "position": 1,
       "driverId": "lando-norris",
-      "points": 357
+      "points": 423
     },
     {
       "position": 2,
-      "driverId": "oscar-piastri",
-      "points": 356
+      "driverId": "max-verstappen",
+      "points": 421
     },
     {
       "position": 3,
-      "driverId": "max-verstappen",
-      "points": 321
+      "driverId": "oscar-piastri",
+      "points": 410
     },
     {
       "position": 4,
       "driverId": "george-russell",
-      "points": 258
+      "points": 319
     },
     {
       "position": 5,
       "driverId": "charles-leclerc",
-      "points": 210
+      "points": 242
     },
     {
       "position": 6,
       "driverId": "lewis-hamilton",
-      "points": 146
+      "points": 156
     },
     {
       "position": 7,
       "driverId": "kimi-antonelli",
-      "points": 97
+      "points": 150
     },
     {
       "position": 8,
@@ -43,53 +43,53 @@
     },
     {
       "position": 9,
-      "driverId": "nico-hulkenberg",
-      "points": 41
+      "driverId": "carlos-sainz-jr",
+      "points": 64
     },
     {
       "position": 10,
-      "driverId": "isack-hadjar",
-      "points": 39
+      "driverId": "fernando-alonso",
+      "points": 56
     },
     {
       "position": 11,
-      "driverId": "carlos-sainz-jr",
-      "points": 38
+      "driverId": "nico-hulkenberg",
+      "points": 51
     },
     {
       "position": 12,
-      "driverId": "fernando-alonso",
-      "points": 37
+      "driverId": "isack-hadjar",
+      "points": 51
     },
     {
       "position": 13,
       "driverId": "oliver-bearman",
-      "points": 32
+      "points": 41
     },
     {
       "position": 14,
-      "driverId": "lance-stroll",
-      "points": 32
+      "driverId": "liam-lawson",
+      "points": 38
     },
     {
       "position": 15,
-      "driverId": "liam-lawson",
-      "points": 30
+      "driverId": "esteban-ocon",
+      "points": 38
     },
     {
       "position": 16,
-      "driverId": "esteban-ocon",
-      "points": 30
+      "driverId": "lance-stroll",
+      "points": 33
     },
     {
       "position": 17,
       "driverId": "yuki-tsunoda",
-      "points": 28
+      "points": 33
     },
     {
       "position": 18,
       "driverId": "pierre-gasly",
-      "points": 20
+      "points": 22
     },
     {
       "position": 19,
@@ -107,151 +107,66 @@
       "position": 1,
       "constructorId": "mclaren",
       "engineManufacturerId": "mercedes",
-      "points": 713
+      "points": 833
     },
     {
       "position": 2,
-      "constructorId": "ferrari",
-      "engineManufacturerId": "ferrari",
-      "points": 356
+      "constructorId": "mercedes",
+      "engineManufacturerId": "mercedes",
+      "points": 469
     },
     {
       "position": 3,
-      "constructorId": "mercedes",
-      "engineManufacturerId": "mercedes",
-      "points": 355
+      "constructorId": "red-bull",
+      "engineManufacturerId": "honda-rbpt",
+      "points": 451
     },
     {
       "position": 4,
-      "constructorId": "red-bull",
-      "engineManufacturerId": "honda-rbpt",
-      "points": 346
+      "constructorId": "ferrari",
+      "engineManufacturerId": "ferrari",
+      "points": 398
     },
     {
       "position": 5,
       "constructorId": "williams",
       "engineManufacturerId": "mercedes",
-      "points": 111
+      "points": 137
     },
     {
       "position": 6,
       "constructorId": "racing-bulls",
       "engineManufacturerId": "honda-rbpt",
-      "points": 72
+      "points": 92
     },
     {
       "position": 7,
       "constructorId": "aston-martin",
       "engineManufacturerId": "mercedes",
-      "points": 69
+      "points": 89
     },
     {
       "position": 8,
       "constructorId": "haas",
       "engineManufacturerId": "ferrari",
-      "points": 62
+      "points": 79
     },
     {
       "position": 9,
       "constructorId": "kick-sauber",
       "engineManufacturerId": "ferrari",
-      "points": 60
+      "points": 70
     },
     {
       "position": 10,
       "constructorId": "alpine",
       "engineManufacturerId": "renault",
-      "points": 20
+      "points": 22
     }
   ],
-  "totalRaces": 20,
+  "totalRaces": 24,
   "uniqueDrivers": 21,
   "recentRaces": [
-    {
-      "raceName": "italy",
-      "date": "2025-09-07",
-      "circuitId": "monza",
-      "winner": {
-        "position": 1,
-        "driverNumber": 1,
-        "driverId": "max-verstappen",
-        "constructorId": "red-bull",
-        "engineManufacturerId": "honda-rbpt",
-        "tyreManufacturerId": "pirelli",
-        "laps": 53,
-        "time": "1:13:24.325",
-        "timePenalty": null,
-        "gap": null,
-        "interval": null,
-        "reasonRetired": null,
-        "points": 25,
-        "gridPosition": 1
-      }
-    },
-    {
-      "raceName": "azerbaijan",
-      "date": "2025-09-21",
-      "circuitId": "baku",
-      "winner": {
-        "position": 1,
-        "driverNumber": 1,
-        "driverId": "max-verstappen",
-        "constructorId": "red-bull",
-        "engineManufacturerId": "honda-rbpt",
-        "tyreManufacturerId": "pirelli",
-        "laps": 51,
-        "time": "1:33:26.408",
-        "timePenalty": null,
-        "gap": null,
-        "interval": null,
-        "reasonRetired": null,
-        "points": 25,
-        "gridPosition": 1,
-        "grandSlam": true
-      }
-    },
-    {
-      "raceName": "singapore",
-      "date": "2025-10-05",
-      "circuitId": "marina-bay",
-      "winner": {
-        "position": 1,
-        "driverNumber": 63,
-        "driverId": "george-russell",
-        "constructorId": "mercedes",
-        "engineManufacturerId": "mercedes",
-        "tyreManufacturerId": "pirelli",
-        "laps": 62,
-        "time": "1:40:22.367",
-        "timePenalty": null,
-        "gap": null,
-        "interval": null,
-        "reasonRetired": null,
-        "points": 25,
-        "gridPosition": 1
-      }
-    },
-    {
-      "raceName": "united-states",
-      "date": "2025-10-19",
-      "circuitId": "austin",
-      "winner": {
-        "position": 1,
-        "driverNumber": 1,
-        "driverId": "max-verstappen",
-        "constructorId": "red-bull",
-        "engineManufacturerId": "honda-rbpt",
-        "tyreManufacturerId": "pirelli",
-        "laps": 56,
-        "time": "1:34:00.161",
-        "timePenalty": null,
-        "gap": null,
-        "interval": null,
-        "reasonRetired": null,
-        "points": 25,
-        "gridPosition": 1
-      }
-    },
     {
       "raceName": "mexico",
       "date": "2025-10-26",
@@ -272,15 +187,99 @@
         "points": 25,
         "gridPosition": 1
       }
+    },
+    {
+      "raceName": "sao-paulo",
+      "date": "2025-11-09",
+      "circuitId": "interlagos",
+      "winner": {
+        "position": 1,
+        "driverNumber": 4,
+        "driverId": "lando-norris",
+        "constructorId": "mclaren",
+        "engineManufacturerId": "mercedes",
+        "tyreManufacturerId": "pirelli",
+        "laps": 71,
+        "time": "1:32:01.596",
+        "timePenalty": null,
+        "gap": null,
+        "interval": null,
+        "reasonRetired": null,
+        "points": 25,
+        "gridPosition": 1
+      }
+    },
+    {
+      "raceName": "las-vegas",
+      "date": "2025-11-22",
+      "circuitId": "las-vegas",
+      "winner": {
+        "position": 1,
+        "driverNumber": 1,
+        "driverId": "max-verstappen",
+        "constructorId": "red-bull",
+        "engineManufacturerId": "honda-rbpt",
+        "tyreManufacturerId": "pirelli",
+        "laps": 50,
+        "time": "1:21:08.429",
+        "timePenalty": null,
+        "gap": null,
+        "interval": null,
+        "reasonRetired": null,
+        "points": 25,
+        "gridPosition": 2
+      }
+    },
+    {
+      "raceName": "qatar",
+      "date": "2025-11-30",
+      "circuitId": "lusail",
+      "winner": {
+        "position": 1,
+        "driverNumber": 1,
+        "driverId": "max-verstappen",
+        "constructorId": "red-bull",
+        "engineManufacturerId": "honda-rbpt",
+        "tyreManufacturerId": "pirelli",
+        "laps": 57,
+        "time": "1:24:38.241",
+        "timePenalty": null,
+        "gap": null,
+        "interval": null,
+        "reasonRetired": null,
+        "points": 25,
+        "gridPosition": 3
+      }
+    },
+    {
+      "raceName": "abu-dhabi",
+      "date": "2025-12-07",
+      "circuitId": "yas-marina",
+      "winner": {
+        "position": 1,
+        "driverNumber": 1,
+        "driverId": "max-verstappen",
+        "constructorId": "red-bull",
+        "engineManufacturerId": "honda-rbpt",
+        "tyreManufacturerId": "pirelli",
+        "laps": 58,
+        "time": "1:26:07.469",
+        "timePenalty": null,
+        "gap": null,
+        "interval": null,
+        "reasonRetired": null,
+        "points": 25,
+        "gridPosition": 1
+      }
     }
   ],
   "podiumStats": [
     {
       "driverId": "lando-norris",
-      "1st": 6,
+      "1st": 7,
       "2nd": 8,
-      "3rd": 2,
-      "total": 16,
+      "3rd": 3,
+      "total": 18,
       "podiums": [
         {
           "position": 1,
@@ -361,15 +360,25 @@
           "position": 1,
           "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
           "circuit": "Hermanos Rodr\u00edguez"
+        },
+        {
+          "position": 1,
+          "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+          "circuit": "Jos\u00e9 Carlos Pace"
+        },
+        {
+          "position": 3,
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
         }
       ]
     },
     {
       "driverId": "oscar-piastri",
       "1st": 7,
-      "2nd": 3,
+      "2nd": 5,
       "3rd": 4,
-      "total": 14,
+      "total": 16,
       "podiums": [
         {
           "position": 1,
@@ -440,15 +449,25 @@
           "position": 3,
           "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
           "circuit": "Monza"
+        },
+        {
+          "position": 2,
+          "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+          "circuit": "Lusail"
+        },
+        {
+          "position": 2,
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
         }
       ]
     },
     {
       "driverId": "max-verstappen",
-      "1st": 5,
+      "1st": 8,
       "2nd": 5,
-      "3rd": 1,
-      "total": 11,
+      "3rd": 2,
+      "total": 15,
       "podiums": [
         {
           "position": 2,
@@ -504,15 +523,35 @@
           "position": 3,
           "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
           "circuit": "Hermanos Rodr\u00edguez"
+        },
+        {
+          "position": 3,
+          "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+          "circuit": "Jos\u00e9 Carlos Pace"
+        },
+        {
+          "position": 1,
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
+        },
+        {
+          "position": 1,
+          "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+          "circuit": "Lusail"
+        },
+        {
+          "position": 1,
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
         }
       ]
     },
     {
       "driverId": "george-russell",
       "1st": 2,
-      "2nd": 2,
+      "2nd": 3,
       "3rd": 4,
-      "total": 8,
+      "total": 9,
       "podiums": [
         {
           "position": 3,
@@ -553,6 +592,11 @@
           "position": 1,
           "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
           "circuit": "Marina Bay"
+        },
+        {
+          "position": 2,
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
         }
       ]
     },
@@ -603,14 +647,43 @@
     {
       "driverId": "kimi-antonelli",
       "1st": 0,
-      "2nd": 0,
-      "3rd": 1,
-      "total": 1,
+      "2nd": 1,
+      "3rd": 2,
+      "total": 3,
       "podiums": [
         {
           "position": 3,
           "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
           "circuit": "Gilles Villeneuve"
+        },
+        {
+          "position": 2,
+          "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+          "circuit": "Jos\u00e9 Carlos Pace"
+        },
+        {
+          "position": 3,
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
+        }
+      ]
+    },
+    {
+      "driverId": "carlos-sainz-jr",
+      "1st": 0,
+      "2nd": 0,
+      "3rd": 2,
+      "total": 2,
+      "podiums": [
+        {
+          "position": 3,
+          "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+          "circuit": "Baku"
+        },
+        {
+          "position": 3,
+          "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+          "circuit": "Lusail"
         }
       ]
     },
@@ -641,20 +714,6 @@
           "circuit": "Zandvoort"
         }
       ]
-    },
-    {
-      "driverId": "carlos-sainz-jr",
-      "1st": 0,
-      "2nd": 0,
-      "3rd": 1,
-      "total": 1,
-      "podiums": [
-        {
-          "position": 3,
-          "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
-          "circuit": "Baku"
-        }
-      ]
     }
   ],
   "dnfStats": [
@@ -681,6 +740,32 @@
         {
           "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
           "circuit": "Hermanos Rodr\u00edguez"
+        }
+      ]
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "count": 5,
+      "races": [
+        {
+          "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+          "circuit": "Melbourne"
+        },
+        {
+          "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+          "circuit": "Miami"
+        },
+        {
+          "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+          "circuit": "Silverstone"
+        },
+        {
+          "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+          "circuit": "Jos\u00e9 Carlos Pace"
+        },
+        {
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
         }
       ]
     },
@@ -733,20 +818,24 @@
       ]
     },
     {
-      "driverId": "gabriel-bortoleto",
-      "count": 3,
+      "driverId": "alexander-albon",
+      "count": 4,
       "races": [
         {
-          "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
-          "circuit": "Melbourne"
+          "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+          "circuit": "Catalunya"
         },
         {
-          "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
-          "circuit": "Miami"
+          "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+          "circuit": "Gilles Villeneuve"
         },
         {
-          "race": "Formula 1 Qatar Airways British Grand Prix 2025",
-          "circuit": "Silverstone"
+          "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+          "circuit": "Red Bull Ring"
+        },
+        {
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
         }
       ]
     },
@@ -769,20 +858,20 @@
       ]
     },
     {
-      "driverId": "alexander-albon",
+      "driverId": "oliver-bearman",
       "count": 3,
       "races": [
         {
-          "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
-          "circuit": "Catalunya"
+          "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+          "circuit": "Miami"
         },
         {
-          "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
-          "circuit": "Gilles Villeneuve"
+          "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+          "circuit": "Hungaroring"
         },
         {
-          "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
-          "circuit": "Red Bull Ring"
+          "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+          "circuit": "Lusail"
         }
       ]
     },
@@ -827,23 +916,31 @@
           "circuit": "Monaco"
         }
       ]
-    },
-    {
-      "driverId": "oliver-bearman",
-      "count": 2,
-      "races": [
-        {
-          "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
-          "circuit": "Miami"
-        },
-        {
-          "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
-          "circuit": "Hungaroring"
-        }
-      ]
     }
   ],
   "timePenaltyStats": [
+    {
+      "driverId": "oliver-bearman",
+      "count": 3,
+      "totalSeconds": 30.0,
+      "penalties": [
+        {
+          "amount": "10.000",
+          "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+          "circuit": "Catalunya"
+        },
+        {
+          "amount": "10.000",
+          "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+          "circuit": "Monza"
+        },
+        {
+          "amount": "10.000",
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
+        }
+      ]
+    },
     {
       "driverId": "liam-lawson",
       "count": 2,
@@ -862,26 +959,9 @@
       ]
     },
     {
-      "driverId": "oliver-bearman",
-      "count": 2,
-      "totalSeconds": 20.0,
-      "penalties": [
-        {
-          "amount": "10.000",
-          "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
-          "circuit": "Catalunya"
-        },
-        {
-          "amount": "10.000",
-          "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
-          "circuit": "Monza"
-        }
-      ]
-    },
-    {
       "driverId": "kimi-antonelli",
-      "count": 2,
-      "totalSeconds": 20.0,
+      "count": 3,
+      "totalSeconds": 25.0,
       "penalties": [
         {
           "amount": "15.000",
@@ -892,6 +972,11 @@
           "amount": "5.000",
           "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
           "circuit": "Monza"
+        },
+        {
+          "amount": "5.000",
+          "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+          "circuit": "Las Vegas"
         }
       ]
     },
@@ -913,6 +998,40 @@
       ]
     },
     {
+      "driverId": "pierre-gasly",
+      "count": 2,
+      "totalSeconds": 15.0,
+      "penalties": [
+        {
+          "amount": "10.000",
+          "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+          "circuit": "Hungaroring"
+        },
+        {
+          "amount": "5.000",
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
+        }
+      ]
+    },
+    {
+      "driverId": "alexander-albon",
+      "count": 2,
+      "totalSeconds": 15.0,
+      "penalties": [
+        {
+          "amount": "10.000",
+          "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+          "circuit": "Baku"
+        },
+        {
+          "amount": "5.000",
+          "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+          "circuit": "Yas Marina"
+        }
+      ]
+    },
+    {
       "driverId": "max-verstappen",
       "count": 1,
       "totalSeconds": 10.0,
@@ -925,26 +1044,14 @@
       ]
     },
     {
-      "driverId": "pierre-gasly",
+      "driverId": "lewis-hamilton",
       "count": 1,
       "totalSeconds": 10.0,
       "penalties": [
         {
           "amount": "10.000",
-          "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
-          "circuit": "Hungaroring"
-        }
-      ]
-    },
-    {
-      "driverId": "alexander-albon",
-      "count": 1,
-      "totalSeconds": 10.0,
-      "penalties": [
-        {
-          "amount": "10.000",
-          "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
-          "circuit": "Baku"
+          "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
+          "circuit": "Marina Bay"
         }
       ]
     },
@@ -969,18 +1076,6 @@
           "amount": "5.000",
           "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
           "circuit": "Gilles Villeneuve"
-        }
-      ]
-    },
-    {
-      "driverId": "franco-colapinto",
-      "count": 1,
-      "totalSeconds": 5.0,
-      "penalties": [
-        {
-          "amount": "5.000",
-          "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
-          "circuit": "Red Bull Ring"
         }
       ]
     }
@@ -1063,6 +1158,18 @@
           "amount": "5 places",
           "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
           "circuit": "Monza"
+        }
+      ]
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "count": 1,
+      "totalPlaces": 5,
+      "penalties": [
+        {
+          "amount": "5 places",
+          "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+          "circuit": "Lusail"
         }
       ]
     },

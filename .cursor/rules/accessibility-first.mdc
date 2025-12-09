@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+
+**When to use:** Any time you ship UI (components, pages, forms).
+
+**Do**
+- Use semantic HTML and proper heading hierarchy. Ensure keyboard access to all interactive elements.
+- Respect prefers-reduced-motion; provide focus styles; meet contrast ratios (4.5:1 body, 3:1 large).
+- Provide labels, `aria-*` only when native semantics aren’t enough; connect labels via `for`/`id` or `aria-labelledby`.
+- Announce dynamic changes with `aria-live` regions when appropriate.
+
+**Don’t**
+- Don’t replace native elements (e.g., `<button>`) with divs. Don’t add redundant roles to native elements.
+
+**Checklist**
+- [ ] Tab order logical; [ ] Focus visible; [ ] Forms labeled; [ ] Alt text meaningful; [ ] Motion-safe.
+
+---

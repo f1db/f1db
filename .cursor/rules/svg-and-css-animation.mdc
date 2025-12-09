@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+
+## Rule: SVG & CSS Animation
+svg-and-css-animation
+**When to use:** Icons, illustrations, line-draw effects.
+
+**Do**
+- Prefer inline SVG for styling/ARIA. Animate strokes (`stroke-dasharray/offset`) and transforms.
+- Set `transform-origin` and use CSS keyframes/transitions; keep shapes simple; minify SVG.
+- Prevent FOUSVG by preserving `width/height` and styling after CSS loads.
+
+**Don’t**
+- Don’t rely on filters that tank performance; avoid animating complex paths continuously.
+
+**Checklist**
+- [ ] Inline where interactive; [ ] Accessible labels; [ ] Optimized paths; [ ] No FOUSVG.
+
+---

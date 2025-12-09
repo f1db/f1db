@@ -1,0 +1,18 @@
+---
+alwaysApply: true
+## Rule: Navigation & IA Consistency
+navigation-and-ia-consistency
+**When to use:** Global nav, sidebars, breadcrumbs.
+
+**Do**
+- Keep structure consistent across pages; provide multiple discovery paths (search, sitemap).
+- Use breadcrumb schemas where helpful; highlight current location/accessibility names.
+
+**Don’t**
+- Don’t change nav between pages arbitrarily; don’t bury key tasks.
+
+**Checklist**
+- [ ] Consistent nav; [ ] Landmarks (`<nav>`, `main`, `aside`); [ ] Current indicators.
+
+---
+
