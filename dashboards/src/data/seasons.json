@@ -1,0 +1,2654 @@
+{
+  "latestSeason": 2026,
+  "availableSeasons": [
+    2026,
+    2025
+  ],
+  "seasons": {
+    "2025": {
+      "season": 2025,
+      "isComplete": true,
+      "totalRounds": 24,
+      "lastRace": {
+        "round": 24,
+        "grandPrixId": "abu-dhabi",
+        "name": "Abu Dhabi Grand Prix",
+        "date": "2025-12-07"
+      },
+      "driverStandings": [
+        {
+          "position": 1,
+          "driverId": "lando-norris",
+          "points": 423
+        },
+        {
+          "position": 2,
+          "driverId": "max-verstappen",
+          "points": 421
+        },
+        {
+          "position": 3,
+          "driverId": "oscar-piastri",
+          "points": 410
+        },
+        {
+          "position": 4,
+          "driverId": "george-russell",
+          "points": 319
+        },
+        {
+          "position": 5,
+          "driverId": "charles-leclerc",
+          "points": 242
+        },
+        {
+          "position": 6,
+          "driverId": "lewis-hamilton",
+          "points": 156
+        },
+        {
+          "position": 7,
+          "driverId": "kimi-antonelli",
+          "points": 150
+        },
+        {
+          "position": 8,
+          "driverId": "alexander-albon",
+          "points": 73
+        },
+        {
+          "position": 9,
+          "driverId": "carlos-sainz-jr",
+          "points": 64
+        },
+        {
+          "position": 10,
+          "driverId": "fernando-alonso",
+          "points": 56
+        },
+        {
+          "position": 11,
+          "driverId": "nico-hulkenberg",
+          "points": 51
+        },
+        {
+          "position": 12,
+          "driverId": "isack-hadjar",
+          "points": 51
+        },
+        {
+          "position": 13,
+          "driverId": "oliver-bearman",
+          "points": 41
+        },
+        {
+          "position": 14,
+          "driverId": "liam-lawson",
+          "points": 38
+        },
+        {
+          "position": 15,
+          "driverId": "esteban-ocon",
+          "points": 38
+        },
+        {
+          "position": 16,
+          "driverId": "lance-stroll",
+          "points": 33
+        },
+        {
+          "position": 17,
+          "driverId": "yuki-tsunoda",
+          "points": 33
+        },
+        {
+          "position": 18,
+          "driverId": "pierre-gasly",
+          "points": 22
+        },
+        {
+          "position": 19,
+          "driverId": "gabriel-bortoleto",
+          "points": 19
+        },
+        {
+          "position": 20,
+          "driverId": "franco-colapinto",
+          "points": 0
+        },
+        {
+          "position": 21,
+          "driverId": "jack-doohan",
+          "points": 0
+        }
+      ],
+      "constructorStandings": [
+        {
+          "position": 1,
+          "constructorId": "mclaren",
+          "engineManufacturerId": "mercedes",
+          "points": 833
+        },
+        {
+          "position": 2,
+          "constructorId": "mercedes",
+          "engineManufacturerId": "mercedes",
+          "points": 469
+        },
+        {
+          "position": 3,
+          "constructorId": "red-bull",
+          "engineManufacturerId": "honda-rbpt",
+          "points": 451
+        },
+        {
+          "position": 4,
+          "constructorId": "ferrari",
+          "engineManufacturerId": "ferrari",
+          "points": 398
+        },
+        {
+          "position": 5,
+          "constructorId": "williams",
+          "engineManufacturerId": "mercedes",
+          "points": 137
+        },
+        {
+          "position": 6,
+          "constructorId": "racing-bulls",
+          "engineManufacturerId": "honda-rbpt",
+          "points": 92
+        },
+        {
+          "position": 7,
+          "constructorId": "aston-martin",
+          "engineManufacturerId": "mercedes",
+          "points": 89
+        },
+        {
+          "position": 8,
+          "constructorId": "haas",
+          "engineManufacturerId": "ferrari",
+          "points": 79
+        },
+        {
+          "position": 9,
+          "constructorId": "kick-sauber",
+          "engineManufacturerId": "ferrari",
+          "points": 70
+        },
+        {
+          "position": 10,
+          "constructorId": "alpine",
+          "engineManufacturerId": "renault",
+          "points": 22
+        }
+      ],
+      "totalRaces": 24,
+      "uniqueDrivers": 21,
+      "recentRaces": [
+        {
+          "raceName": "mexico",
+          "date": "2025-10-26",
+          "circuitId": "mexico-city",
+          "winner": {
+            "position": 1,
+            "driverNumber": 4,
+            "driverId": "lando-norris",
+            "constructorId": "mclaren",
+            "engineManufacturerId": "mercedes",
+            "tyreManufacturerId": "pirelli",
+            "laps": 71,
+            "time": "1:37:58.574",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        },
+        {
+          "raceName": "sao-paulo",
+          "date": "2025-11-09",
+          "circuitId": "interlagos",
+          "winner": {
+            "position": 1,
+            "driverNumber": 4,
+            "driverId": "lando-norris",
+            "constructorId": "mclaren",
+            "engineManufacturerId": "mercedes",
+            "tyreManufacturerId": "pirelli",
+            "laps": 71,
+            "time": "1:32:01.596",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        },
+        {
+          "raceName": "las-vegas",
+          "date": "2025-11-23",
+          "circuitId": "las-vegas",
+          "winner": {
+            "position": 1,
+            "driverNumber": 1,
+            "driverId": "max-verstappen",
+            "constructorId": "red-bull",
+            "engineManufacturerId": "honda-rbpt",
+            "tyreManufacturerId": "pirelli",
+            "laps": 50,
+            "time": "1:21:08.429",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 2
+          }
+        },
+        {
+          "raceName": "qatar",
+          "date": "2025-11-30",
+          "circuitId": "lusail",
+          "winner": {
+            "position": 1,
+            "driverNumber": 1,
+            "driverId": "max-verstappen",
+            "constructorId": "red-bull",
+            "engineManufacturerId": "honda-rbpt",
+            "tyreManufacturerId": "pirelli",
+            "laps": 57,
+            "time": "1:24:38.241",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 3
+          }
+        },
+        {
+          "raceName": "abu-dhabi",
+          "date": "2025-12-07",
+          "circuitId": "yas-marina",
+          "winner": {
+            "position": 1,
+            "driverNumber": 1,
+            "driverId": "max-verstappen",
+            "constructorId": "red-bull",
+            "engineManufacturerId": "honda-rbpt",
+            "tyreManufacturerId": "pirelli",
+            "laps": 58,
+            "time": "1:26:07.469",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        }
+      ],
+      "podiumStats": [
+        {
+          "driverId": "lando-norris",
+          "1st": 7,
+          "2nd": 8,
+          "3rd": 3,
+          "total": 18,
+          "podiums": [
+            {
+              "position": 1,
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2025",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Lenovo Japanese Grand Prix 2025",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 AWS Gran Premio del Made in Italy e dell'Emilia Romagna 2025",
+              "circuit": "Enzo e Dino Ferrari"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2025",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2025",
+              "circuit": "Americas"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "oscar-piastri",
+          "1st": 7,
+          "2nd": 5,
+          "3rd": 4,
+          "total": 16,
+          "podiums": [
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2025",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Lenovo Japanese Grand Prix 2025",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 stc Saudi Arabian Grand Prix 2025",
+              "circuit": "Jeddah"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 AWS Gran Premio del Made in Italy e dell'Emilia Romagna 2025",
+              "circuit": "Enzo e Dino Ferrari"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2025",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2025",
+              "circuit": "Zandvoort"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+              "circuit": "Lusail"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "max-verstappen",
+          "1st": 8,
+          "2nd": 5,
+          "3rd": 2,
+          "total": 15,
+          "podiums": [
+            {
+              "position": 2,
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Lenovo Japanese Grand Prix 2025",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 stc Saudi Arabian Grand Prix 2025",
+              "circuit": "Jeddah"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 AWS Gran Premio del Made in Italy e dell'Emilia Romagna 2025",
+              "circuit": "Enzo e Dino Ferrari"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2025",
+              "circuit": "Zandvoort"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+              "circuit": "Baku"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2025",
+              "circuit": "Americas"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+              "circuit": "Lusail"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "george-russell",
+          "1st": 2,
+          "2nd": 3,
+          "3rd": 4,
+          "total": 9,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2025",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+              "circuit": "Baku"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "charles-leclerc",
+          "1st": 0,
+          "2nd": 2,
+          "3rd": 5,
+          "total": 7,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 stc Saudi Arabian Grand Prix 2025",
+              "circuit": "Jeddah"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2025",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2025",
+              "circuit": "Americas"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "1st": 0,
+          "2nd": 1,
+          "3rd": 2,
+          "total": 3,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "1st": 0,
+          "2nd": 0,
+          "3rd": 2,
+          "total": 2,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+              "circuit": "Baku"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "1st": 0,
+          "2nd": 0,
+          "3rd": 1,
+          "total": 1,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "isack-hadjar",
+          "1st": 0,
+          "2nd": 0,
+          "3rd": 1,
+          "total": 1,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2025",
+              "circuit": "Zandvoort"
+            }
+          ]
+        }
+      ],
+      "dnfStats": [
+        {
+          "driverId": "liam-lawson",
+          "count": 5,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "gabriel-bortoleto",
+          "count": 5,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2025",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "fernando-alonso",
+          "count": 5,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Heineken Chinese Grand Prix 2025",
+              "circuit": "Shanghai"
+            },
+            {
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "count": 4,
+          "races": [
+            {
+              "race": "Formula 1 AWS Gran Premio del Made in Italy e dell'Emilia Romagna 2025",
+              "circuit": "Enzo e Dino Ferrari"
+            },
+            {
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "alexander-albon",
+          "count": 4,
+          "races": [
+            {
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Austrian Grand Prix 2025",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2025",
+              "circuit": "Americas"
+            }
+          ]
+        },
+        {
+          "driverId": "oliver-bearman",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            },
+            {
+              "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+              "circuit": "Hungaroring"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "jack-doohan",
+          "count": 2,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            }
+          ]
+        },
+        {
+          "driverId": "isack-hadjar",
+          "count": 2,
+          "races": [
+            {
+              "race": "Formula 1 Louis Vuitton Australian Grand Prix 2025",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "pierre-gasly",
+          "count": 2,
+          "races": [
+            {
+              "race": "Formula 1 stc Saudi Arabian Grand Prix 2025",
+              "circuit": "Jeddah"
+            },
+            {
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            }
+          ]
+        }
+      ],
+      "timePenaltyStats": [
+        {
+          "driverId": "oliver-bearman",
+          "count": 3,
+          "totalSeconds": 30.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "liam-lawson",
+          "count": 2,
+          "totalSeconds": 25.0,
+          "penalties": [
+            {
+              "amount": "15.000",
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 stc Saudi Arabian Grand Prix 2025",
+              "circuit": "Jeddah"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "count": 3,
+          "totalSeconds": 25.0,
+          "penalties": [
+            {
+              "amount": "15.000",
+              "race": "Formula 1 Heineken Dutch Grand Prix 2025",
+              "circuit": "Zandvoort"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2025",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "jack-doohan",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Heineken Chinese Grand Prix 2025",
+              "circuit": "Shanghai"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            }
+          ]
+        },
+        {
+          "driverId": "pierre-gasly",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Lenovo Hungarian Grand Prix 2025",
+              "circuit": "Hungaroring"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "alexander-albon",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2025",
+              "circuit": "Baku"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2025",
+              "circuit": "Yas Marina"
+            }
+          ]
+        },
+        {
+          "driverId": "max-verstappen",
+          "count": 1,
+          "totalSeconds": 10.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Aramco Gran Premio de Espa\u00f1a 2025",
+              "circuit": "Catalunya"
+            }
+          ]
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "count": 1,
+          "totalSeconds": 10.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2025",
+              "circuit": "Marina Bay"
+            }
+          ]
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "count": 1,
+          "totalSeconds": 5.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2025",
+              "circuit": "Miami"
+            }
+          ]
+        },
+        {
+          "driverId": "lando-norris",
+          "count": 1,
+          "totalSeconds": 5.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            }
+          ]
+        }
+      ],
+      "gridPenaltyStats": [
+        {
+          "driverId": "oliver-bearman",
+          "count": 2,
+          "totalPlaces": 20,
+          "penalties": [
+            {
+              "amount": "10 places",
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "10 places",
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "count": 1,
+          "totalPlaces": 10,
+          "penalties": [
+            {
+              "amount": "10 places",
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            }
+          ]
+        },
+        {
+          "driverId": "lance-stroll",
+          "count": 2,
+          "totalPlaces": 9,
+          "penalties": [
+            {
+              "amount": "4 places",
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2025",
+              "circuit": "Americas"
+            }
+          ]
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "count": 2,
+          "totalPlaces": 8,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 Lenovo Japanese Grand Prix 2025",
+              "circuit": "Suzuka"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2025",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "count": 2,
+          "totalPlaces": 8,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 TAG Heuer Grand Prix de Monaco 2025",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2025",
+              "circuit": "Monza"
+            }
+          ]
+        },
+        {
+          "driverId": "gabriel-bortoleto",
+          "count": 1,
+          "totalPlaces": 5,
+          "penalties": [
+            {
+              "amount": "5 places",
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2025",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "count": 2,
+          "totalPlaces": 4,
+          "penalties": [
+            {
+              "amount": "1 places",
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            },
+            {
+              "amount": "3 places",
+              "race": "Formula 1 Qatar Airways British Grand Prix 2025",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "isack-hadjar",
+          "count": 1,
+          "totalPlaces": 3,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 Pirelli Grand Prix du Canada 2025",
+              "circuit": "Gilles Villeneuve"
+            }
+          ]
+        },
+        {
+          "driverId": "george-russell",
+          "count": 1,
+          "totalPlaces": 1,
+          "penalties": [
+            {
+              "amount": "1 places",
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix 2025",
+              "circuit": "Bahrain"
+            }
+          ]
+        },
+        {
+          "driverId": "franco-colapinto",
+          "count": 1,
+          "totalPlaces": 1,
+          "penalties": [
+            {
+              "amount": "1 places",
+              "race": "Formula 1 AWS Gran Premio del Made in Italy e dell'Emilia Romagna 2025",
+              "circuit": "Enzo e Dino Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    "2026": {
+      "season": 2026,
+      "isComplete": false,
+      "totalRounds": 23,
+      "lastRace": {
+        "round": 22,
+        "grandPrixId": "qatar",
+        "name": "Qatar Grand Prix",
+        "date": "2026-11-29"
+      },
+      "driverStandings": [
+        {
+          "position": 1,
+          "driverId": "kimi-antonelli",
+          "points": 427
+        },
+        {
+          "position": 2,
+          "driverId": "max-verstappen",
+          "points": 316
+        },
+        {
+          "position": 3,
+          "driverId": "george-russell",
+          "points": 282
+        },
+        {
+          "position": 4,
+          "driverId": "lewis-hamilton",
+          "points": 275
+        },
+        {
+          "position": 5,
+          "driverId": "lando-norris",
+          "points": 274
+        },
+        {
+          "position": 6,
+          "driverId": "charles-leclerc",
+          "points": 256
+        },
+        {
+          "position": 7,
+          "driverId": "oscar-piastri",
+          "points": 182
+        },
+        {
+          "position": 8,
+          "driverId": "isack-hadjar",
+          "points": 126
+        },
+        {
+          "position": 9,
+          "driverId": "liam-lawson",
+          "points": 91
+        },
+        {
+          "position": 10,
+          "driverId": "pierre-gasly",
+          "points": 52
+        },
+        {
+          "position": 11,
+          "driverId": "arvid-lindblad",
+          "points": 38
+        },
+        {
+          "position": 12,
+          "driverId": "franco-colapinto",
+          "points": 35
+        },
+        {
+          "position": 13,
+          "driverId": "oliver-bearman",
+          "points": 23
+        },
+        {
+          "position": 14,
+          "driverId": "gabriel-bortoleto",
+          "points": 15
+        },
+        {
+          "position": 15,
+          "driverId": "nico-hulkenberg",
+          "points": 14
+        },
+        {
+          "position": 16,
+          "driverId": "carlos-sainz-jr",
+          "points": 11
+        },
+        {
+          "position": 17,
+          "driverId": "esteban-ocon",
+          "points": 7
+        },
+        {
+          "position": 18,
+          "driverId": "fernando-alonso",
+          "points": 7
+        },
+        {
+          "position": 19,
+          "driverId": "alexander-albon",
+          "points": 5
+        },
+        {
+          "position": 20,
+          "driverId": "yuki-tsunoda",
+          "points": 1
+        },
+        {
+          "position": 21,
+          "driverId": "ryo-hirakawa",
+          "points": 1
+        },
+        {
+          "position": 22,
+          "driverId": "lance-stroll",
+          "points": 0
+        },
+        {
+          "position": 23,
+          "driverId": "valtteri-bottas",
+          "points": 0
+        },
+        {
+          "position": 24,
+          "driverId": "sergio-perez",
+          "points": 0
+        },
+        {
+          "position": 25,
+          "driverId": "rafael-camara",
+          "points": 0
+        }
+      ],
+      "constructorStandings": [
+        {
+          "position": 1,
+          "constructorId": "mercedes",
+          "engineManufacturerId": "mercedes",
+          "points": 709
+        },
+        {
+          "position": 2,
+          "constructorId": "ferrari",
+          "engineManufacturerId": "ferrari",
+          "points": 531
+        },
+        {
+          "position": 3,
+          "constructorId": "red-bull",
+          "engineManufacturerId": "red-bull-ford",
+          "points": 456
+        },
+        {
+          "position": 4,
+          "constructorId": "mclaren",
+          "engineManufacturerId": "mercedes",
+          "points": 456
+        },
+        {
+          "position": 5,
+          "constructorId": "racing-bulls",
+          "engineManufacturerId": "red-bull-ford",
+          "points": 116
+        },
+        {
+          "position": 6,
+          "constructorId": "alpine",
+          "engineManufacturerId": "mercedes",
+          "points": 87
+        },
+        {
+          "position": 7,
+          "constructorId": "haas",
+          "engineManufacturerId": "ferrari",
+          "points": 31
+        },
+        {
+          "position": 8,
+          "constructorId": "audi",
+          "engineManufacturerId": "audi",
+          "points": 29
+        },
+        {
+          "position": 9,
+          "constructorId": "williams",
+          "engineManufacturerId": "mercedes",
+          "points": 16
+        },
+        {
+          "position": 10,
+          "constructorId": "aston-martin",
+          "engineManufacturerId": "honda",
+          "points": 7
+        },
+        {
+          "position": 11,
+          "constructorId": "cadillac",
+          "engineManufacturerId": "ferrari",
+          "points": 0
+        }
+      ],
+      "totalRaces": 22,
+      "uniqueDrivers": 25,
+      "recentRaces": [
+        {
+          "raceName": "united-states",
+          "date": "2026-10-25",
+          "circuitId": "austin",
+          "winner": {
+            "position": 1,
+            "driverNumber": 12,
+            "driverId": "kimi-antonelli",
+            "constructorId": "mercedes",
+            "engineManufacturerId": "mercedes",
+            "tyreManufacturerId": "pirelli",
+            "laps": 56,
+            "time": "1:35:16.650",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        },
+        {
+          "raceName": "mexico",
+          "date": "2026-11-01",
+          "circuitId": "mexico-city",
+          "winner": {
+            "position": 1,
+            "driverNumber": 3,
+            "driverId": "max-verstappen",
+            "constructorId": "red-bull",
+            "engineManufacturerId": "red-bull-ford",
+            "tyreManufacturerId": "pirelli",
+            "laps": 71,
+            "time": "2:20:28.772",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 5
+          }
+        },
+        {
+          "raceName": "sao-paulo",
+          "date": "2026-11-08",
+          "circuitId": "interlagos",
+          "winner": {
+            "position": 1,
+            "driverNumber": 1,
+            "driverId": "lando-norris",
+            "constructorId": "mclaren",
+            "engineManufacturerId": "mercedes",
+            "tyreManufacturerId": "pirelli",
+            "laps": 71,
+            "time": "1:35:23.504",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        },
+        {
+          "raceName": "las-vegas",
+          "date": "2026-11-22",
+          "circuitId": "las-vegas",
+          "winner": {
+            "position": 1,
+            "driverNumber": 3,
+            "driverId": "max-verstappen",
+            "constructorId": "red-bull",
+            "engineManufacturerId": "red-bull-ford",
+            "tyreManufacturerId": "pirelli",
+            "laps": 50,
+            "time": "1:27:39.624",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 1
+          }
+        },
+        {
+          "raceName": "qatar",
+          "date": "2026-11-29",
+          "circuitId": "lusail",
+          "winner": {
+            "position": 1,
+            "driverNumber": 12,
+            "driverId": "kimi-antonelli",
+            "constructorId": "mercedes",
+            "engineManufacturerId": "mercedes",
+            "tyreManufacturerId": "pirelli",
+            "laps": 57,
+            "time": "1:23:58.209",
+            "timePenalty": null,
+            "gap": null,
+            "interval": null,
+            "reasonRetired": null,
+            "points": 25,
+            "gridPosition": 2
+          }
+        }
+      ],
+      "podiumStats": [
+        {
+          "driverId": "kimi-antonelli",
+          "1st": 10,
+          "2nd": 3,
+          "3rd": 4,
+          "total": 17,
+          "podiums": [
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Aramco Japanese Grand Prix 2026",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2026",
+              "circuit": "Miami"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "max-verstappen",
+          "1st": 4,
+          "2nd": 5,
+          "3rd": 4,
+          "total": 13,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "george-russell",
+          "1st": 3,
+          "2nd": 5,
+          "3rd": 1,
+          "total": 9,
+          "podiums": [
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "1st": 1,
+          "2nd": 3,
+          "3rd": 3,
+          "total": 7,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "lando-norris",
+          "1st": 3,
+          "2nd": 2,
+          "3rd": 2,
+          "total": 7,
+          "podiums": [
+            {
+              "position": 2,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2026",
+              "circuit": "Miami"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "charles-leclerc",
+          "1st": 1,
+          "2nd": 3,
+          "3rd": 2,
+          "total": 6,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+              "circuit": "Albert Park"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Aramco Japanese Grand Prix 2026",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 1,
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "position": 2,
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            }
+          ]
+        },
+        {
+          "driverId": "oscar-piastri",
+          "1st": 0,
+          "2nd": 1,
+          "3rd": 3,
+          "total": 4,
+          "podiums": [
+            {
+              "position": 2,
+              "race": "Formula 1 Aramco Japanese Grand Prix 2026",
+              "circuit": "Suzuka"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2026",
+              "circuit": "Miami"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "isack-hadjar",
+          "1st": 0,
+          "2nd": 0,
+          "3rd": 3,
+          "total": 3,
+          "podiums": [
+            {
+              "position": 3,
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "position": 3,
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        }
+      ],
+      "dnfStats": [
+        {
+          "driverId": "lance-stroll",
+          "count": 14,
+          "races": [
+            {
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "race": "Formula 1 Aramco Japanese Grand Prix 2026",
+              "circuit": "Suzuka"
+            },
+            {
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "count": 9,
+          "races": [
+            {
+              "race": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            },
+            {
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "fernando-alonso",
+          "count": 8,
+          "races": [
+            {
+              "race": "Formula 1 Qatar Airways Australian Grand Prix 2026",
+              "circuit": "Albert Park"
+            },
+            {
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "sergio-perez",
+          "count": 6,
+          "races": [
+            {
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 Lenovo Austrian Grand Prix 2026",
+              "circuit": "Red Bull Ring"
+            },
+            {
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "oliver-bearman",
+          "count": 5,
+          "races": [
+            {
+              "race": "Formula 1 Aramco Japanese Grand Prix 2026",
+              "circuit": "Suzuka"
+            },
+            {
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "alexander-albon",
+          "count": 4,
+          "races": [
+            {
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            }
+          ]
+        },
+        {
+          "driverId": "max-verstappen",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Heineken Chinese Grand Prix 2026",
+              "circuit": "Shanghai"
+            },
+            {
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            }
+          ]
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2026",
+              "circuit": "Miami"
+            },
+            {
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "lando-norris",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            }
+          ]
+        },
+        {
+          "driverId": "franco-colapinto",
+          "count": 3,
+          "races": [
+            {
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            }
+          ]
+        }
+      ],
+      "timePenaltyStats": [
+        {
+          "driverId": "pierre-gasly",
+          "count": 3,
+          "totalSeconds": 45.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "amount": "30.000",
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "charles-leclerc",
+          "count": 3,
+          "totalSeconds": 35.0,
+          "penalties": [
+            {
+              "amount": "20.000",
+              "race": "Formula 1 Crypto.com Miami Grand Prix 2026",
+              "circuit": "Miami"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "franco-colapinto",
+          "count": 4,
+          "totalSeconds": 35.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            }
+          ]
+        },
+        {
+          "driverId": "gabriel-bortoleto",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Lenovo Grand Prix du Canada 2026",
+              "circuit": "Gilles Villeneuve"
+            },
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            }
+          ]
+        },
+        {
+          "driverId": "sergio-perez",
+          "count": 2,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "count": 3,
+          "totalSeconds": 15.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+              "circuit": "Catalunya"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "lance-stroll",
+          "count": 2,
+          "totalSeconds": 10.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+              "circuit": "Monaco"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            }
+          ]
+        },
+        {
+          "driverId": "oliver-bearman",
+          "count": 2,
+          "totalSeconds": 10.0,
+          "penalties": [
+            {
+              "amount": "5.000",
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "amount": "5.000",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "liam-lawson",
+          "count": 1,
+          "totalSeconds": 10.0,
+          "penalties": [
+            {
+              "amount": "10.000",
+              "race": "Formula 1 Heineken Dutch Grand Prix 2026",
+              "circuit": "Zandvoort"
+            }
+          ]
+        }
+      ],
+      "gridPenaltyStats": [
+        {
+          "driverId": "lance-stroll",
+          "count": 5,
+          "totalPlaces": 90,
+          "penalties": [
+            {
+              "amount": "10 places",
+              "race": "Formula 1 Pirelli British Grand Prix 2026",
+              "circuit": "Silverstone"
+            },
+            {
+              "amount": "10 places",
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "amount": "40 places",
+              "race": "Formula 1 TAG Heuer Gran Premio de Espa\u00f1a 2026",
+              "circuit": "Madring"
+            },
+            {
+              "amount": "20 places",
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "amount": "10 places",
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "gabriel-bortoleto",
+          "count": 2,
+          "totalPlaces": 90,
+          "penalties": [
+            {
+              "amount": "80 places",
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "amount": "10 places",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "count": 2,
+          "totalPlaces": 78,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "amount": "75 places",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "george-russell",
+          "count": 2,
+          "totalPlaces": 65,
+          "penalties": [
+            {
+              "amount": "60 places",
+              "race": "Formula 1 Singapore Airlines Singapore Grand Prix 2026",
+              "circuit": "Marina Bay"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "fernando-alonso",
+          "count": 2,
+          "totalPlaces": 50,
+          "penalties": [
+            {
+              "amount": "20 places",
+              "race": "Formula 1 Mo\u00ebt & Chandon Belgian Grand Prix 2026",
+              "circuit": "Spa-Francorchamps"
+            },
+            {
+              "amount": "30 places",
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            }
+          ]
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "count": 1,
+          "totalPlaces": 50,
+          "penalties": [
+            {
+              "amount": "50 places",
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        },
+        {
+          "driverId": "arvid-lindblad",
+          "count": 3,
+          "totalPlaces": 45,
+          "penalties": [
+            {
+              "amount": "30 places",
+              "race": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+              "circuit": "Sepang"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 MSC Cruises United States Grand Prix 2026",
+              "circuit": "Americas"
+            },
+            {
+              "amount": "10 places",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            }
+          ]
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "count": 3,
+          "totalPlaces": 38,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 AWS Hungarian Grand Prix 2026",
+              "circuit": "Hungaroring"
+            },
+            {
+              "amount": "30 places",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+              "circuit": "Las Vegas"
+            }
+          ]
+        },
+        {
+          "driverId": "sergio-perez",
+          "count": 3,
+          "totalPlaces": 38,
+          "penalties": [
+            {
+              "amount": "3 places",
+              "race": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+              "circuit": "Baku"
+            },
+            {
+              "amount": "30 places",
+              "race": "Formula 1 MSC Cruises Grande Pr\u00eamio de S\u00e3o Paulo 2026",
+              "circuit": "Jos\u00e9 Carlos Pace"
+            },
+            {
+              "amount": "5 places",
+              "race": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+              "circuit": "Lusail"
+            }
+          ]
+        },
+        {
+          "driverId": "liam-lawson",
+          "count": 2,
+          "totalPlaces": 36,
+          "penalties": [
+            {
+              "amount": "35 places",
+              "race": "Formula 1 Pirelli Gran Premio d'Italia 2026",
+              "circuit": "Monza"
+            },
+            {
+              "amount": "1 places",
+              "race": "Formula 1 Gran Premio de la Ciudad de M\u00e9xico 2026",
+              "circuit": "Hermanos Rodr\u00edguez"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -4,9 +4,9 @@
     "firstName": "Lewis",
     "lastName": "Hamilton",
     "countryId": "united-kingdom",
-    "totalRaces": 380,
-    "totalWins": 105,
-    "totalPoles": 105,
+    "totalRaces": 402,
+    "totalWins": 106,
+    "totalPoles": 106,
     "totalChampionships": 7
   },
   {
@@ -24,9 +24,9 @@
     "firstName": "Max",
     "lastName": "Verstappen",
     "countryId": "netherlands",
-    "totalRaces": 233,
-    "totalWins": 71,
-    "totalPoles": 52,
+    "totalRaces": 255,
+    "totalWins": 75,
+    "totalPoles": 54,
     "totalChampionships": 4
   },
   {
@@ -64,7 +64,7 @@
     "firstName": "Fernando",
     "lastName": "Alonso",
     "countryId": "spain",
-    "totalRaces": 428,
+    "totalRaces": 450,
     "totalWins": 32,
     "totalPoles": 23,
     "totalChampionships": 2
@@ -220,6 +220,16 @@
     "totalChampionships": 3
   },
   {
+    "id": "lando-norris",
+    "firstName": "Lando",
+    "lastName": "Norris",
+    "countryId": "united-kingdom",
+    "totalRaces": 174,
+    "totalWins": 14,
+    "totalPoles": 20,
+    "totalChampionships": 1
+  },
+  {
     "id": "david-coulthard",
     "firstName": "David",
     "lastName": "Coulthard",
@@ -300,16 +310,6 @@
     "totalChampionships": 1
   },
   {
-    "id": "lando-norris",
-    "firstName": "Lando",
-    "lastName": "Norris",
-    "countryId": "united-kingdom",
-    "totalRaces": 152,
-    "totalWins": 11,
-    "totalPoles": 16,
-    "totalChampionships": 1
-  },
-  {
     "id": "gerhard-berger",
     "firstName": "Gerhard",
     "lastName": "Berger",
@@ -324,7 +324,7 @@
     "firstName": "Valtteri",
     "lastName": "Bottas",
     "countryId": "finland",
-    "totalRaces": 247,
+    "totalRaces": 269,
     "totalWins": 10,
     "totalPoles": 19,
     "totalChampionships": 0
@@ -337,6 +337,16 @@
     "totalRaces": 113,
     "totalWins": 10,
     "totalPoles": 3,
+    "totalChampionships": 1
+  },
+  {
+    "id": "kimi-antonelli",
+    "firstName": "Kimi",
+    "lastName": "Antonelli",
+    "countryId": "italy",
+    "totalRaces": 46,
+    "totalWins": 10,
+    "totalPoles": 8,
     "totalChampionships": 1
   },
   {
@@ -364,9 +374,19 @@
     "firstName": "Oscar",
     "lastName": "Piastri",
     "countryId": "australia",
-    "totalRaces": 70,
+    "totalRaces": 92,
     "totalWins": 9,
     "totalPoles": 6,
+    "totalChampionships": 0
+  },
+  {
+    "id": "charles-leclerc",
+    "firstName": "Charles",
+    "lastName": "Leclerc",
+    "countryId": "monaco",
+    "totalRaces": 195,
+    "totalWins": 9,
+    "totalPoles": 24,
     "totalChampionships": 0
   },
   {
@@ -400,13 +420,13 @@
     "totalChampionships": 1
   },
   {
-    "id": "charles-leclerc",
-    "firstName": "Charles",
-    "lastName": "Leclerc",
-    "countryId": "monaco",
-    "totalRaces": 173,
+    "id": "george-russell",
+    "firstName": "George",
+    "lastName": "Russell",
+    "countryId": "united-kingdom",
+    "totalRaces": 174,
     "totalWins": 8,
-    "totalPoles": 24,
+    "totalPoles": 12,
     "totalChampionships": 0
   },
   {
@@ -474,7 +494,7 @@
     "firstName": "Sergio",
     "lastName": "P\u00e9rez",
     "countryId": "mexico",
-    "totalRaces": 283,
+    "totalRaces": 305,
     "totalWins": 6,
     "totalPoles": 3,
     "totalChampionships": 0
@@ -550,16 +570,6 @@
     "totalChampionships": 1
   },
   {
-    "id": "george-russell",
-    "firstName": "George",
-    "lastName": "Russell",
-    "countryId": "united-kingdom",
-    "totalRaces": 152,
-    "totalWins": 5,
-    "totalPoles": 6,
-    "totalChampionships": 0
-  },
-  {
     "id": "john-watson",
     "firstName": "John",
     "lastName": "Watson",
@@ -594,7 +604,7 @@
     "firstName": "Carlos",
     "lastName": "Sainz Jr.",
     "countryId": "spain",
-    "totalRaces": 232,
+    "totalRaces": 254,
     "totalWins": 4,
     "totalPoles": 5,
     "totalChampionships": 0
@@ -824,9 +834,9 @@
     "firstName": "Pierre",
     "lastName": "Gasly",
     "countryId": "france",
-    "totalRaces": 178,
+    "totalRaces": 200,
     "totalWins": 1,
-    "totalPoles": 0,
+    "totalPoles": 1,
     "totalChampionships": 0
   },
   {
@@ -904,7 +914,7 @@
     "firstName": "Esteban",
     "lastName": "Ocon",
     "countryId": "france",
-    "totalRaces": 180,
+    "totalRaces": 198,
     "totalWins": 1,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -2380,6 +2390,16 @@
     "totalChampionships": 0
   },
   {
+    "id": "rafael-camara",
+    "firstName": "Rafael",
+    "lastName": "C\u00e2mara",
+    "countryId": "brazil",
+    "totalRaces": 3,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
     "id": "carl-scarborough",
     "firstName": "Carl",
     "lastName": "Scarborough",
@@ -2424,7 +2444,7 @@
     "firstName": "Lance",
     "lastName": "Stroll",
     "countryId": "canada",
-    "totalRaces": 192,
+    "totalRaces": 214,
     "totalWins": 0,
     "totalPoles": 1,
     "totalChampionships": 0
@@ -3290,6 +3310,16 @@
     "totalChampionships": 0
   },
   {
+    "id": "colton-herta",
+    "firstName": "Colton",
+    "lastName": "Herta",
+    "countryId": "united-states-of-america",
+    "totalRaces": 0,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
     "id": "tony-brise",
     "firstName": "Tony",
     "lastName": "Brise",
@@ -3834,7 +3864,7 @@
     "firstName": "Nico",
     "lastName": "H\u00fclkenberg",
     "countryId": "germany",
-    "totalRaces": 254,
+    "totalRaces": 276,
     "totalWins": 0,
     "totalPoles": 1,
     "totalChampionships": 0
@@ -3934,7 +3964,7 @@
     "firstName": "Isack",
     "lastName": "Hadjar",
     "countryId": "france",
-    "totalRaces": 24,
+    "totalRaces": 43,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -3975,16 +4005,6 @@
     "lastName": "Godin de Beaufort",
     "countryId": "netherlands",
     "totalRaces": 31,
-    "totalWins": 0,
-    "totalPoles": 0,
-    "totalChampionships": 0
-  },
-  {
-    "id": "kimi-antonelli",
-    "firstName": "Kimi",
-    "lastName": "Antonelli",
-    "countryId": "italy",
-    "totalRaces": 24,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -4364,7 +4384,7 @@
     "firstName": "Gabriel",
     "lastName": "Bortoleto",
     "countryId": "brazil",
-    "totalRaces": 24,
+    "totalRaces": 46,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -5244,7 +5264,7 @@
     "firstName": "Yuki",
     "lastName": "Tsunoda",
     "countryId": "japan",
-    "totalRaces": 114,
+    "totalRaces": 117,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -5710,11 +5730,21 @@
     "totalChampionships": 0
   },
   {
+    "id": "nikola-tsolov",
+    "firstName": "Nikola",
+    "lastName": "Tsolov",
+    "countryId": "bulgaria",
+    "totalRaces": 0,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
     "id": "alexander-albon",
     "firstName": "Alexander",
     "lastName": "Albon",
     "countryId": "thailand",
-    "totalRaces": 129,
+    "totalRaces": 151,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -5994,7 +6024,17 @@
     "firstName": "Oliver",
     "lastName": "Bearman",
     "countryId": "united-kingdom",
-    "totalRaces": 27,
+    "totalRaces": 49,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
+    "id": "freddie-slater",
+    "firstName": "Freddie",
+    "lastName": "Slater",
+    "countryId": "united-kingdom",
+    "totalRaces": 0,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -6284,7 +6324,7 @@
     "firstName": "Ry\u014d",
     "lastName": "Hirakawa",
     "countryId": "japan",
-    "totalRaces": 0,
+    "totalRaces": 1,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -7724,7 +7764,7 @@
     "firstName": "Franco",
     "lastName": "Colapinto",
     "countryId": "argentina",
-    "totalRaces": 27,
+    "totalRaces": 49,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -7894,7 +7934,7 @@
     "firstName": "Liam",
     "lastName": "Lawson",
     "countryId": "new-zealand",
-    "totalRaces": 35,
+    "totalRaces": 57,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -8105,6 +8145,16 @@
     "lastName": "Mairesse",
     "countryId": "france",
     "totalRaces": 3,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
+    "id": "leonardo-fornaroli",
+    "firstName": "Leonardo",
+    "lastName": "Fornaroli",
+    "countryId": "italy",
+    "totalRaces": 0,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -8584,7 +8634,7 @@
     "firstName": "Arvid",
     "lastName": "Lindblad",
     "countryId": "united-kingdom",
-    "totalRaces": 0,
+    "totalRaces": 22,
     "totalWins": 0,
     "totalPoles": 0,
     "totalChampionships": 0
@@ -9114,6 +9164,16 @@
     "firstName": "Alexander",
     "lastName": "Dunne",
     "countryId": "ireland",
+    "totalRaces": 0,
+    "totalWins": 0,
+    "totalPoles": 0,
+    "totalChampionships": 0
+  },
+  {
+    "id": "gabriele-mini",
+    "firstName": "Gabriele",
+    "lastName": "Min\u00ec",
+    "countryId": "italy",
     "totalRaces": 0,
     "totalWins": 0,
     "totalPoles": 0,
