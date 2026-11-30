@@ -1,17 +1,34 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.9"
+# dependencies = ["pyyaml"]
+# ///
 """
 F1 Dashboard Data Generator
 
 This script processes F1DB YAML data and generates optimized JSON files
 for the React dashboards.
+
+Usage (from the dashboards/ folder):
+    uv run scripts/generate-data.py
+        Full run. Rewrites the JSON files in dashboards/src/data/.
+
+    uv run scripts/generate-data.py --through-season 2025 --output-dir /tmp/baseline
+        Ignore every season after 2025 and write somewhere else. Useful for
+        seeing what the numbers looked like before a newer season was added.
+
+`uv run` installs PyYAML on the fly from the header above. Plain
+`python3 scripts/generate-data.py` also works if PyYAML is already installed.
 """
 
 import os
 import json
+import argparse
 import yaml
 from pathlib import Path
 from collections import defaultdict
 from datetime import datetime, date
+from functools import lru_cache
 
 # Paths
 SCRIPT_DIR = Path(__file__).parent
@@ -19,21 +36,85 @@ DASHBOARD_DIR = SCRIPT_DIR.parent
 F1DB_DATA_DIR = DASHBOARD_DIR.parent / 'src' / 'data'
 OUTPUT_DIR = DASHBOARD_DIR / 'src' / 'data'
 
+# First season offered in the General Dashboard's season dropdown.
+# Every season from this one onward is exported to seasons.json.
+FIRST_SELECTABLE_SEASON = 2025
+
+# Set by --through-season: seasons after this year are ignored everywhere.
+MAX_SEASON = None
+
+# Both of these are PyYAML's *safe* loaders (plain data only, same as
+# yaml.safe_load). The C one is several times faster when PyYAML was built
+# with libyaml, so use it when it is there.
+_YAML_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+
+@lru_cache(maxsize=None)
 def load_yaml(filepath):
-    """Load and parse a YAML file."""
+    """Load and parse a YAML file (cached: each file is only read once per run)."""
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
-            return yaml.safe_load(f)
+            return yaml.load(f, Loader=_YAML_LOADER)
     except Exception as e:
         print(f"Error loading {filepath}: {e}")
         return None
 
-def get_all_seasons():
-    """Get list of all available seasons."""
+def get_all_seasons(max_season=None):
+    """Get list of all available seasons, optionally stopping at max_season."""
     seasons_dir = F1DB_DATA_DIR / 'seasons'
     if not seasons_dir.exists():
         return []
-    return sorted([d.name for d in seasons_dir.iterdir() if d.is_dir()])
+    seasons = sorted([d.name for d in seasons_dir.iterdir() if d.is_dir()])
+    caps = [cap for cap in (MAX_SEASON, max_season) if cap is not None]
+    if caps:
+        seasons = [s for s in seasons if int(s) <= min(caps)]
+    return seasons
+
+def get_season_progress(season):
+    """Summarise how far a season has run: rounds held vs scheduled, and the last race held."""
+    races_dir = F1DB_DATA_DIR / 'seasons' / str(season) / 'races'
+    total_rounds = 0
+    completed_rounds = 0
+    last_race = None
+
+    if races_dir.exists():
+        for race_dir in sorted([d for d in races_dir.iterdir() if d.is_dir()]):
+            race_file = race_dir / 'race.yml'
+            if not race_file.exists():
+                continue
+            total_rounds += 1
+
+            race_results_file = race_dir / 'race-results.yml'
+            if not (race_results_file.exists() and load_yaml(race_results_file)):
+                continue  # scheduled but not raced yet
+            completed_rounds += 1
+
+            race_info = load_yaml(race_file) or {}
+            grand_prix_id = race_info.get('grandPrixId')
+            grand_prix_name = grand_prix_id
+            grand_prix_file = F1DB_DATA_DIR / 'grands-prix' / f'{grand_prix_id}.yml'
+            if grand_prix_id and grand_prix_file.exists():
+                grand_prix = load_yaml(grand_prix_file) or {}
+                grand_prix_name = grand_prix.get('fullName') or grand_prix.get('name') or grand_prix_id
+            last_race = {
+                'round': race_info.get('round'),
+                'grandPrixId': grand_prix_id,
+                'name': grand_prix_name,
+                'date': race_info.get('date')
+            }
+
+    return {
+        'totalRounds': total_rounds,
+        'completedRounds': completed_rounds,
+        'isComplete': total_rounds > 0 and completed_rounds == total_rounds,
+        'lastRace': last_race
+    }
+
+def get_latest_raced_season():
+    """The most recent season with at least one race held (None if there is none)."""
+    for season in reversed(get_all_seasons()):
+        if get_season_progress(season)['completedRounds'] > 0:
+            return int(season)
+    return None
 
 def generate_driver_standings_history():
     """Generate historical driver championship data."""
@@ -75,14 +156,14 @@ def generate_constructor_standings_history():
 
     return championships
 
-def generate_current_season_data():
-    """Generate data for the current/latest season."""
-    seasons = get_all_seasons()
-    if not seasons:
+def generate_season_data(season):
+    """Generate the dashboard dataset for one season (standings, races, podium/DNF/penalty stats)."""
+    current_season = str(season)
+    season_dir = F1DB_DATA_DIR / 'seasons' / current_season
+    if not season_dir.exists():
         return None
 
-    current_season = seasons[-1]
-    season_dir = F1DB_DATA_DIR / 'seasons' / current_season
+    progress = get_season_progress(current_season)
 
     # Driver standings - standings files are arrays directly
     driver_standings_file = season_dir / 'driver-standings.yml'
@@ -90,7 +171,7 @@ def generate_current_season_data():
     if driver_standings_file.exists():
         data = load_yaml(driver_standings_file)
         if data and isinstance(data, list):
-            driver_standings = data[:20]  # Top 20
+            driver_standings = list(data)  # Everyone classified (2026 has 22 race seats)
 
     # Constructor standings - standings files are arrays directly
     constructor_standings_file = season_dir / 'constructor-standings.yml'
@@ -98,7 +179,7 @@ def generate_current_season_data():
     if constructor_standings_file.exists():
         data = load_yaml(constructor_standings_file)
         if data and isinstance(data, list):
-            constructor_standings = data[:10]  # Top 10
+            constructor_standings = list(data)  # Every team (11 from 2026)
 
     # All races in the season
     races_dir = season_dir / 'races'
@@ -338,15 +419,39 @@ def generate_current_season_data():
 
     return {
         'season': int(current_season),
+        'isComplete': progress['isComplete'],  # False while races are still to be run
+        'totalRounds': progress['totalRounds'],  # Races scheduled
+        'lastRace': progress['lastRace'],  # Most recent race held
         'driverStandings': driver_standings,
         'constructorStandings': constructor_standings,
-        'totalRaces': len(all_races),
+        'totalRaces': len(all_races),  # Races held so far
         'uniqueDrivers': len(unique_drivers),
         'recentRaces': recent_races,
         'podiumStats': podium_list[:10],  # Top 10
         'dnfStats': dnf_list[:10],  # Top 10
         'timePenaltyStats': time_penalty_list[:10],  # Top 10
         'gridPenaltyStats': grid_penalty_list[:10]  # Top 10
+    }
+
+def generate_seasons_data():
+    """
+    Generate per-season data for every season the dashboard lets you pick
+    (FIRST_SELECTABLE_SEASON onward), keyed by year. Seasons with no race
+    held yet are left out so the dashboard never opens on an empty season.
+    """
+    seasons = {}
+    for season in get_all_seasons():
+        if int(season) < FIRST_SELECTABLE_SEASON:
+            continue
+        season_data = generate_season_data(season)
+        if season_data and season_data['totalRaces'] > 0:
+            seasons[season] = season_data
+
+    available = sorted([int(s) for s in seasons], reverse=True)
+    return {
+        'latestSeason': available[0] if available else None,
+        'availableSeasons': available,  # Newest first
+        'seasons': seasons
     }
 
 def calculate_driver_stats_from_races():
@@ -474,12 +579,15 @@ def generate_circuits_data():
 
     return circuits
 
-def calculate_dgi_metrics():
+def calculate_dgi_metrics(max_season=None):
     """
     Calculate Driver Greatness Index (DGI) metrics for all drivers.
     Returns a dictionary with all DGI components for each driver.
+
+    max_season: only count seasons up to and including this year. Used to
+    work out where every driver stood before the latest season.
     """
-    seasons = get_all_seasons()
+    seasons = get_all_seasons(max_season)
     
     # Initialize metrics for all drivers
     driver_metrics = defaultdict(lambda: {
@@ -768,13 +876,35 @@ def calculate_normalized_dgi(dgi_data):
     return dgi_data
 
 def generate_driver_greatness_index():
-    """Generate Driver Greatness Index data."""
+    """
+    Generate Driver Greatness Index data.
+
+    Each driver also gets previousRank / previousDgi: where they stood at the
+    end of the season before the latest one (None for drivers who had not
+    raced by then). The dashboard uses these to show how the latest season
+    moved each active driver.
+    """
     print("   Calculating DGI metrics...")
     dgi_data = calculate_dgi_metrics()
-    
+
     print("   Normalizing and calculating DGI scores...")
     dgi_data = calculate_normalized_dgi(dgi_data)
-    
+
+    latest_season = get_latest_raced_season()
+    previous_standing = {}
+    if latest_season is not None:
+        print(f"   Calculating standings as of the end of {latest_season - 1} for comparison...")
+        baseline = calculate_normalized_dgi(calculate_dgi_metrics(max_season=latest_season - 1))
+        previous_standing = {
+            driver['id']: (rank, driver['dgi'])
+            for rank, driver in enumerate(baseline, 1)
+        }
+
+    for driver in dgi_data:
+        previous_rank, previous_dgi = previous_standing.get(driver['id'], (None, None))
+        driver['previousRank'] = previous_rank
+        driver['previousDgi'] = previous_dgi
+
     return dgi_data
 
 def json_serial(obj):
@@ -783,10 +913,32 @@ def json_serial(obj):
         return obj.isoformat()
     raise TypeError(f"Type {type(obj)} not serializable")
 
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description='Generate the dashboard JSON files from the F1DB YAML data.'
+    )
+    parser.add_argument(
+        '--through-season', type=int, default=None, metavar='YEAR',
+        help='ignore every season after YEAR (default: use all seasons)'
+    )
+    parser.add_argument(
+        '--output-dir', type=Path, default=None, metavar='PATH',
+        help='write the JSON files here instead of dashboards/src/data'
+    )
+    return parser.parse_args()
+
 def main():
     """Main data generation function."""
+    global MAX_SEASON, OUTPUT_DIR
+    args = parse_args()
+    MAX_SEASON = args.through_season
+    if args.output_dir is not None:
+        OUTPUT_DIR = args.output_dir
+
     print("F1 Dashboard Data Generator")
     print("=" * 50)
+    if MAX_SEASON is not None:
+        print(f"Only using seasons up to and including {MAX_SEASON}")
 
     # Ensure output directory exists
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -804,17 +956,19 @@ def main():
         json.dump(constructor_championships, f, indent=2, default=json_serial)
     print(f"   ✓ Generated {len(constructor_championships)} records")
 
-    print("\n3. Generating current season data...")
-    current_season = generate_current_season_data()
-    if current_season:
-        with open(OUTPUT_DIR / 'current-season.json', 'w') as f:
-            json.dump(current_season, f, indent=2, default=json_serial)
-        print(f"   ✓ Generated data for season {current_season['season']}")
-        print(f"   ✓ Driver standings: {len(current_season['driverStandings'])} drivers")
-        print(f"   ✓ Constructor standings: {len(current_season['constructorStandings'])} constructors")
-        print(f"   ✓ Total races: {current_season.get('totalRaces', 0)}")
-        print(f"   ✓ Unique drivers: {current_season.get('uniqueDrivers', 0)}")
-        print(f"   ✓ Recent races: {len(current_season['recentRaces'])} races")
+    print(f"\n3. Generating season data ({FIRST_SELECTABLE_SEASON} onward)...")
+    seasons_data = generate_seasons_data()
+    with open(OUTPUT_DIR / 'seasons.json', 'w') as f:
+        json.dump(seasons_data, f, indent=2, default=json_serial)
+    print(f"   ✓ Latest season: {seasons_data['latestSeason']}")
+    for year in seasons_data['availableSeasons']:
+        season_data = seasons_data['seasons'][str(year)]
+        status = 'complete' if season_data['isComplete'] else 'in progress'
+        leader = season_data['driverStandings'][0] if season_data['driverStandings'] else {}
+        print(f"   ✓ {year} ({status}): {season_data['totalRaces']} of {season_data['totalRounds']} races, "
+              f"{len(season_data['driverStandings'])} drivers in standings, "
+              f"{len(season_data['constructorStandings'])} constructors, "
+              f"leader {leader.get('driverId')} on {leader.get('points')} points")
 
     print("\n4. Generating driver statistics...")
     driver_stats = generate_driver_stats()
