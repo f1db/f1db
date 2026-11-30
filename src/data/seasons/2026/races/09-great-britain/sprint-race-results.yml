@@ -1,0 +1,308 @@
+- position: 1
+  driverNumber: 12
+  driverId: kimi-antonelli
+  constructorId: mercedes
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:12.129"
+  timePenalty:
+  gap:
+  interval:
+  reasonRetired:
+  points: 8
+  gridPosition: 2
+- position: 2
+  driverNumber: 44
+  driverId: lewis-hamilton
+  constructorId: ferrari
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:14.874"
+  timePenalty:
+  gap: "+2.745"
+  interval: "+2.745"
+  reasonRetired:
+  points: 7
+  gridPosition: 1
+- position: 3
+  driverNumber: 1
+  driverId: lando-norris
+  constructorId: mclaren
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:21.912"
+  timePenalty:
+  gap: "+9.783"
+  interval: "+7.038"
+  reasonRetired:
+  points: 6
+  gridPosition: 6
+- position: 4
+  driverNumber: 63
+  driverId: george-russell
+  constructorId: mercedes
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:22.768"
+  timePenalty:
+  gap: "+10.639"
+  interval: "+0.856"
+  reasonRetired:
+  points: 5
+  gridPosition: 5
+- position: 5
+  driverNumber: 16
+  driverId: charles-leclerc
+  constructorId: ferrari
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:24.749"
+  timePenalty:
+  gap: "+12.620"
+  interval: "+1.981"
+  reasonRetired:
+  points: 4
+  gridPosition: 4
+- position: 6
+  driverNumber: 3
+  driverId: max-verstappen
+  constructorId: red-bull
+  engineManufacturerId: red-bull-ford
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:28.679"
+  timePenalty:
+  gap: "+16.550"
+  interval: "+3.930"
+  reasonRetired:
+  points: 3
+  gridPosition: 3
+- position: 7
+  driverNumber: 81
+  driverId: oscar-piastri
+  constructorId: mclaren
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:29.680"
+  timePenalty:
+  gap: "+17.551"
+  interval: "+1.001"
+  reasonRetired:
+  points: 2
+  gridPosition: 7
+- position: 8
+  driverNumber: 30
+  driverId: liam-lawson
+  constructorId: racing-bulls
+  engineManufacturerId: red-bull-ford
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:42.362"
+  timePenalty:
+  gap: "+30.233"
+  interval: "+12.682"
+  reasonRetired:
+  points: 1
+  gridPosition: 9
+- position: 9
+  driverNumber: 6
+  driverId: isack-hadjar
+  constructorId: red-bull
+  engineManufacturerId: red-bull-ford
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:43.082"
+  timePenalty:
+  gap: "+30.953"
+  interval: "+0.720"
+  reasonRetired:
+  points:
+  gridPosition: 8
+- position: 10
+  driverNumber: 41
+  driverId: arvid-lindblad
+  constructorId: racing-bulls
+  engineManufacturerId: red-bull-ford
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:47.239"
+  timePenalty:
+  gap: "+35.110"
+  interval: "+4.157"
+  reasonRetired:
+  points:
+  gridPosition: 10
+- position: 11
+  driverNumber: 10
+  driverId: pierre-gasly
+  constructorId: alpine
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:52.402"
+  timePenalty:
+  gap: "+40.273"
+  interval: "+5.163"
+  reasonRetired:
+  points:
+  gridPosition: 11
+- position: 12
+  driverNumber: 43
+  driverId: franco-colapinto
+  constructorId: alpine
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:53.155"
+  timePenalty:
+  gap: "+41.026"
+  interval: "+0.753"
+  reasonRetired:
+  points:
+  gridPosition: 14
+- position: 13
+  driverNumber: 5
+  driverId: gabriel-bortoleto
+  constructorId: audi
+  engineManufacturerId: audi
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:54.628"
+  timePenalty:
+  gap: "+42.499"
+  interval: "+1.473"
+  reasonRetired:
+  points:
+  gridPosition: 12
+- position: 14
+  driverNumber: 87
+  driverId: oliver-bearman
+  constructorId: haas
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:57.913"
+  timePenalty:
+  gap: "+45.784"
+  interval: "+3.285"
+  reasonRetired:
+  points:
+  gridPosition: 16
+- position: 15
+  driverNumber: 27
+  driverId: nico-hulkenberg
+  constructorId: audi
+  engineManufacturerId: audi
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "26:58.809"
+  timePenalty: "5.000"
+  gap: "+46.680"
+  interval: "+0.896"
+  reasonRetired:
+  points:
+  gridPosition: 13
+- position: 16
+  driverNumber: 31
+  driverId: esteban-ocon
+  constructorId: haas
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "27:01.939"
+  timePenalty:
+  gap: "+49.810"
+  interval: "+3.130"
+  reasonRetired:
+  points:
+  gridPosition: 17
+- position: 17
+  driverNumber: 55
+  driverId: carlos-sainz-jr
+  constructorId: williams
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "27:02.508"
+  timePenalty:
+  gap: "+50.379"
+  interval: "+0.569"
+  reasonRetired:
+  points:
+  gridPosition: 15
+- position: 18
+  driverNumber: 23
+  driverId: alexander-albon
+  constructorId: williams
+  engineManufacturerId: mercedes
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "27:02.886"
+  timePenalty:
+  gap: "+50.757"
+  interval: "+0.378"
+  reasonRetired:
+  points:
+  gridPosition: PL
+- position: 19
+  driverNumber: 77
+  driverId: valtteri-bottas
+  constructorId: cadillac
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "27:27.246"
+  timePenalty:
+  gap: "+1:15.117"
+  interval: "+24.360"
+  reasonRetired:
+  points:
+  gridPosition: 19
+- position: 20
+  driverNumber: 14
+  driverId: fernando-alonso
+  constructorId: aston-martin
+  engineManufacturerId: honda
+  tyreManufacturerId: pirelli
+  laps: 17
+  time: "27:44.001"
+  timePenalty:
+  gap: "+1:31.872"
+  interval: "+16.755"
+  reasonRetired:
+  points:
+  gridPosition: 20
+- position: 21
+  driverNumber: 18
+  driverId: lance-stroll
+  constructorId: aston-martin
+  engineManufacturerId: honda
+  tyreManufacturerId: pirelli
+  laps: 16
+  time:
+  timePenalty:
+  gap: "+1 lap"
+  interval:
+  reasonRetired:
+  points:
+  gridPosition: 21
+- position: 22
+  driverNumber: 11
+  driverId: sergio-perez
+  constructorId: cadillac
+  engineManufacturerId: ferrari
+  tyreManufacturerId: pirelli
+  laps: 16
+  time:
+  timePenalty: "10.000"
+  gap: "+1 lap"
+  interval:
+  reasonRetired:
+  points:
+  gridPosition: 18

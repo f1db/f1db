@@ -7,6 +7,7 @@ officialName: Formula 1 Crypto.com Miami Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: miami
+circuitLayoutId: miami-1
 circuitType: STREET
 direction: ANTI_CLOCKWISE
 courseLength: 5.412
@@ -19,6 +20,8 @@ sprintQualifyingDate: 2024-05-03
 sprintQualifyingTime: 20:30
 sprintRaceDate: 2024-05-04
 sprintRaceTime: 16:00
+sprintRaceLaps: 19
+sprintRaceDistance: 102.670
 qualifyingDate: 2024-05-04
 qualifyingTime: 20:00
 

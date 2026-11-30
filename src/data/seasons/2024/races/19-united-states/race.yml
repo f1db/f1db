@@ -7,6 +7,7 @@ officialName: Formula 1 Pirelli United States Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: austin
+circuitLayoutId: austin-1
 circuitType: RACE
 direction: ANTI_CLOCKWISE
 courseLength: 5.513
@@ -19,5 +20,7 @@ sprintQualifyingDate: 2024-10-18
 sprintQualifyingTime: 21:30
 sprintRaceDate: 2024-10-19
 sprintRaceTime: 18:00
+sprintRaceLaps: 19
+sprintRaceDistance: 104.424
 qualifyingDate: 2024-10-19
 qualifyingTime: 22:00

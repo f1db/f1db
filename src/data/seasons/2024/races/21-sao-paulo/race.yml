@@ -7,6 +7,7 @@ officialName: Formula 1 Lenovo Grande Prêmio de São Paulo 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: interlagos
+circuitLayoutId: interlagos-2
 circuitType: RACE
 direction: ANTI_CLOCKWISE
 courseLength: 4.309
@@ -21,5 +22,7 @@ sprintQualifyingDate: 2024-11-01
 sprintQualifyingTime: 18:30
 sprintRaceDate: 2024-11-02
 sprintRaceTime: 14:00
+sprintRaceLaps: 24
+sprintRaceDistance: 103.456
 qualifyingDate: 2024-11-03
 qualifyingTime: 10:30

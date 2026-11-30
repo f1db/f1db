@@ -7,6 +7,7 @@ officialName: Formula 1 Qatar Airways Austrian Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: spielberg
+circuitLayoutId: spielberg-3
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 4.318
@@ -19,5 +20,9 @@ sprintQualifyingDate: 2024-06-28
 sprintQualifyingTime: 14:30
 sprintRaceDate: 2024-06-29
 sprintRaceTime: 10:00
+sprintRaceLaps: 23
+sprintRaceDistance: 99.188
+sprintRaceScheduledLaps: 24
+sprintRaceScheduledDistance: 103.506
 qualifyingDate: 2024-06-29
 qualifyingTime: 14:00

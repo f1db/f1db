@@ -7,6 +7,7 @@ officialName: Formula 1 Lenovo Chinese Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: shanghai
+circuitLayoutId: shanghai-1
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 5.451
@@ -19,6 +20,8 @@ sprintQualifyingDate: 2024-04-19
 sprintQualifyingTime: 07:30
 sprintRaceDate: 2024-04-20
 sprintRaceTime: 03:00
+sprintRaceLaps: 19
+sprintRaceDistance: 103.379
 qualifyingDate: 2024-04-20
 qualifyingTime: 07:00
 

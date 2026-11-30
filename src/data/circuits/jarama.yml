@@ -1,8 +1,9 @@
 id: jarama
 name: Jarama
-fullName: Circuito del Jarama
+fullName: Circuito de Madrid Jarama - RACE
 previousNames:
   - Circuito Permanente del Jarama
+  - Circuito del Jarama
 type: RACE
 direction: CLOCKWISE
 placeName: Madrid
@@ -11,3 +12,10 @@ latitude: 40.617111
 longitude: -3.585583
 length: 3.314
 turns: 14
+layouts:
+  - id: jarama-1 # 1968, 1970, 1972, 1974, 1976-1979
+    length: 3.404
+    turns: 15
+  - id: jarama-2 # 1981
+    length: 3.314
+    turns: 14

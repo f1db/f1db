@@ -1,8 +1,6 @@
 id: melbourne
-name: Melbourne
-fullName: Melbourne Grand Prix Circuit
-previousNames:
-  - Albert Park Circuit
+name: Albert Park
+fullName: Albert Park Circuit
 type: STREET
 direction: CLOCKWISE
 placeName: Melbourne
@@ -11,3 +9,10 @@ latitude: -37.849722
 longitude: 144.968333
 length: 5.278
 turns: 14
+layouts:
+  - id: melbourne-1 # 1996-2019
+    length: 5.303
+    turns: 16
+  - id: melbourne-2 # 2022-present
+    length: 5.278
+    turns: 14

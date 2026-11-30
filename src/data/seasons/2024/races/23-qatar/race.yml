@@ -7,6 +7,7 @@ officialName: Formula 1 Qatar Airways Qatar Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: lusail
+circuitLayoutId: lusail-1
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 5.419
@@ -19,5 +20,7 @@ sprintQualifyingDate: 2024-11-29
 sprintQualifyingTime: 17:30
 sprintRaceDate: 2024-11-30
 sprintRaceTime: 14:00
+sprintRaceLaps: 19
+sprintRaceDistance: 102.689
 qualifyingDate: 2024-11-30
 qualifyingTime: 18:00

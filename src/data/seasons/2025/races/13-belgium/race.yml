@@ -7,6 +7,7 @@ officialName: Formula 1 Moët & Chandon Belgian Grand Prix 2025
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: spa-francorchamps
+circuitLayoutId: spa-francorchamps-4
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 7.004
@@ -19,5 +20,7 @@ sprintQualifyingDate: 2025-07-25
 sprintQualifyingTime: 14:30
 sprintRaceDate: 2025-07-26
 sprintRaceTime: 10:00
+sprintRaceLaps: 15
+sprintRaceDistance: 104.936
 qualifyingDate: 2025-07-26
 qualifyingTime: 14:00

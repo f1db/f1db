@@ -5,9 +5,12 @@ grandPrixId: italy
 officialName: Formula 1 Heineken Gran Premio d'Italia 2021
 qualifyingFormat: SPRINT_RACE
 circuitId: monza
+circuitLayoutId: monza-7
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 5.793
 turns: 11
 laps: 53
 distance: 306.720
+sprintRaceLaps: 18
+sprintRaceDistance: 103.965

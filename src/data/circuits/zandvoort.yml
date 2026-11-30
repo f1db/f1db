@@ -1,7 +1,8 @@
 id: zandvoort
 name: Zandvoort
-fullName: Circuit Park Zandvoort
+fullName: Circuit Zandvoort
 previousNames:
+  - Circuit Park Zandvoort
 type: RACE
 direction: CLOCKWISE
 placeName: Zandvoort
@@ -10,3 +11,19 @@ latitude: 52.388819
 longitude: 4.540922
 length: 4.259
 turns: 14
+layouts:
+  - id: zandvoort-1 # 1952-1953, 1955, 1958-1971
+    length: 4.193
+    turns: 19
+  - id: zandvoort-2 # 1973-1978
+    length: 4.226
+    turns: 19
+  - id: zandvoort-3 # 1979
+    length: 4.226
+    turns: 19
+  - id: zandvoort-4 # 1980-1985
+    length: 4.252
+    turns: 19
+  - id: zandvoort-5 # 2021-present
+    length: 4.259
+    turns: 14

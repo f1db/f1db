@@ -2,6 +2,7 @@ id: catalunya
 name: Catalunya
 fullName: Circuit de Barcelona-Catalunya
 previousNames:
+  - Circuit de Catalunya
 type: RACE
 direction: CLOCKWISE
 placeName: Montmeló
@@ -10,3 +11,22 @@ latitude: 41.57
 longitude: 2.261111
 length: 4.657
 turns: 14
+layouts:
+  - id: catalunya-1 # 1991-1994
+    length: 4.747
+    turns: 14
+  - id: catalunya-2 # 1995-2003
+    length: 4.730
+    turns: 13
+  - id: catalunya-3 # 2004-2006
+    length: 4.627
+    turns: 14
+  - id: catalunya-4 # 2007-2020
+    length: 4.655
+    turns: 16
+  - id: catalunya-5 # 2021-2022
+    length: 4.675
+    turns: 16
+  - id: catalunya-6 # 2023-present
+    length: 4.657
+    turns: 14

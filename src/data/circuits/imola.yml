@@ -2,6 +2,7 @@ id: imola
 name: Enzo e Dino Ferrari
 fullName: Autodromo Internazionale Enzo e Dino Ferrari
 previousNames:
+  - Autodromo di Imola
   - Autodromo Dino Ferrari
 type: RACE
 direction: ANTI_CLOCKWISE
@@ -11,3 +12,13 @@ latitude: 44.341111
 longitude: 11.713333
 length: 4.909
 turns: 19
+layouts:
+  - id: imola-1 # 1980-1994
+    length: 5.040
+    turns: 22
+  - id: imola-2 # 1995-2006
+    length: 4.959
+    turns: 22
+  - id: imola-3 # 2020-2025
+    length: 4.909
+    turns: 19

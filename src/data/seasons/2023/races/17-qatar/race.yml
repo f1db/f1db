@@ -6,6 +6,7 @@ officialName: Formula 1 Qatar Airways Qatar Grand Prix 2023
 qualifyingFormat: KNOCKOUT
 sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: lusail
+circuitLayoutId: lusail-1
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 5.419
@@ -13,3 +14,5 @@ turns: 16
 laps: 57
 distance: 308.611
 driversChampionshipDecider: true
+sprintRaceLaps: 19
+sprintRaceDistance: 102.689

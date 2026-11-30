@@ -1,0 +1,180 @@
+- entrantId: aston-martin-aramco-formula-one-team
+  countryId: united-kingdom
+  constructorId: aston-martin
+  engineManufacturerId: honda
+  chassisId: aston-martin-amr26
+  engineId: honda-ra626h-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: fernando-alonso
+      rounds: 1-22
+    - driverId: lance-stroll
+      rounds: 1-22
+    - driverId: jak-crawford
+      rounds:
+      testDriver: true
+- entrantId: atlassian-williams-f1-team
+  countryId: united-kingdom
+  constructorId: williams
+  engineManufacturerId: mercedes
+  chassisId: williams-fw48
+  engineId: mercedes-amg-f1-m17-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: alexander-albon
+      rounds: 1-22
+    - driverId: carlos-sainz-jr
+      rounds: 1-22
+    - driverId: luke-browning
+      rounds:
+      testDriver: true
+- entrantId: audi-revolut-f1-team
+  countryId: germany
+  constructorId: audi
+  engineManufacturerId: audi
+  chassisId: audi-r26
+  engineId: audi-afr-26-hybrid-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: gabriel-bortoleto
+      rounds: 1-22
+    - driverId: nico-hulkenberg
+      rounds: 1-22
+    - driverId: paul-aron
+      rounds:
+      testDriver: true
+    - driverId: freddie-slater
+      rounds:
+      testDriver: true
+- entrantId: bwt-alpine-formula-one-team
+  countryId: france
+  constructorId: alpine
+  engineManufacturerId: mercedes
+  chassisId: alpine-a526
+  engineId: mercedes-amg-f1-m17-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: pierre-gasly
+      rounds: 1-22
+    - driverId: franco-colapinto
+      rounds: 1-22
+    - driverId: paul-aron
+      rounds:
+      testDriver: true
+    - driverId: gabriele-mini
+      rounds:
+      testDriver: true
+- entrantId: cadillac-formula-1-team
+  countryId: united-states-of-america
+  constructorId: cadillac
+  engineManufacturerId: ferrari
+  chassisId: cadillac-ca01
+  engineId: ferrari-067-6-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: sergio-perez
+      rounds: 1-22
+    - driverId: valtteri-bottas
+      rounds: 1-22
+    - driverId: colton-herta
+      rounds:
+      testDriver: true
+- entrantId: mclaren-mastercard-f1-team
+  countryId: united-kingdom
+  constructorId: mclaren
+  engineManufacturerId: mercedes
+  chassisId: mclaren-mcl40
+  engineId: mercedes-amg-f1-m17-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: lando-norris
+      rounds: 1-22
+    - driverId: oscar-piastri
+      rounds: 1-22
+    - driverId: leonardo-fornaroli
+      rounds:
+      testDriver: true
+- entrantId: mercedes-amg-petronas-formula-one-team
+  countryId: germany
+  constructorId: mercedes
+  engineManufacturerId: mercedes
+  chassisId: mercedes-f1-w17
+  engineId: mercedes-amg-f1-m17-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: kimi-antonelli
+      rounds: 1-22
+    - driverId: george-russell
+      rounds: 1-22
+    - driverId: frederik-vesti
+      rounds:
+      testDriver: true
+- entrantId: oracle-red-bull-racing
+  countryId: austria
+  constructorId: red-bull
+  engineManufacturerId: red-bull-ford
+  chassisId: red-bull-rb22
+  engineId: red-bull-ford-dm01-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: isack-hadjar
+      rounds: 1-11,15-22
+    - driverId: liam-lawson
+      rounds: 12-14
+    - driverId: max-verstappen
+      rounds: 1-22
+    - driverId: ayumu-iwasa
+      rounds:
+      testDriver: true
+- entrantId: scuderia-ferrari-hp
+  countryId: italy
+  constructorId: ferrari
+  engineManufacturerId: ferrari
+  chassisId: ferrari-sf-26
+  engineId: ferrari-067-6-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: charles-leclerc
+      rounds: 1-22
+    - driverId: lewis-hamilton
+      rounds: 1-22
+    - driverId: dino-beganovic
+      rounds:
+      testDriver: true
+- entrantId: tgr-haas-f1-team
+  countryId: united-states-of-america
+  constructorId: haas
+  engineManufacturerId: ferrari
+  chassisId: haas-vf-26
+  engineId: ferrari-067-6-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: esteban-ocon
+      rounds: 1-19
+    - driverId: oliver-bearman
+      rounds: 1-22
+    - driverId: ryo-hirakawa
+      rounds: 19
+      testDriver: true
+    - driverId: rafael-camara
+      rounds: 20-22
+- entrantId: visa-cash-app-racing-bulls-formula-one-team
+  countryId: italy
+  constructorId: racing-bulls
+  engineManufacturerId: red-bull-ford
+  chassisId: racing-bulls-vcarb-03
+  engineId: red-bull-ford-dm01-16-v6-t-h
+  tyreManufacturerId: pirelli
+  drivers:
+    - driverId: arvid-lindblad
+      rounds: 1-22
+    - driverId: liam-lawson
+      rounds: 1-11,15-22
+    - driverId: yuki-tsunoda
+      rounds: 12-14
+    - driverId: ayumu-iwasa
+      rounds:
+      testDriver: true
+    - driverId: nikola-tsolov
+      rounds:
+      testDriver: true

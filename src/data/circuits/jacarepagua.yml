@@ -2,7 +2,7 @@ id: jacarepagua
 name: Nelson Piquet
 fullName: Autódromo Internacional Nelson Piquet
 previousNames:
-  - Jacarepaguá
+  - Autódromo de Jacarepaguá
 type: RACE
 direction: ANTI_CLOCKWISE
 placeName: Rio de Janeiro
@@ -11,3 +11,7 @@ latitude: -22.975556
 longitude: -43.395
 length: 5.031
 turns: 11
+layouts:
+  - id: jacarepagua-1
+    length: 5.031
+    turns: 11

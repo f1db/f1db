@@ -14,7 +14,7 @@ Whether you are building a custom website, mobile application or just using F1DB
 - All constructors (including chassis)
 - All engine manufacturers (including engines)
 - All tyre manufacturers
-- All circuits and location data
+- All circuits (including layouts and SVG assets)
 - All seasons from 1950 to present; including:
   - entrants
   - standings
@@ -42,10 +42,26 @@ Release artifacts are available in the following formats:
 - SQLite database
 
 
+## Notable changes in `>= v2026.8.2`
+
+- Added `sprintRaceLaps`, `sprintRaceDistance`, `sprintRaceScheduledLaps` and `sprintRaceScheduledDistance` properties to `Race` object.
+
+To accommodate this change the JSON Schema is bumped to version `v6.5.0`.
+
+
+## Notable changes in `>= v2026.0.1`
+
+- Added new `CircuitLayout` object.
+- Added `layouts` property to `Circuit` object.
+- Added `circuitLayoutId` property to `Race` object.
+
+To accommodate this change the JSON Schema is bumped to version `v6.4.0`.
+
+
 ## F1DB JSON Schema
 
 The main [`f1db.schema.json`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/current/single/f1db.schema.json)
-schema file contains all F1DB object definitions and serves as the main documentation.  
+schema file contains all F1DB object definitions and serves as the main documentation.
 
 For the splitted distributions the [splitted](https://github.com/f1db/f1db/tree/main/src/schema/current/splitted)
 schema files must be used.
@@ -60,16 +76,11 @@ See the [Changelog](./CHANGELOG.md) for details about schema changes and version
 The SQLite database artifact contains all data in a relational database format
 and can be used to directly query the data instead of processing the JSON format.
 
-The database file could also serve students who want to learn SQL.
-
-We suggest to use [SQLiteStudio] for querying the database file.
-Of course any SQLite compliant SQL client can be used as well.
-
-Since `v2024.3.0` SQL artifacts are available for MySQL, PostgreSQL and SQLite
+Starting from `v2024.3.0` SQL artifacts are available for MySQL, PostgreSQL and SQLite
 that provide .sql dump files to import the schema and data directly in these database systems.
 
 If you want to populate another database system (e.g. H2) then most likely the
-PostgreSQL .sql dump file is your best option. 
+PostgreSQL .sql dump file is your best option.\
 If that doesn't work, and you want a .sql dump file for another database system to be added
 to the release artifacts, then please create a [feature request](https://github.com/f1db/f1db/issues).
 
@@ -78,35 +89,61 @@ to the release artifacts, then please create a [feature request](https://github.
 
 Releases are versioned using a "customized" [CalVer] versioning scheme:
 
-    YYYY.RR.MICRO(.MODIFIER)
+    YYYY.RR.MICRO(-MODIFIER)
 
 which uses the following conventions:
 
-- **YYYY** – Full year of the season – `2025`, ..
-- **RR** – Round number within the season – `0`, `1`, `2`, .., `10`, `11`, ..
+- **YYYY** – Full year of the season – `2026`, ..
+- **RR** – Round number within the season – `00`, `01`, `02`, .., `10`, `11`, ..
 - **MICRO** – Patch version – `0`, `1`, `2`, ..
 - **MODIFIER** – An optional text tag like `dev`, `alpha`, `beta`, `rc`, ..
 
-Note this is basically the `YYYY.MINOR.MICRO(.MODIFIER)` pattern where `MINOR` indicates the round number (`RR`).
+Note this is basically the `YYYY.MINOR.MICRO(-MODIFIER)` pattern where `MINOR` indicates the round number (`RR`).
 
 Examples:
 
-- **2025.0.0** – Pre-season release before the 1<sup>st</sup> race round of the 2025 season.
-- **2025.0.1** – Pre-season patch release before the 1<sup>st</sup> race round of the 2025 season.
-- **2025.0.1** – First pre-season patch release before the 1<sup>st</sup> race round of the 2025 season.
-- **2025.1.0** – Final release after the 1<sup>st</sup> race round of the 2025 season.
-- **2025.2.0** – Final release after the 2<sup>nd</sup> race round of the 2025 season.
-- **2025.2.1** – First patch release after the 2<sup>nd</sup> race round of the 2025 season.
-- **2025.2.2** – Second patch release after the 2<sup>nd</sup> race round of the 2025 season.
+- **2026.00.0** – Pre-season release before the 1<sup>st</sup> race round of the 2026 season.
+- **2026.00.1** – First pre-season patch release before the 1<sup>st</sup> race round of the 2026 season.
+- **2026.01.0** – Final release after the 1<sup>st</sup> race round of the 2026 season.
+- **2026.02.0** – Final release after the 2<sup>nd</sup> race round of the 2026 season.
+- **2026.02.1** – First patch release after the 2<sup>nd</sup> race round of the 2026 season.
+- **2026.02.2** – Second patch release after the 2<sup>nd</sup> race round of the 2026 season.
 
-As you can see we use a special **RR** `0` for pre-season releases.
+As you can see we use a special **RR** `00` for pre-season releases.
+
+
+## Circuit SVG Assets
+
+Matching SVG assets for all circuit layouts are available in [`src/assets/circuits`](https://github.com/f1db/f1db/tree/main/src/assets/circuits).
+
+Because these SVG files rarely change, they are not bundled with the standard release artifacts.\
+Instead, they can be downloaded directly from the repository.
+
+Each circuit layout is provided in four styles: black, black-outline, white, and white-outline.
+
+<br>
+
+<div>
+  <img src="https://raw.githubusercontent.com/f1db/f1db/refs/heads/main/src/assets/circuits/black/silverstone-8.svg#gh-light-mode-only"
+       alt="black"
+       width="200" />
+  <img src="https://raw.githubusercontent.com/f1db/f1db/refs/heads/main/src/assets/circuits/black-outline/silverstone-8.svg#gh-light-mode-only"
+       alt="black-outline"
+       width="200" />
+  <img src="https://raw.githubusercontent.com/f1db/f1db/refs/heads/main/src/assets/circuits/white/silverstone-8.svg#gh-dark-mode-only"
+       alt="white"
+       width="200" />
+  <img src="https://raw.githubusercontent.com/f1db/f1db/refs/heads/main/src/assets/circuits/white-outline/silverstone-8.svg#gh-dark-mode-only"
+       alt="white-outline"
+       width="200" />
+</div>
 
 
 ## Community
 
 The F1DB community can be found on [GitHub Discussions](https://github.com/f1db/f1db/discussions), where you can ask and answer questions, voice ideas, and share your projects.
 
-Keep in touch with us by following us on [X](https://twitter.com/f1db_com) or [Bluesky](https://bsky.app/profile/f1db.com).
+Keep in touch with us by following us on [X (Twitter)](https://twitter.com/f1db_com) or [Bluesky](https://bsky.app/profile/f1db.com).
 
 
 ## Reporting Data Issues
@@ -125,7 +162,7 @@ or without running the tests (way faster):
 
     ./gradlew clean build -x test
 
-The build requires Java 21, running the tests requires an environment with Docker.
+The build requires Java 25, running the tests requires an environment with Docker.
 
 
 ## Releasing
@@ -135,12 +172,48 @@ The build requires Java 21, running the tests requires an environment with Docke
 Follow these steps:
 
 1. Update the version number in `gradle.properties`
-2. `git commit -am "Release v<version>"`
+2. `git commit -am "release: v<version>"`
 3. `git push`
-4. `git tag -a v<version> -m "Release v<version>"`
+4. `git tag -a v<version> -m "release: v<version>"`
 3. `git push origin v<version>`
 
 and the release action is automatically triggered by pushing the new tag.
+
+
+## Authors and Contributors
+
+- [Marcel Overdijk](https://github.com/marceloverdijk) – Creator and core maintainer of F1DB
+- [Jules Roy](https://github.com/julesr0y) – [Circuit SVG assets](https://github.com/f1db/f1db/tree/main/src/assets/circuits)
+
+For a full list of all contributors, see [GitHub Contributors](https://github.com/f1db/f1db/graphs/contributors).
+
+
+## Projects using F1DB
+
+- 🌐 [Apex Attribution](https://bolt-chaos.github.io/apex-attribution/) – Causal model separating driver skill from car performance, with an interactive "put any driver in any car" explorer
+- 🌐 [BonoMyWordsAreGone](https://bonomywordsaregone.com/) – Daily Formula 1 guessing Wordle-style games
+- 🌐 [F1+](https://formula1.plus/) – F1 Predictions, Live Standings & Race Intelligence
+- 🍎 [F1nally](https://apps.apple.com/us/app/f1nally/id1618275556) – iOS app to quickly view the F1 schedule and results
+- 📅 [F1-Kalender](https://f1-kalender.nl/) – Dutch website with F1 schedule, iCal feed, weather predictions and results
+- 🌐 [F1·versus](https://f1-versus.com/) – F1 GOAT calculator: build your own formula, see the all-time ranking, share the debate
+- ⚙️ [F1 GraphQL API](https://f1-graphql.davideladisa.it/) – Historical and real-time Formula 1 data accessible via GraphQL
+- 🌐 [F1 Points Tracker](https://kprinsloo-sports.github.io/f1-points-tracker/) - Driver and constructor points after every Grand Prix
+- 🌐 [F1 Speed](https://f1speed.one/) - F1® fan site, focused on presenting as much data from the beginning to today as possible
+- 🌐️ [fastestlap.io](https://fastestlap.io/) – Go-to source for Formula 1 history and statistics
+- 🌐 [FlatSpot.Club](https://flatspot.club/) – Comprehensive Formula 1 history website featuring biographies, events, teams, timelines and historical statistics
+- 🌐 [formula-rossa](https://formula-rossa.it/) - Italian F1® fan site that presents statistics, rankings, and a historical archive
+- 🌐 [GRIDBRIEF](https://gridbrief.net/) - Know the Weekend
+- 📱 [GridUP](https://play.google.com/store/apps/details?id=com.gridup.app) - Android app that displays scenarios for how each driver can win the F1 Championship
+- 🌐️ [Gridvex](https://gridvex.app/) – Modern F1 stats & data web app covering standings, schedules, race reports, head-to-head and more
+- ⚙️ [Gridvex API](https://api.gridvex.app/docs/api) - Free F1 REST API with comprehensive endpoints
+- 🤖 [OvertakeGP](https://play.google.com/store/apps/details?id=com.kkgosu.overtakegp) – OvertakeGP is a fast, focused Formula 1® companion that brings decades of racing data into one clean app
+- 🌐 [Pole Position Fantasy League](https://polepositionfantasyleague.com/) – Free F1 fantasy for you and your mates
+- 🌐 [RaceDataHub](http://www.racedatahub.com/) – Formula 1 results, standings and statistics
+- ⚙️ [RacingHub API](https://racinghub.net/api/v1/docs) – Free & open-source F1 REST API with Python/JS clients and MCP support
+- 🌐 [Scorewit F1](https://www.scorewit.com/f1) – Free daily Formula 1 history trivia with computed driver, constructor, season and circuit reference pages
+
+Are you using F1DB? We'd love to feature your project!\
+Please send us a message, create an [issue](https://github.com/f1db/f1db/issues/new), or open a pull request to add it here.
 
 
 ## License
@@ -152,8 +225,7 @@ F1DB is licensed under a [Creative Commons Attribution 4.0 International License
 
 [F1DB]: https://www.f1db.com
 [CalVer]: https://calver.org/
-[CC BY]: http://creativecommons.org/licenses/by/4.0/  
+[CC BY]: http://creativecommons.org/licenses/by/4.0/
 [CC BY Icon Compact]: https://i.creativecommons.org/l/by/4.0/80x15.png
 [CC BY Icon Normal]: https://i.creativecommons.org/l/by/4.0/88x31.png
 [CC BY Plaintext]: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
-[SQLiteStudio]: https://sqlitestudio.pl/

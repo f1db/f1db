@@ -6,12 +6,14 @@ grandPrixId: abu-dhabi
 officialName: Formula 1 Etihad Airways Abu Dhabi Grand Prix 2024
 qualifyingFormat: KNOCKOUT
 circuitId: yas-marina
+circuitLayoutId: yas-marina-2
 circuitType: RACE
 direction: ANTI_CLOCKWISE
 courseLength: 5.281
 turns: 16
 laps: 58
 distance: 306.183
+constructorsChampionshipDecider: true
 freePractice1Date: 2024-12-06
 freePractice1Time: 09:30
 freePractice2Date: 2024-12-06
@@ -20,4 +22,3 @@ freePractice3Date: 2024-12-07
 freePractice3Time: 10:30
 qualifyingDate: 2024-12-07
 qualifyingTime: 14:00
-constructorsChampionshipDecider: true

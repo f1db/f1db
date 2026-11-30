@@ -1,5 +1,5 @@
 {
-  "$id": "https://www.f1db.com/schema/v6.2.0/splitted/f1db-seasons-drivers.schema.json",
+  "$id": "https://www.f1db.com/schema/v6.5.0/splitted/f1db-seasons-drivers.schema.json",
   "$schema": "http://json-schema.org/draft-07/schema",
   "title": "F1DB",
   "description": "F1DB Seasons Drivers JSON Schema",
@@ -40,6 +40,11 @@
           "type": ["integer", "null"],
           "minimum": 1,
           "description": "The best finishing position achieved by the driver during the season."
+        },
+        "bestSprintRaceResult": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The best sprint race finishing position achieved by the driver during the season."
         },
         "totalRaceEntries": {
           "type": "integer",
@@ -82,6 +87,16 @@
           "minimum": 0,
           "description": "The total number of fastest laps set by the driver during the season."
         },
+        "totalSprintRaceStarts": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint races started by the driver during the season."
+        },
+        "totalSprintRaceWins": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint races won by the driver during the season."
+        },
         "totalDriverOfTheDay": {
           "type": "integer",
           "minimum": 0,
@@ -100,6 +115,7 @@
         "positionText",
         "bestStartingGridPosition",
         "bestRaceResult",
+        "bestSprintRaceResult",
         "totalRaceEntries",
         "totalRaceStarts",
         "totalRaceWins",
@@ -108,6 +124,8 @@
         "totalPoints",
         "totalPolePositions",
         "totalFastestLaps",
+        "totalSprintRaceStarts",
+        "totalSprintRaceWins",
         "totalDriverOfTheDay",
         "totalGrandSlams"
       ]

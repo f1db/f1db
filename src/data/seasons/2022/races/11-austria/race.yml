@@ -5,9 +5,14 @@ grandPrixId: austria
 officialName: Formula 1 Grosser Preis von Österreich 2022
 qualifyingFormat: SPRINT_RACE
 circuitId: spielberg
+circuitLayoutId: spielberg-3
 circuitType: RACE
 direction: CLOCKWISE
 courseLength: 4.318
 turns: 10
 laps: 71
 distance: 306.452
+sprintRaceLaps: 23
+sprintRaceDistance: 99.188
+sprintRaceScheduledLaps: 24
+sprintRaceScheduledDistance: 103.506

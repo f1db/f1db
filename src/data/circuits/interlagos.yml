@@ -2,7 +2,7 @@ id: interlagos
 name: José Carlos Pace
 fullName: Autódromo José Carlos Pace
 previousNames:
-  - Interlagos
+  - Autódromo de Interlagos
 type: RACE
 direction: ANTI_CLOCKWISE
 placeName: São Paulo
@@ -11,3 +11,10 @@ latitude: -23.701111
 longitude: -46.697222
 length: 4.309
 turns: 15
+layouts:
+  - id: interlagos-1 # 1973-1977, 1979-1980
+    length: 7.873
+    turns: 26
+  - id: interlagos-2 # 1990-present
+    length: 4.309
+    turns: 15

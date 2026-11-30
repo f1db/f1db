@@ -3,10 +3,10 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
     `java-gradle-plugin`
-    kotlin("jvm") version "2.1.20"
-    kotlin("kapt") version "2.1.20"
-    id("org.jooq.jooq-codegen-gradle") version "3.20.1"
-    id("org.jsonschema2pojo") version "1.2.2"
+    kotlin("jvm") version "2.3.21"
+    kotlin("kapt") version "2.3.21"
+    id("org.jooq.jooq-codegen-gradle") version "3.21.9"
+    id("org.jsonschema2pojo") version "1.3.3"
 }
 
 group = "com.f1db"
@@ -21,15 +21,15 @@ gradlePlugin {
     }
 }
 
-val jacksonVersion by extra("2.18.3")
-val jooqVersion by extra("3.20.2")
-val mapstructVersion by extra("1.6.3")
-val slf4jVersion by extra("2.0.16")
-val sqliteJdbcVersion by extra("3.49.1.0")
+val jacksonVersion = "2.22.0"
+val jooqVersion = "3.21.6"
+val mapstructVersion = "1.6.3"
+val slf4jVersion = "2.0.18"
+val sqliteJdbcVersion = "3.53.2.0"
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
@@ -60,7 +60,7 @@ dependencies {
 }
 
 sourceSets {
-    val main by getting {
+    getByName("main") {
         java {
             srcDir("build/generated-sources/jooq")
             srcDir("build/generated-sources/jsonschema2pojo")
@@ -98,7 +98,7 @@ jsonSchema2Pojo {
     targetDirectory = file("build/generated-sources/jsonschema2pojo")
     removeOldOutput = true
     targetPackage = "com.f1db.plugin.schema"
-    targetVersion = "21"
+    targetVersion = "25"
     dateTimeType = "java.time.OffsetDateTime"
     dateType = "java.time.LocalDate"
     timeType = "java.time.OffsetTime"
