@@ -24,8 +24,8 @@ Modern, interactive Formula 1 analytics dashboards built with React, Recharts, T
 ### Prerequisites
 
 - Node.js 18+ and npm
-- Python 3.7+ (for data generation)
-- PyYAML package: `pip install pyyaml`
+- [uv](https://docs.astral.sh/uv/) for data generation (it installs PyYAML on the fly)
+  - Or Python 3.9+ with PyYAML installed: `pip install pyyaml`
 
 ### Installation
 
@@ -42,7 +42,8 @@ Modern, interactive Formula 1 analytics dashboards built with React, Recharts, T
 3. **Generate data from F1DB**:
    ```bash
    npm run generate-data
-   # or directly: python3 scripts/generate-data.py
+   # or directly: uv run scripts/generate-data.py
+   # or, with PyYAML installed: python3 scripts/generate-data.py
    ```
 
 4. **Start the development server**:
@@ -69,15 +70,17 @@ dashboards/
 ├── src/
 │   ├── components/         # Reusable React components
 │   │   ├── DashboardLayout.jsx
+│   │   ├── SeasonSelect.jsx
 │   │   └── StatCard.jsx
 │   ├── dashboards/         # Dashboard pages
 │   │   ├── GeneralDashboard.jsx
 │   │   └── BestDriverDashboard.jsx
 │   ├── data/              # Generated JSON data files
-│   │   ├── current-season.json
+│   │   ├── seasons.json
 │   │   ├── driver-championships.json
 │   │   ├── constructor-championships.json
 │   │   ├── driver-stats.json
+│   │   ├── driver-greatness-index.json
 │   │   └── circuits.json
 │   ├── App.jsx            # Main app component with routing
 │   ├── main.jsx           # App entry point
@@ -96,11 +99,34 @@ dashboards/
 
 The `generate-data.py` script extracts data from the F1DB YAML files and creates optimized JSON files for the dashboards:
 
-- **current-season.json**: Latest season standings and recent races
+- **seasons.json**: Standings, races and podium/DNF/penalty stats for each season from 2025 onward, keyed by year. Feeds the season dropdown on the General Dashboard. `latestSeason` is the newest season with a race held.
 - **driver-championships.json**: Historical driver championship data
 - **constructor-championships.json**: Historical constructor championship data
 - **driver-stats.json**: Aggregated driver statistics (wins, poles, championships)
+- **driver-greatness-index.json**: Driver Greatness Index for every driver, plus `previousRank` / `previousDgi` (where each driver stood at the end of the season before the latest one), which feed the Season Impact card
 - **circuits.json**: Circuit information
+
+### Updating to New F1DB Data
+
+The F1 data in `../src/data` comes from the upstream [F1DB](https://github.com/f1db/f1db) repository (the `upstream` git remote). It is only ever pulled from, never pushed to. To bring in new races or a new season:
+
+```bash
+git fetch upstream
+git merge upstream/main        # dashboard files are never touched by upstream, so this merges cleanly
+cd dashboards
+npm run generate-data          # rewrites src/data/*.json
+npm run build                  # or npm run dev to check it locally
+```
+
+Nothing in the dashboard code needs editing: the season dropdown, the "Data updated through..." footer note and the Season Impact card all read from the regenerated JSON. A new season shows up in the dropdown as soon as its first race has been held.
+
+To see what the numbers looked like before a newer season was added:
+
+```bash
+uv run scripts/generate-data.py --through-season 2025 --output-dir /tmp/f1-through-2025
+```
+
+A season's champion is whoever tops its standings file, so a run made mid-season, before the title is settled, counts the current points leader as champion.
 
 ### Customizing Data Extraction
 

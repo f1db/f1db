@@ -14,9 +14,10 @@ your-react-project/
     ├── dashboards/
     │   └── GeneralDashboard.jsx      # Main dashboard component (copy from dashboards/src/dashboards/)
     ├── components/
-    │   └── StatCard.jsx              # Stat card component (copy from dashboards/src/components/)
+    │   ├── StatCard.jsx              # Stat card component (copy from dashboards/src/components/)
+    │   └── SeasonSelect.jsx          # Season dropdown used in the Season card
     └── data/                         # JSON data files (optional - see Step 4 for alternatives)
-        ├── current-season.json
+        ├── seasons.json
         ├── driver-championships.json
         ├── constructor-championships.json
         └── driver-stats.json
@@ -61,24 +62,15 @@ module.exports = {
 
 The current `GeneralDashboard.jsx` imports JSON directly. To make it reusable, modify it to accept optional props:
 
-**Change lines 7-10 from:**
+**The data imports at the top of the file can stay as a fallback:**
 ```jsx
-import currentSeasonData from '../data/current-season.json'
+import seasonsData from '../data/seasons.json'
 import driverChampionshipsData from '../data/driver-championships.json'
 import constructorChampionshipsData from '../data/constructor-championships.json'
 import driverStatsData from '../data/driver-stats.json'
 ```
 
-**To:**
-```jsx
-// Optional: Keep imports as fallback
-import currentSeasonData from '../data/current-season.json'
-import driverChampionshipsData from '../data/driver-championships.json'
-import constructorChampionshipsData from '../data/constructor-championships.json'
-import driverStatsData from '../data/driver-stats.json'
-```
-
-**Change the component signature (line 12) from:**
+**Change the component signature from:**
 ```jsx
 const GeneralDashboard = () => {
 ```
@@ -86,19 +78,22 @@ const GeneralDashboard = () => {
 **To:**
 ```jsx
 const GeneralDashboard = ({
-  currentSeason: propCurrentSeason,
+  seasons: propSeasons,
   driverChampionships: propDriverChampionships,
   constructorChampionships: propConstructorChampionships,
   driverStats: propDriverStats
 }) => {
+  // Use the seasons passed in, or fall back to the imported JSON
+  const seasonsSource = propSeasons || seasonsData
 ```
 
-**Update the useEffect (lines 19-31) to:**
+Then replace every other `seasonsData` inside the component with `seasonsSource` (the selected-season state, the season lookup, the two `<SeasonSelect>` elements and the SEO keywords).
+
+**Update the useEffect to:**
 ```jsx
 useEffect(() => {
   // If props provided, use them; otherwise use imported data
-  if (propCurrentSeason || propDriverChampionships || propConstructorChampionships || propDriverStats) {
-    setCurrentSeason(propCurrentSeason || null)
+  if (propDriverChampionships || propConstructorChampionships || propDriverStats) {
     setDriverChampionships(propDriverChampionships || [])
     setConstructorChampionships(propConstructorChampionships || [])
     setDriverStats(propDriverStats || [])
@@ -106,7 +101,6 @@ useEffect(() => {
   } else {
     // Fallback to imported JSON data (for backward compatibility)
     try {
-      setCurrentSeason(currentSeasonData)
       setDriverChampionships(driverChampionshipsData)
       setConstructorChampionships(constructorChampionshipsData)
       setDriverStats(driverStatsData)
@@ -116,7 +110,7 @@ useEffect(() => {
       setLoading(false)
     }
   }
-}, [propCurrentSeason, propDriverChampionships, propConstructorChampionships, propDriverStats])
+}, [propDriverChampionships, propConstructorChampionships, propDriverStats])
 ```
 
 ### Step 5: Use in Your Project
@@ -152,7 +146,7 @@ function App() {
 
   return (
     <GeneralDashboard
-      currentSeason={data.currentSeason}
+      seasons={data.seasons}
       driverChampionships={data.driverChampionships}
       constructorChampionships={data.constructorChampionships}
       driverStats={data.driverStats}
@@ -167,7 +161,7 @@ import GeneralDashboard from './dashboards/GeneralDashboard'
 
 function App() {
   const myData = {
-    currentSeason: { /* your data */ },
+    seasons: { /* your data */ },
     driverChampionships: [ /* your data */ ],
     constructorChampionships: [ /* your data */ ],
     driverStats: [ /* your data */ ]
@@ -235,16 +229,27 @@ The dashboard expects data in this format:
 
 ```javascript
 {
-  currentSeason: {
-    season: 2025,
-    totalRaces: 20,
-    uniqueDrivers: 21,
-    driverStandings: [...],
-    constructorStandings: [...],
-    podiumStats: [...],
-    dnfStats: [...],
-    timePenaltyStats: [...],
-    gridPenaltyStats: [...]
+  seasons: {
+    latestSeason: 2026,              // season shown first
+    availableSeasons: [2026, 2025],  // options in the season dropdown, newest first
+    seasons: {
+      "2026": {
+        season: 2026,
+        isComplete: false,           // false while races are still to be run
+        totalRounds: 23,             // races scheduled
+        totalRaces: 22,              // races held so far
+        lastRace: { round: 22, grandPrixId: "qatar", name: "Qatar Grand Prix", date: "2026-11-29" },
+        uniqueDrivers: 25,
+        driverStandings: [...],
+        constructorStandings: [...],
+        recentRaces: [...],
+        podiumStats: [...],
+        dnfStats: [...],
+        timePenaltyStats: [...],
+        gridPenaltyStats: [...]
+      },
+      "2025": { /* same shape */ }
+    }
   },
   driverChampionships: [...],
   constructorChampionships: [...],
