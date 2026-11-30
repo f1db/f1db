@@ -1,6 +1,15 @@
 import React, { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import StructuredData from './StructuredData'
+import seasonsData from '../data/seasons.json'
+
+// Footer note, taken from the generated data so it never goes stale
+const latestSeasonData = seasonsData.seasons?.[seasonsData.latestSeason]
+const dataUpdatedNote = !latestSeasonData
+  ? null
+  : latestSeasonData.isComplete
+    ? `Data updated through ${latestSeasonData.season} Season`
+    : `Data updated through the ${latestSeasonData.season} ${latestSeasonData.lastRace?.name} (round ${latestSeasonData.totalRaces} of ${latestSeasonData.totalRounds})`
 
 const DashboardLayout = ({ children }) => {
   const location = useLocation()
@@ -119,8 +128,12 @@ const DashboardLayout = ({ children }) => {
                 F1DB
               </a>
             </span>
-            <span className="hidden sm:inline">{' • '}</span>
-            <span>Data updated through 2025 Season</span>
+            {dataUpdatedNote && (
+              <>
+                <span className="hidden sm:inline">{' • '}</span>
+                <span>{dataUpdatedNote}</span>
+              </>
+            )}
           </p>
         </div>
       </footer>

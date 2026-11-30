@@ -4,14 +4,24 @@ import {
   XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer
 } from 'recharts'
 import StatCard from '../components/StatCard'
+import SeasonSelect from '../components/SeasonSelect'
 import SEO from '../components/SEO'
-import currentSeasonData from '../data/current-season.json'
+import seasonsData from '../data/seasons.json'
 import driverChampionshipsData from '../data/driver-championships.json'
 import constructorChampionshipsData from '../data/constructor-championships.json'
 import driverStatsData from '../data/driver-stats.json'
 
 const GeneralDashboard = () => {
-  const [currentSeason, setCurrentSeason] = useState(null)
+  // Season shown in the season-specific sections. Starts on the latest one;
+  // changed with the dropdown in the Season card.
+  const [selectedSeason, setSelectedSeason] = useState(seasonsData.latestSeason)
+  const currentSeason = seasonsData.seasons?.[selectedSeason] || null
+  const seasonStatus = !currentSeason
+    ? ''
+    : currentSeason.isComplete
+      ? 'Season complete'
+      : `In progress · ${currentSeason.totalRaces} of ${currentSeason.totalRounds} races`
+
   const [driverChampionships, setDriverChampionships] = useState([])
   const [constructorChampionships, setConstructorChampionships] = useState([])
   const [driverStats, setDriverStats] = useState([])
@@ -20,7 +30,6 @@ const GeneralDashboard = () => {
   useEffect(() => {
     // Load data directly from imports
     try {
-      setCurrentSeason(currentSeasonData)
       setDriverChampionships(driverChampionshipsData)
       setConstructorChampionships(constructorChampionshipsData)
       setDriverStats(driverStatsData)
@@ -102,7 +111,7 @@ const GeneralDashboard = () => {
       <SEO 
         title="F1 Analytics - General Dashboard | Formula 1 Statistics & Standings"
         description="Explore current Formula 1 season statistics, championship standings, driver and constructor performance, and comprehensive race data for all F1 seasons."
-        keywords="F1 standings, Formula 1 2025, F1 current season, F1 statistics, F1 championships, Formula 1 standings, F1 drivers, F1 constructors"
+        keywords={`F1 standings, Formula 1 ${seasonsData.latestSeason}, F1 current season, F1 statistics, F1 championships, Formula 1 standings, F1 drivers, F1 constructors`}
       />
       <div className="space-y-8">
         {/* Page Title */}
@@ -113,19 +122,36 @@ const GeneralDashboard = () => {
         </p>
       </div>
 
+      {/* Season picker for small screens (the stat cards below are hidden there) */}
+      {currentSeason && (
+        <div className="md:hidden dashboard-card flex items-center justify-between gap-4">
+          <div>
+            <p className="text-f1-lightGray text-sm font-medium">Season</p>
+            <p className="text-f1-lightGray text-xs mt-1">{seasonStatus}</p>
+          </div>
+          <SeasonSelect
+            size="sm"
+            seasons={seasonsData.availableSeasons}
+            value={selectedSeason}
+            onChange={setSelectedSeason}
+          />
+        </div>
+      )}
+
       {/* Top Stats */}
       {currentSeason && (
         <div className="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <StatCard title="Season" subtitle={seasonStatus} delay={0}>
+            <SeasonSelect
+              seasons={seasonsData.availableSeasons}
+              value={selectedSeason}
+              onChange={setSelectedSeason}
+            />
+          </StatCard>
           <StatCard
-            title="Current Season"
-            value={currentSeason.season}
-            subtitle="Races Completed"
-            delay={0}
-          />
-          <StatCard
-            title="Total Races"
+            title="Races Completed"
             value={currentSeason.totalRaces || 0}
-            subtitle="This season"
+            subtitle={`of ${currentSeason.totalRounds || currentSeason.totalRaces || 0} this season`}
             delay={100}
           />
           <StatCard
@@ -190,8 +216,10 @@ const GeneralDashboard = () => {
                   cx="50%"
                   cy="50%"
                   labelLine={false}
-                  label={({ constructorId, position }) =>
-                    `${position === 1 ? '🏆 ' : ''}${constructorId}`
+                  label={({ constructorId, position, percent }) =>
+                    // Slices under 3% are too thin to label without the names piling up
+                    // (hover still shows them)
+                    percent < 0.03 ? '' : `${position === 1 ? '🏆 ' : ''}${constructorId}`
                   }
                   outerRadius={100}
                   fill="#8884d8"
@@ -336,9 +364,9 @@ const GeneralDashboard = () => {
       {currentSeason && (
         <div className="space-y-6">
           <div className="dashboard-header">
-            <h2 className="text-3xl font-bold">2025 Season Statistics</h2>
+            <h2 className="text-3xl font-bold">{currentSeason.season} Season Statistics</h2>
             <p className="text-f1-lightGray text-base mt-2">
-              Detailed performance metrics for the current season
+              Detailed performance metrics for the {currentSeason.season} season
             </p>
           </div>
 

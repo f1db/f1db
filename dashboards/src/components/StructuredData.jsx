@@ -1,4 +1,8 @@
 import { useLocation } from 'react-router-dom'
+import seasonsData from '../data/seasons.json'
+
+// The data was last refreshed with the most recent race in the generated data
+const dataLastUpdated = seasonsData.seasons?.[seasonsData.latestSeason]?.lastRace?.date || "2025-01-15"
 
 /**
  * Structured Data Component - Adds JSON-LD schema markup for AI models
@@ -89,7 +93,7 @@ const StructuredData = () => {
             "name": "Jason Cozy"
           },
           "datePublished": "2025-01-01",
-          "dateModified": "2025-01-15",
+          "dateModified": dataLastUpdated,
           "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": `${baseUrl}/about`

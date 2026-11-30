@@ -7,6 +7,141 @@ import {
 import StatCard from '../components/StatCard'
 import SEO from '../components/SEO'
 import dgiData from '../data/driver-greatness-index.json'
+import seasonsData from '../data/seasons.json'
+
+// How many drivers the Season Impact card shows before "Show all"
+const SEASON_IMPACT_PREVIEW = 5
+
+/**
+ * Season Impact card: how the latest season has moved the drivers racing in it.
+ * Compares each driver's rank and DGI at the end of the previous season
+ * (previousRank / previousDgi, written by scripts/generate-data.py) with now.
+ */
+const SeasonImpactCard = ({ dgi, selectedDriver, onSelect }) => {
+  const [showAll, setShowAll] = useState(false)
+
+  const latestSeason = seasonsData.latestSeason
+  const seasonInfo = seasonsData.seasons?.[latestSeason]
+
+  // Drivers who raced in the latest season, in current ranking order
+  const rows = React.useMemo(() => {
+    return dgi
+      .map((driver, index) => ({ driver, rank: index + 1 }))
+      .filter(({ driver }) => driver.lastSeason === latestSeason)
+      .map(({ driver, rank }) => ({
+        driver,
+        rank,
+        isNew: driver.previousRank == null,
+        // Positive = moved up the ranking
+        rankChange: driver.previousRank == null ? null : driver.previousRank - rank,
+        dgiChange: driver.previousDgi == null ? null : driver.dgi - driver.previousDgi
+      }))
+  }, [dgi, latestSeason])
+
+  if (!latestSeason || rows.length === 0) return null
+
+  const visibleRows = showAll ? rows : rows.slice(0, SEASON_IMPACT_PREVIEW)
+  const nowLabel = !seasonInfo || seasonInfo.isComplete
+    ? `at the end of ${latestSeason}`
+    : `now, after the ${seasonInfo.lastRace?.name} (round ${seasonInfo.totalRaces} of ${seasonInfo.totalRounds})`
+
+  const formatDelta = (value) => `${value > 0 ? '+' : value < 0 ? '−' : ''}${Math.abs(value).toFixed(4)}`
+  const deltaColor = (value) => value > 0 ? 'text-green-400' : value < 0 ? 'text-red-400' : 'text-f1-lightGray'
+
+  return (
+    <div className="dashboard-card">
+      <h2 className="text-xl font-bold mb-2 text-f1-red">{latestSeason} Season Impact</h2>
+      <p className="text-f1-lightGray text-sm mb-4">
+        Where the drivers racing in {latestSeason} stood at the end of {latestSeason - 1} versus {nowLabel}.
+        Scores are measured against the all-time records, so a driver's DGI can dip when someone else raises a record.
+      </p>
+
+      {/* Column headings */}
+      <div className="grid grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4 sm:gap-x-8 px-3 pb-2 text-xs uppercase tracking-wide text-f1-lightGray" aria-hidden="true">
+        <span>Driver</span>
+        <span className="w-24 sm:w-32 text-right">Rank</span>
+        <span className="w-24 sm:w-44 text-right">DGI</span>
+      </div>
+
+      <ul className="space-y-2">
+        {visibleRows.map(({ driver, rank, isNew, rankChange, dgiChange }) => {
+          const isSelected = selectedDriver?.id === driver.id
+          const name = `${driver.firstName} ${driver.lastName}`
+          const rankSummary = isNew
+            ? `new this season, rank ${rank}`
+            : rankChange === 0
+              ? `rank ${rank}, unchanged`
+              : `rank ${rank}, ${rankChange > 0 ? 'up' : 'down'} ${Math.abs(rankChange)} from ${driver.previousRank}`
+          const dgiSummary = isNew
+            ? `DGI ${driver.dgi.toFixed(4)}`
+            : Math.abs(dgiChange) < 0.00005
+              ? `DGI ${driver.dgi.toFixed(4)}, unchanged`
+              : `DGI ${driver.dgi.toFixed(4)}, ${dgiChange > 0 ? 'up' : 'down'} ${Math.abs(dgiChange).toFixed(4)}`
+          return (
+            <li key={driver.id}>
+              <button
+                type="button"
+                onClick={() => onSelect(driver)}
+                aria-label={`${name}: ${rankSummary}; ${dgiSummary}. Show this driver's details.`}
+                className={`w-full grid grid-cols-[minmax(0,1fr)_auto_auto] gap-x-4 sm:gap-x-8 items-center text-left bg-f1-gray p-3 rounded-lg border transition-colors hover:border-f1-red/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-f1-red/60 ${
+                  isSelected ? 'border-yellow-400/70' : 'border-f1-gray/50'
+                }`}
+              >
+                <span className="font-bold text-white truncate">{name}</span>
+
+                {/* Rank: before -> now, with direction */}
+                <span className="w-24 sm:w-32 text-right">
+                  <span className="block text-white font-bold">
+                    {!isNew && <span className="hidden sm:inline text-f1-lightGray font-normal">#{driver.previousRank} → </span>}
+                    #{rank}
+                  </span>
+                  <span className={`block text-xs ${isNew ? 'text-yellow-400' : deltaColor(rankChange)}`}>
+                    {isNew
+                      ? 'NEW'
+                      : rankChange === 0
+                        ? 'No change'
+                        : `${rankChange > 0 ? '▲' : '▼'} ${Math.abs(rankChange)}`}
+                  </span>
+                </span>
+
+                {/* DGI: before -> now, with difference */}
+                <span className="w-24 sm:w-44 text-right">
+                  <span className="block text-white font-bold">
+                    {!isNew && <span className="hidden sm:inline text-f1-lightGray font-normal">{driver.previousDgi.toFixed(4)} → </span>}
+                    {driver.dgi.toFixed(4)}
+                  </span>
+                  <span className={`block text-xs ${isNew ? 'text-f1-lightGray' : deltaColor(dgiChange)}`}>
+                    {isNew ? 'First season' : formatDelta(dgiChange)}
+                  </span>
+                </span>
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+
+      {rows.length > SEASON_IMPACT_PREVIEW && (
+        <button
+          type="button"
+          onClick={() => setShowAll(!showAll)}
+          aria-expanded={showAll}
+          className="mt-4 w-full flex items-center justify-center gap-2 text-sm text-f1-lightGray hover:text-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-f1-red/60 rounded-lg py-2"
+        >
+          {showAll ? 'Show fewer' : `Show all ${rows.length} drivers from ${latestSeason}`}
+          <svg
+            className={`w-4 h-4 text-f1-red transition-transform ${showAll ? 'rotate-180' : ''}`}
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+      )}
+    </div>
+  )
+}
 
 // Custom Tooltip Component for DGI Chart (exported for reuse)
 export const DGITooltip = ({ active, payload }) => {
@@ -438,6 +573,13 @@ const BestDriverDashboard = () => {
           </div>
         </div>
       )}
+
+      {/* How the latest season moved the drivers racing in it */}
+      <SeasonImpactCard
+        dgi={dgi}
+        selectedDriver={selectedDriver}
+        onSelect={setSelectedDriver}
+      />
 
       {/* Main Visualization: Top 30 Drivers */}
       <div className="dashboard-card">
