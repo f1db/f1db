@@ -334,13 +334,13 @@
   reasonRetired: Electrical
   points:
   gridPosition: 20
-- position: DNF
+- position: DNS
   driverNumber: 29
   driverId: yannick-dalmas
   constructorId: lola
   engineManufacturerId: lamborghini
   tyreManufacturerId: goodyear
-  laps: 0
+  laps:
   time:
   timePenalty:
   gap:
