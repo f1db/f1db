@@ -1,9 +1,11 @@
 id: 1195
 round: 23
 date: 2027-12-05
+time:
 grandPrixId: qatar
 officialName: Formula 1 Qatar Airways Qatar Grand Prix 2027
 qualifyingFormat: KNOCKOUT
+sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: lusail
 circuitLayoutId: lusail-1
 circuitType: RACE
@@ -12,3 +14,11 @@ courseLength: 5.419
 turns: 16
 laps: 57
 distance: 308.611
+freePractice1Date: 2027-12-03
+freePractice1Time:
+sprintQualifyingDate: 2027-12-03
+sprintQualifyingTime:
+sprintRaceDate: 2027-12-04
+sprintRaceTime:
+qualifyingDate: 2027-12-04
+qualifyingTime:

@@ -1,9 +1,11 @@
 id: 1173
 round: 1
 date: 2027-03-14
+time:
 grandPrixId: bahrain
 officialName: Formula 1 Gulf Air Bahrain Grand Prix 2027
 qualifyingFormat: KNOCKOUT
+sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: bahrain
 circuitLayoutId: bahrain-1
 circuitType: RACE
@@ -12,3 +14,11 @@ courseLength: 5.412
 turns: 15
 laps: 57
 distance: 308.238
+freePractice1Date: 2027-03-12
+freePractice1Time:
+sprintQualifyingDate: 2027-03-12
+sprintQualifyingTime:
+sprintRaceDate: 2027-03-13
+sprintRaceTime:
+qualifyingDate: 2027-03-13
+qualifyingTime:

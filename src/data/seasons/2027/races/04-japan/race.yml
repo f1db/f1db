@@ -1,9 +1,11 @@
 id: 1176
 round: 4
 date: 2027-04-11
+time:
 grandPrixId: japan
 officialName: Formula 1 Lenovo Japanese Grand Prix 2027
 qualifyingFormat: KNOCKOUT
+sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: suzuka
 circuitLayoutId: suzuka-2
 circuitType: RACE
@@ -12,3 +14,11 @@ courseLength: 5.807
 turns: 18
 laps: 53
 distance: 307.471
+freePractice1Date: 2027-04-09
+freePractice1Time:
+sprintQualifyingDate: 2027-04-09
+sprintQualifyingTime:
+sprintRaceDate: 2027-04-10
+sprintRaceTime:
+qualifyingDate: 2027-04-10
+qualifyingTime:

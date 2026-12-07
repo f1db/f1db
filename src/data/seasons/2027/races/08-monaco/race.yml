@@ -1,9 +1,11 @@
 id: 1180
 round: 8
 date: 2027-06-06
+time:
 grandPrixId: monaco
 officialName: Formula 1 Louis Vuitton Grand Prix de Monaco 2027
 qualifyingFormat: KNOCKOUT
+sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: monaco
 circuitLayoutId: monaco-6
 circuitType: STREET
@@ -12,3 +14,11 @@ courseLength: 3.337
 turns: 19
 laps: 78
 distance: 260.286
+freePractice1Date: 2027-06-04
+freePractice1Time:
+sprintQualifyingDate: 2027-06-04
+sprintQualifyingTime:
+sprintRaceDate: 2027-06-05
+sprintRaceTime:
+qualifyingDate: 2027-06-05
+qualifyingTime:

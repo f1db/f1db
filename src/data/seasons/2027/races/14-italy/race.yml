@@ -1,9 +1,11 @@
 id: 1186
 round: 14
 date: 2027-09-05
+time:
 grandPrixId: italy
 officialName: Formula 1 Pirelli Gran Premio d'Italia 2027
 qualifyingFormat: KNOCKOUT
+sprintQualifyingFormat: SPRINT_SHOOTOUT
 circuitId: monza
 circuitLayoutId: monza-7
 circuitType: RACE
@@ -11,4 +13,12 @@ direction: CLOCKWISE
 courseLength: 5.793
 turns: 11
 laps: 53
-distance: 306.72
+distance: 306.720
+freePractice1Date: 2027-09-03
+freePractice1Time:
+sprintQualifyingDate: 2027-09-03
+sprintQualifyingTime:
+sprintRaceDate: 2027-09-04
+sprintRaceTime:
+qualifyingDate: 2027-09-04
+qualifyingTime:
