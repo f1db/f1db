@@ -42,6 +42,11 @@ Release artifacts are available in the following formats:
 - SQLite database
 
 
+## Notable changes in `>= v2027.00.0`
+
+- Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts.
+
+
 ## Notable changes in `>= v2026.8.2`
 
 - Added `sprintRaceLaps`, `sprintRaceDistance`, `sprintRaceScheduledLaps` and `sprintRaceScheduledDistance` properties to `Race` object.
