@@ -29,10 +29,6 @@ abstract class F1DBPlugin : Plugin<Project> {
         )
 
         distributions.all { distribution ->
-            // TODO: old zip distributions; remove later.
-            if (distribution.name.endsWith("-zip")) {
-                return@all
-            }
             val distributionName = distribution.name
             val packageJson = project.tasks.register("${distributionName}PackageJson") { task ->
                 val outputFile = project.layout.buildDirectory.file(

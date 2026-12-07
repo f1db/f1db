@@ -157,107 +157,6 @@ distributions {
             into("/")
         }
     }
-    // TODO: old zip distributions; remove later.
-    create("csv-zip") {
-        distributionBaseName.set("f1db-csv-zip")
-        contents {
-            from(layout.buildDirectory.dir("data/csv")) {
-                include("*.csv")
-            }
-            into("/")
-        }
-    }
-    create("json-single-zip") {
-        distributionBaseName.set("f1db-json-single-zip")
-        contents {
-            from(layout.buildDirectory.file("data/json/f1db.json"))
-            from(layout.projectDirectory.file("src/schema/current/single/f1db.schema.json"))
-            into("/")
-        }
-    }
-    create("json-splitted-zip") {
-        distributionBaseName.set("f1db-json-splitted-zip")
-        contents {
-            from(layout.buildDirectory.dir("data/json")) {
-                include("*.json")
-                exclude("f1db.json")
-            }
-            from(layout.projectDirectory.dir("src/schema/current/splitted")) {
-                include("*.schema.json")
-            }
-            into("/")
-        }
-    }
-    create("smile-single-zip") {
-        distributionBaseName.set("f1db-smile-single-zip")
-        contents {
-            from(layout.buildDirectory.file("data/smile/f1db.sml"))
-            from(layout.projectDirectory.file("src/schema/current/single/f1db.schema.json"))
-            into("/")
-        }
-    }
-    create("smile-splitted-zip") {
-        distributionBaseName.set("f1db-smile-splitted-zip")
-        contents {
-            from(layout.buildDirectory.dir("data/smile")) {
-                include("*.sml")
-                exclude("f1db.sml")
-            }
-            from(layout.projectDirectory.dir("src/schema/current/splitted")) {
-                include("*.schema.json")
-            }
-            into("/")
-        }
-    }
-    create("sql-mysql-zip") {
-        distributionBaseName.set("f1db-sql-mysql-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-mysql.sql"))
-            into("/")
-        }
-    }
-    create("sql-mysql-single-inserts-zip") {
-        distributionBaseName.set("f1db-sql-mysql-single-inserts-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-mysql-single-inserts.sql"))
-            into("/")
-        }
-    }
-    create("sql-postgresql-zip") {
-        distributionBaseName.set("f1db-sql-postgresql-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-postgresql.sql"))
-            into("/")
-        }
-    }
-    create("sql-postgresql-single-inserts-zip") {
-        distributionBaseName.set("f1db-sql-postgresql-single-inserts-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-postgresql-single-inserts.sql"))
-            into("/")
-        }
-    }
-    create("sql-sqlite-zip") {
-        distributionBaseName.set("f1db-sql-sqlite-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-sqlite.sql"))
-            into("/")
-        }
-    }
-    create("sql-sqlite-single-inserts-zip") {
-        distributionBaseName.set("f1db-sql-sqlite-single-inserts-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sql/f1db-sql-sqlite-single-inserts.sql"))
-            into("/")
-        }
-    }
-    create("sqlite-zip") {
-        distributionBaseName.set("f1db-sqlite-zip")
-        contents {
-            from(layout.buildDirectory.file("data/sqlite/f1db.db"))
-            into("/")
-        }
-    }
 }
 
 jreleaser {
@@ -309,55 +208,6 @@ jreleaser {
             setPath(layout.buildDirectory.file("distributions/f1db-sqlite-{{projectVersion}}.tgz").get().asFile.path)
             transform.set("f1db-sqlite.tgz")
         }
-        // TODO: old zip release artifacts; remove later.
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-csv-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-csv.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-json-single-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-json-single.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-json-splitted-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-json-splitted.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-smile-single-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-smile-single.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-smile-splitted-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-smile-splitted.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-mysql-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-mysql.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-mysql-single-inserts-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-mysql-single-inserts.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-postgresql-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-postgresql.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-postgresql-single-inserts-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-postgresql-single-inserts.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-sqlite-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-sqlite.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sql-sqlite-single-inserts-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sql-sqlite-single-inserts.zip")
-        }
-        artifact {
-            setPath(layout.buildDirectory.file("distributions/f1db-sqlite-zip-{{projectVersion}}.zip").get().asFile.path)
-            transform.set("f1db-sqlite.zip")
-        }
     }
     release {
         github {
@@ -378,15 +228,14 @@ jreleaser {
     }
 }
 
-// TODO: old zip distributions; disable later.
-// tasks.withType<Tar> {
-//     enabled = false
-// }
-
 tasks.withType<Tar> {
     archiveExtension.set("tgz")
     compression = Compression.GZIP
     isPreserveFileTimestamps = true
+}
+
+tasks.withType<Zip> {
+    enabled = false
 }
 
 tasks.withType<Test> {
