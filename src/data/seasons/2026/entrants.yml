@@ -1,4 +1,4 @@
-- entrantId: aston-martin-aramco-formula-one-team
+- entrantId: aston-martin-aramco-f1-team
   countryId: united-kingdom
   constructorId: aston-martin
   engineManufacturerId: honda
@@ -49,7 +49,7 @@
     - driverId: freddie-slater
       rounds:
       testDriver: true
-- entrantId: bwt-alpine-formula-one-team
+- entrantId: bwt-alpine-f1-team
   countryId: france
   constructorId: alpine
   engineManufacturerId: mercedes
@@ -97,7 +97,7 @@
     - driverId: leonardo-fornaroli
       rounds:
       testDriver: true
-- entrantId: mercedes-amg-petronas-formula-one-team
+- entrantId: mercedes-amg-petronas-f1-team
   countryId: germany
   constructorId: mercedes
   engineManufacturerId: mercedes
@@ -161,7 +161,7 @@
       testDriver: true
     - driverId: rafael-camara
       rounds: 20-23
-- entrantId: visa-cash-app-racing-bulls-formula-one-team
+- entrantId: visa-cash-app-racing-bulls-f1-team
   countryId: italy
   constructorId: racing-bulls
   engineManufacturerId: red-bull-ford
