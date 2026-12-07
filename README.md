@@ -44,7 +44,7 @@ Release artifacts are available in the following formats:
 
 ## Notable changes in `>= v2027.00.0`
 
-- Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts.
+- Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
 
 
 ## Notable changes in `>= v2026.8.2`
