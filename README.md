@@ -48,22 +48,6 @@ Release artifacts are available in the following formats:
 - Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
 
 
-## Notable changes in `>= v2026.8.2`
-
-- Added `sprintRaceLaps`, `sprintRaceDistance`, `sprintRaceScheduledLaps` and `sprintRaceScheduledDistance` properties to `Race` object.
-
-To accommodate this change the JSON Schema is bumped to version `v6.5.0`.
-
-
-## Notable changes in `>= v2026.0.1`
-
-- Added new `CircuitLayout` object.
-- Added `layouts` property to `Circuit` object.
-- Added `circuitLayoutId` property to `Race` object.
-
-To accommodate this change the JSON Schema is bumped to version `v6.4.0`.
-
-
 ## F1DB JSON Schema
 
 The main [`f1db.schema.json`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/current/single/f1db.schema.json)
