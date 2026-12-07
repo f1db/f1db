@@ -20,7 +20,7 @@ abstract class F1DBGenerateDistributionsTask : DefaultTask() {
 
     init {
         group = "Generate"
-        description = "Generates the F1DB distribution files (csv, json, smile, sql, sqlite)."
+        description = "Generates the F1DB distribution files (csv, json, sql, sqlite)."
     }
 
     @get:Internal

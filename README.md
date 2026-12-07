@@ -36,7 +36,6 @@ Release artifacts are available in the following formats:
 - CSV
 - JSON
 - JSON splitted (multiple data files)
-- Smile (binary variant of the JSON format)
 - SQL (MySQL, PostgreSQL or SQLite .sql dump files to create and populate a custom database)
 - SQL with single inserts (much smaller .sql dump files with single insert per table; better performance but not supported by all platforms)
 - SQLite database
@@ -44,7 +43,7 @@ Release artifacts are available in the following formats:
 
 ## Notable changes in `>= v2027.00.0`
 
-- Switched from `.zip` to (npm-compatible) `.tgz` release artifacts ([#167](https://github.com/f1db/f1db/discussions/167)).
+- Switched from `.zip` to (npm-compatible) `.tgz` release artifacts and removed Smile artifacts ([#167](https://github.com/f1db/f1db/discussions/167)).
 - Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
 
 
@@ -55,8 +54,6 @@ schema file contains all F1DB object definitions and serves as the main document
 
 For the splitted distributions the [splitted](https://github.com/f1db/f1db/tree/main/src/schema/current/splitted)
 schema files must be used.
-
-Both the JSON and Smile artifacts validate against the F1DB Json Schema.
 
 See the [Changelog](./CHANGELOG.md) for details about schema changes and version compatibility.
 
