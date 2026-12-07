@@ -1,8 +1,8 @@
 plugins {
     distribution
-    kotlin("jvm") version "2.3.21"
+    kotlin("jvm") version "2.5.0"
     id("com.f1db")
-    id("org.jreleaser") version "1.26.0"
+    id("org.jreleaser") version "1.27.0"
 }
 
 group = "com.f1db"
@@ -13,9 +13,9 @@ val currentSeasonFinishedProperty = project.property("currentSeasonFinished") as
 val joyVersion = "2.1.0"
 val junitVersion = "6.1.3"
 val justifyVersion = "3.1.0"
-val kotestVersion = "6.2.5"
+val kotestVersion = "6.2.7"
 val mysqlConnectorJavaVersion = "8.0.33"
-val postgresqlVersion = "42.7.14"
+val postgresqlVersion = "42.7.15"
 val testcontainersVersion = "1.21.4"
 
 f1db {

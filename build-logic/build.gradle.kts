@@ -3,9 +3,9 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
     `java-gradle-plugin`
-    kotlin("jvm") version "2.3.21"
-    kotlin("kapt") version "2.3.21"
-    id("org.jooq.jooq-codegen-gradle") version "3.21.9"
+    kotlin("jvm") version "2.5.0"
+    kotlin("kapt") version "2.5.0"
+    id("org.jooq.jooq-codegen-gradle") version "3.21.10"
     id("org.jsonschema2pojo") version "1.3.3"
 }
 
@@ -21,11 +21,11 @@ gradlePlugin {
     }
 }
 
-val jacksonVersion = "2.22.0"
-val jooqVersion = "3.21.6"
+val jacksonVersion = "2.23.0"
+val jooqVersion = "3.21.10"
 val mapstructVersion = "1.6.3"
-val slf4jVersion = "2.0.18"
-val sqliteJdbcVersion = "3.53.2.0"
+val slf4jVersion = "2.0.20"
+val sqliteJdbcVersion = "3.54.1.0"
 
 java {
     toolchain {
