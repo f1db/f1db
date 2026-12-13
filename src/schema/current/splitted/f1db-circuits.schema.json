@@ -1,5 +1,5 @@
 {
-  "$id": "https://www.f1db.com/schema/v6.5.0/splitted/f1db-circuits.schema.json",
+  "$id": "https://www.f1db.com/schema/v7.0.0/splitted/f1db-circuits.schema.json",
   "$schema": "http://json-schema.org/draft-07/schema",
   "title": "F1DB",
   "description": "F1DB Circuits JSON Schema",
@@ -23,14 +23,7 @@
         },
         "fullName": {
           "type": "string",
-          "description": "The full official name of the circuit."
-        },
-        "previousNames": {
-          "type": ["array", "null"],
-          "items": {
-            "type": "string"
-          },
-          "description": "The previous names used for the circuit."
+          "description": "The full name of the circuit."
         },
         "type": {
           "$ref": "#/definitions/CircuitType",
@@ -80,7 +73,6 @@
         "id",
         "name",
         "fullName",
-        "previousNames",
         "type",
         "direction",
         "placeName",

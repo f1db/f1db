@@ -2,10 +2,22 @@ id: buenos-aires
 name: Juan y Oscar Gálvez
 fullName: Autódromo Juan y Oscar Gálvez
 previousNames:
-  - Autódromo 17 de Octubre
-  - Autódromo Municipal Ciudad de Buenos Aires
-  - Autódromo Municipal del Parque Almirante Brown de la Ciudad de Buenos Aires
-  - Autódromo Oscar Alfredo Gálvez
+  - name: 17 de Octubre
+    fullName: Autódromo 17 de Octubre
+    yearFrom: 1952
+    yearTo: 1955
+  - name: Buenos Aires
+    fullName: Autódromo Municipal Ciudad de Buenos Aires
+    yearFrom: 1956
+    yearTo: 1964
+  - name: Parque Almirante Brown
+    fullName: Autódromo Municipal del Parque Almirante Brown de la Ciudad de Buenos Aires
+    yearFrom: 1965
+    yearTo: 1988
+  - name: Oscar Alfredo Gálvez
+    fullName: Autódromo Oscar Alfredo Gálvez
+    yearFrom: 1989
+    yearTo: 2008
 type: RACE
 direction: CLOCKWISE
 placeName: Buenos Aires

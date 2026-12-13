@@ -2,9 +2,10 @@ id: sirius
 name: Sirius
 fullName: Sirius Autodrom
 previousNames:
-  - Sochi International Street Circuit
-  - Sochi Olympic Park Circuit
-  - Sochi Autodrom
+  - name: Sochi
+    fullName: Sochi Autodrom
+    yearFrom: 2014
+    yearTo: 2023
 type: ROAD
 direction: CLOCKWISE
 placeName: Sirius

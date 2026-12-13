@@ -1,7 +1,19 @@
 id: hockenheimring
 name: Hockenheimring
-fullName: Hockenheimring
+fullName: Hockenheimring Baden-Württemberg
 previousNames:
+  - name: Hockenheimer-Dreieck
+    fullName: Hockenheimer-Dreieck
+    yearFrom: 1932
+    yearTo: 1937
+  - name: Kurpfalzring
+    fullName: Kurpfalzring
+    yearFrom: 1938
+    yearTo: 1946
+  - name: Hockenheimring
+    fullName: Hockenheimring
+    yearFrom: 1947
+    yearTo: 2001
 type: RACE
 direction: CLOCKWISE
 placeName: Hockenheim

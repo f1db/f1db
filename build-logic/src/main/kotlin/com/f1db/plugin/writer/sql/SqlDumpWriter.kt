@@ -7,6 +7,7 @@ import com.f1db.plugin.writer.sql.Tables.*
 import com.f1db.plugin.writer.sql.mapper.chassisMapper
 import com.f1db.plugin.writer.sql.mapper.circuitLayoutMapper
 import com.f1db.plugin.writer.sql.mapper.circuitMapper
+import com.f1db.plugin.writer.sql.mapper.circuitPreviousNameMapper
 import com.f1db.plugin.writer.sql.mapper.constructorChronologyMapper
 import com.f1db.plugin.writer.sql.mapper.constructorMapper
 import com.f1db.plugin.writer.sql.mapper.continentMapper
@@ -121,6 +122,7 @@ class SqlDumpWriter(
             writeInserts(ctx, out, TYRE_MANUFACTURER, tyreManufacturerMapper.unmap(db.splitted.tyreManufacturers), singleInserts)
             writeInserts(ctx, out, ENTRANT, entrantMapper.unmap(db.splitted.entrants), singleInserts)
             writeInserts(ctx, out, CIRCUIT, circuitMapper.unmap(db.splitted.circuits), singleInserts)
+            writeInserts(ctx, out, CIRCUIT_PREVIOUS_NAME, circuitPreviousNameMapper.unmap(db.splitted.circuitPreviousNames), singleInserts)
             writeInserts(ctx, out, CIRCUIT_LAYOUT, circuitLayoutMapper.unmap(db.splitted.circuitLayouts), singleInserts)
             writeInserts(ctx, out, GRAND_PRIX, grandPrixMapper.unmap(db.splitted.grandsPrix), singleInserts)
             writeInserts(ctx, out, SEASON, seasonMapper.unmap(db.splitted.seasons), singleInserts)

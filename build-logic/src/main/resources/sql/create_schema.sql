@@ -272,8 +272,6 @@ CREATE TABLE "circuit"
 , "name_normalized" VARCHAR(100) NOT NULL
 , "full_name" VARCHAR(100) NOT NULL
 , "full_name_normalized" VARCHAR(100) NOT NULL
-, "previous_names" VARCHAR(255)
-, "previous_names_normalized" VARCHAR(255)
 , "type" VARCHAR(6) NOT NULL
 , "direction" VARCHAR(14) NOT NULL
 , "place_name" VARCHAR(100) NOT NULL
@@ -297,6 +295,23 @@ CREATE INDEX "crct_direction_idx" ON "circuit" ("direction");
 CREATE INDEX "crct_place_name_idx" ON "circuit" ("place_name");
 CREATE INDEX "crct_place_name_normalized_idx" ON "circuit" ("place_name_normalized");
 CREATE INDEX "crct_country_id_idx" ON "circuit" ("country_id");
+
+CREATE TABLE "circuit_previous_name"
+( "circuit_id" VARCHAR(100) NOT NULL
+, "position_display_order" INTEGER NOT NULL
+, "name" VARCHAR(100) NOT NULL
+, "name_normalized" VARCHAR(100) NOT NULL
+, "full_name" VARCHAR(100) NOT NULL
+, "full_name_normalized" VARCHAR(100) NOT NULL
+, "year_from" INTEGER NOT NULL
+, "year_to" INTEGER NOT NULL
+, CONSTRAINT "ctpn" PRIMARY KEY ("circuit_id", "position_display_order")
+, CONSTRAINT "ctpn_circuit_id_year_from_uk" UNIQUE ("circuit_id", "year_from")
+, CONSTRAINT "ctpn_circuit_id_fk" FOREIGN KEY ("circuit_id") REFERENCES "circuit" ("id")
+);
+
+CREATE INDEX "ctpn_position_display_order_idx" ON "circuit_previous_name" ("position_display_order");
+CREATE INDEX "ctpn_circuit_id_idx" ON "circuit_previous_name" ("circuit_id");
 
 CREATE TABLE "circuit_layout"
 ( "id" VARCHAR(100) NOT NULL
@@ -614,6 +629,10 @@ CREATE TABLE "race"
 , "sprint_qualifying_format" VARCHAR(20)
 , "circuit_id" VARCHAR(100) NOT NULL
 , "circuit_layout_id" VARCHAR(100) NOT NULL
+, "circuit_name" VARCHAR(100) NOT NULL
+, "circuit_name_normalized" VARCHAR(100) NOT NULL
+, "circuit_full_name" VARCHAR(100) NOT NULL
+, "circuit_full_name_normalized" VARCHAR(100) NOT NULL
 , "circuit_type" VARCHAR(6) NOT NULL
 , "direction" VARCHAR(14) NOT NULL
 , "course_length" DECIMAL(6,3) NOT NULL
@@ -667,6 +686,10 @@ CREATE INDEX "race_official_name_normalized_idx" ON "race" ("official_name_norma
 CREATE INDEX "race_qualifying_format_idx" ON "race" ("qualifying_format");
 CREATE INDEX "race_sprint_qualifying_format_idx" ON "race" ("sprint_qualifying_format");
 CREATE INDEX "race_circuit_id_idx" ON "race" ("circuit_id");
+CREATE INDEX "race_circuit_name_idx" ON "race" ("circuit_name");
+CREATE INDEX "race_circuit_name_normalized_idx" ON "race" ("circuit_name_normalized");
+CREATE INDEX "race_circuit_full_name_idx" ON "race" ("circuit_full_name");
+CREATE INDEX "race_circuit_full_name_normalized_idx" ON "race" ("circuit_full_name_normalized");
 CREATE INDEX "race_circuit_layout_id_idx" ON "race" ("circuit_layout_id");
 CREATE INDEX "race_circuit_type_idx" ON "race" ("circuit_type");
 CREATE INDEX "race_direction_idx" ON "race" ("direction");

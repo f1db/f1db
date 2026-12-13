@@ -1,8 +1,11 @@
 id: interlagos
-name: José Carlos Pace
+name: Interlagos
 fullName: Autódromo José Carlos Pace
 previousNames:
-  - Autódromo de Interlagos
+  - name: Interlagos
+    fullName: Autódromo de Interlagos
+    yearFrom: 1940
+    yearTo: 1984
 type: RACE
 direction: ANTI_CLOCKWISE
 placeName: São Paulo
