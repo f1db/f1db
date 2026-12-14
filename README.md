@@ -49,6 +49,8 @@ Release artifacts are available in the following formats:
 - Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
 - Added `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
 
+To accommodate this change the JSON Schema is updated to version `v7.0.0`.
+
 
 ## F1DB JSON Schema
 
