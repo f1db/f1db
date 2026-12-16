@@ -45,6 +45,11 @@ Release artifacts are available in the following formats:
 
 - Switched from `.zip` to (npm-compatible) `.tgz` release artifacts and removed Smile artifacts ([#167](https://github.com/f1db/f1db/discussions/167)).
 - Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
+- Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
+- Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
+- Added `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
+
+To accommodate this change the JSON Schema is updated to version `v7.0.0`.
 
 
 ## F1DB JSON Schema

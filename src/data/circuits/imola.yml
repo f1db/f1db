@@ -1,9 +1,15 @@
 id: imola
-name: Enzo e Dino Ferrari
+name: Imola
 fullName: Autodromo Internazionale Enzo e Dino Ferrari
 previousNames:
-  - Autodromo di Imola
-  - Autodromo Dino Ferrari
+  - name: Imola
+    fullName: Autodromo di Imola
+    yearFrom: 1953
+    yearTo: 1956
+  - name: Imola
+    fullName: Autodromo Dino Ferrari
+    yearFrom: 1957
+    yearTo: 1988
 type: RACE
 direction: ANTI_CLOCKWISE
 placeName: Imola

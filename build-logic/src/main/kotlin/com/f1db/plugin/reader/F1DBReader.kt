@@ -14,6 +14,7 @@ import com.f1db.plugin.reader.databind.SeasonEntrantConstructorDeserializer
 import com.f1db.plugin.reader.databind.SeasonEntrantDeserializer
 import com.f1db.plugin.reader.databind.SeasonEntrantDriverMixIn
 import com.f1db.plugin.reader.databind.StartingGridPositionMixIn
+import com.f1db.plugin.schema.single.Circuit
 import com.f1db.plugin.schema.single.DriverOfTheDayResult
 import com.f1db.plugin.schema.single.F1db
 import com.f1db.plugin.schema.single.FastestLap
@@ -204,6 +205,9 @@ class F1DBReader(
         }
 
         db.circuits.forEach { circuit ->
+            circuit.previousNames?.forEachIndexed { index, previousName ->
+                previousName.positionDisplayOrder = index + 1
+            }
             circuit.totalRacesHeld = 0
 
             // If a circuit has layouts but none is effective,
@@ -402,6 +406,15 @@ class F1DBReader(
             var constructorsChampionshipDecider = races.firstOrNull { it.constructorsChampionshipDecider == true }
 
             races.forEach { race ->
+
+                var circuit = db.circuits.firstOrNull { it.id == race.circuitId }
+
+                // Enrich circuit name and full name.
+
+                if (circuit != null) {
+                    race.circuitName = resolveCircuitName(circuit, year)
+                    race.circuitFullName = resolveCircuitFullName(circuit, year)
+                }
 
                 // Enrich pre-qualifying results.
 
@@ -968,6 +981,18 @@ class F1DBReader(
 
         return db
     }
+
+    private fun resolveCircuitName(circuit: Circuit, year: Int): String =
+        circuit.previousNames
+            ?.firstOrNull { year in it.yearFrom..it.yearTo }
+            ?.name
+            ?: circuit.name
+
+    private fun resolveCircuitFullName(circuit: Circuit, year: Int): String =
+        circuit.previousNames
+            ?.firstOrNull { year in it.yearFrom..it.yearTo }
+            ?.fullName
+            ?: circuit.fullName
 
     private fun resolveBestPosition(currentBestPosition: Int?, newPosition: Int): Int {
         return min(currentBestPosition ?: newPosition, newPosition)

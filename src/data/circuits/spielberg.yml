@@ -2,8 +2,14 @@ id: spielberg
 name: Red Bull Ring
 fullName: Red Bull Ring
 previousNames:
-  - Österreichring
-  - A1-Ring
+  - name: Österreichring
+    fullName: Österreichring
+    yearFrom: 1969
+    yearTo: 1995
+  - name: A1-Ring
+    fullName: A1-Ring
+    yearFrom: 1996
+    yearTo: 2010
 type: RACE
 direction: CLOCKWISE
 placeName: Spielberg

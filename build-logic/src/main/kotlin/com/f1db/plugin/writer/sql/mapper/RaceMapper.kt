@@ -15,6 +15,8 @@ import org.mapstruct.Mapping
 interface RaceMapper : RecordUnmapper<Race, RaceRecord> {
 
     @Mapping(target = "officialNameNormalized", source = "officialName", qualifiedByName = ["normalize"])
+    @Mapping(target = "circuitNameNormalized", source = "circuitName", qualifiedByName = ["normalize"])
+    @Mapping(target = "circuitFullNameNormalized", source = "circuitFullName", qualifiedByName = ["normalize"])
     @Mapping(target = "freePractice_1Date", source = "freePractice1Date")
     @Mapping(target = "freePractice_1Time", source = "freePractice1Time")
     @Mapping(target = "freePractice_2Date", source = "freePractice2Date")

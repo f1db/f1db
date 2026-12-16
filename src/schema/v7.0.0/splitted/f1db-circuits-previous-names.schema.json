@@ -1,0 +1,51 @@
+{
+  "$id": "https://www.f1db.com/schema/v7.0.0/splitted/f1db-circuits-previous-names.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "F1DB",
+  "description": "F1DB Circuits Previous Names JSON Schema",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/CircuitPreviousName"
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "CircuitPreviousName": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "circuitId": {
+          "type": "string",
+          "description": "The identifier of the circuit."
+        },
+        "positionDisplayOrder": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The display order of the previous name within the circuit's chronological naming history."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the circuit, typically used for display purposes."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "The full name of the circuit."
+        },
+        "yearFrom": {
+          "type": "integer",
+          "description": "The year from."
+        },
+        "yearTo": {
+          "type": "integer",
+          "description": "The year to."
+        }
+      },
+      "required": [
+        "circuitId",
+        "name",
+        "fullName",
+        "yearFrom",
+        "yearTo"
+      ]
+    }
+  }
+}
