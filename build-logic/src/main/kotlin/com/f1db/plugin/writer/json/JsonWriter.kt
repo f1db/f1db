@@ -68,6 +68,7 @@ class JsonWriter(
         write("f1db-races-sprint-qualifying-results.json", db.splitted.raceSprintQualifyingResults)
         write("f1db-races-sprint-starting-grid-positions.json", db.splitted.raceSprintStartingGridPositions)
         write("f1db-races-sprint-race-results.json", db.splitted.raceSprintRaceResults)
+        write("f1db-races-sprint-fastest-laps.json", db.splitted.raceSprintFastestLaps)
         write("f1db-races-warming-up-results.json", db.splitted.raceWarmingUpResults)
         write("f1db-races-starting-grid-positions.json", db.splitted.raceStartingGridPositions)
         write("f1db-races-race-results.json", db.splitted.raceRaceResults)

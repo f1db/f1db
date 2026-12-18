@@ -331,6 +331,11 @@ class F1DbSplitted(private val db: F1db) {
                 .filter { it.sprintRaceResults != null }
                 .flatMap { race -> raceRaceResultMapper.toSplittedRaceResults(race.sprintRaceResults, race) }
 
+    val raceSprintFastestLaps: List<FastestLap>
+        get() = db.races
+            .filter { it.sprintFastestLaps != null }
+            .flatMap { race -> raceFastestLapMapper.toSplittedFastestLaps(race.sprintFastestLaps, race) }
+
     val raceWarmingUpResults: List<PracticeResult>
         get() = db.races
                 .filter { it.warmingUpResults != null }

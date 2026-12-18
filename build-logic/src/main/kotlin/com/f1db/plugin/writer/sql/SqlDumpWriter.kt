@@ -150,6 +150,7 @@ class SqlDumpWriter(
             writeInserts(ctx, out, RACE_DATA, raceQualifyingResultMapper.unmap(db.splitted.raceSprintQualifyingResults, RaceDataType.SPRINT_QUALIFYING_RESULT), singleInserts)
             writeInserts(ctx, out, RACE_DATA, raceStartingGridPositionMapper.unmap(db.splitted.raceSprintStartingGridPositions, RaceDataType.SPRINT_STARTING_GRID_POSITION), singleInserts)
             writeInserts(ctx, out, RACE_DATA, raceRaceResultMapper.unmap(db.splitted.raceSprintRaceResults, RaceDataType.SPRINT_RACE_RESULT), singleInserts)
+            writeInserts(ctx, out, RACE_DATA, raceFastestLapMapper.unmap(db.splitted.raceSprintFastestLaps, RaceDataType.SPRINT_FASTEST_LAP), singleInserts)
             writeInserts(ctx, out, RACE_DATA, racePracticeResultMapper.unmap(db.splitted.raceWarmingUpResults, RaceDataType.WARMING_UP_RESULT), singleInserts)
             writeInserts(ctx, out, RACE_DATA, raceStartingGridPositionMapper.unmap(db.splitted.raceStartingGridPositions, RaceDataType.STARTING_GRID_POSITION), singleInserts)
             writeInserts(ctx, out, RACE_DATA, raceRaceResultMapper.unmap(db.splitted.raceRaceResults, RaceDataType.RACE_RESULT), singleInserts)

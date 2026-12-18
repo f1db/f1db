@@ -53,6 +53,7 @@ fun getAllViews(): List<TableImpl<*>> {
         SPRINT_QUALIFYING_RESULT,
         SPRINT_STARTING_GRID_POSITION,
         SPRINT_RACE_RESULT,
+        SPRINT_FASTEST_LAP,
         WARMING_UP_RESULT,
         STARTING_GRID_POSITION,
         RACE_RESULT,

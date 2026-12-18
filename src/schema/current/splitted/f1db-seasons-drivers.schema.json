@@ -41,6 +41,11 @@
           "minimum": 1,
           "description": "The best finishing position achieved by the driver during the season."
         },
+        "bestSprintStartingGridPosition": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The best sprint race starting grid position achieved by the driver during the season."
+        },
         "bestSprintRaceResult": {
           "type": ["integer", "null"],
           "minimum": 1,
@@ -97,6 +102,16 @@
           "minimum": 0,
           "description": "The total number of sprint races won by the driver during the season."
         },
+        "totalSprintRaceLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps completed by the driver during the season."
+        },
+        "totalSprintFastestLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint fastest laps set by the driver during the season."
+        },
         "totalDriverOfTheDay": {
           "type": "integer",
           "minimum": 0,
@@ -115,6 +130,7 @@
         "positionText",
         "bestStartingGridPosition",
         "bestRaceResult",
+        "bestSprintStartingGridPosition",
         "bestSprintRaceResult",
         "totalRaceEntries",
         "totalRaceStarts",
@@ -126,6 +142,8 @@
         "totalFastestLaps",
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
+        "totalSprintRaceLaps",
+        "totalSprintFastestLaps",
         "totalDriverOfTheDay",
         "totalGrandSlams"
       ]

@@ -44,6 +44,11 @@
           "minimum": 1,
           "description": "The best finishing position achieved by the constructor in a race."
         },
+        "bestSprintStartingGridPosition": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The best starting grid position achieved by the constructor in a sprint race."
+        },
         "bestSprintRaceResult": {
           "type": ["integer", "null"],
           "minimum": 1,
@@ -120,6 +125,16 @@
           "type": "integer",
           "minimum": 0,
           "description": "The total number of sprint races won by the constructor."
+        },
+        "totalSprintRaceLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps completed by the constructor."
+        },
+        "totalSprintFastestLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint fastest laps set by the constructor."
         }
       },
       "required": [
@@ -130,6 +145,7 @@
         "bestChampionshipPosition",
         "bestStartingGridPosition",
         "bestRaceResult",
+        "bestSprintStartingGridPosition",
         "bestSprintRaceResult",
         "totalChampionshipWins",
         "totalRaceEntries",
@@ -144,7 +160,9 @@
         "totalPolePositions",
         "totalFastestLaps",
         "totalSprintRaceStarts",
-        "totalSprintRaceWins"
+        "totalSprintRaceWins",
+        "totalSprintRaceLaps",
+        "totalSprintFastestLaps"
       ]
     }
   }
