@@ -1001,10 +1001,6 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "circuitId": {
-          "type": "string",
-          "description": "The identifier of the circuit."
-        },
         "positionDisplayOrder": {
           "type": "integer",
           "minimum": 1,
@@ -1028,7 +1024,6 @@
         }
       },
       "required": [
-        "circuitId",
         "name",
         "fullName",
         "yearFrom",
