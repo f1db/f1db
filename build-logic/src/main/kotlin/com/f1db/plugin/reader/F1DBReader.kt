@@ -120,6 +120,7 @@ class F1DBReader(
                 race.sprintQualifyingResults = readValues(raceDir, "sprint-qualifying-results.yml")
                 race.sprintStartingGridPositions = readValues(raceDir, "sprint-starting-grid-positions.yml")
                 race.sprintRaceResults = readValues(raceDir, "sprint-race-results.yml")
+                race.sprintFastestLaps = readValues(raceDir, "sprint-fastest-laps.yml")
                 race.warmingUpResults = readValues(raceDir, "warming-up-results.yml")
                 race.startingGridPositions = readValues(raceDir, "starting-grid-positions.yml")
                 race.raceResults = readValues(raceDir, "race-results.yml")
@@ -151,6 +152,8 @@ class F1DBReader(
             driver.totalFastestLaps = 0
             driver.totalSprintRaceStarts = 0
             driver.totalSprintRaceWins = 0
+            driver.totalSprintRaceLaps = 0
+            driver.totalSprintFastestLaps = 0
             driver.totalDriverOfTheDay = 0
             driver.totalGrandSlams = 0
         }
@@ -173,6 +176,8 @@ class F1DBReader(
             constructor.totalFastestLaps = 0
             constructor.totalSprintRaceStarts = 0
             constructor.totalSprintRaceWins = 0
+            constructor.totalSprintRaceLaps = 0
+            constructor.totalSprintFastestLaps = 0
         }
 
         db.engineManufacturers.forEach { engineManufacturer ->
@@ -189,6 +194,8 @@ class F1DBReader(
             engineManufacturer.totalFastestLaps = 0
             engineManufacturer.totalSprintRaceStarts = 0
             engineManufacturer.totalSprintRaceWins = 0
+            engineManufacturer.totalSprintRaceLaps = 0
+            engineManufacturer.totalSprintFastestLaps = 0
         }
 
         db.tyreManufacturers.forEach { tyreManufacturer ->
@@ -202,6 +209,8 @@ class F1DBReader(
             tyreManufacturer.totalFastestLaps = 0
             tyreManufacturer.totalSprintRaceStarts = 0
             tyreManufacturer.totalSprintRaceWins = 0
+            tyreManufacturer.totalSprintRaceLaps = 0
+            tyreManufacturer.totalSprintFastestLaps = 0
         }
 
         db.circuits.forEach { circuit ->
@@ -255,6 +264,8 @@ class F1DBReader(
                             this.totalFastestLaps = 0
                             this.totalSprintRaceStarts = 0
                             this.totalSprintRaceWins = 0
+                            this.totalSprintRaceLaps = 0
+                            this.totalSprintFastestLaps = 0
                         }
                     }
 
@@ -283,6 +294,8 @@ class F1DBReader(
                             this.totalFastestLaps = 0
                             this.totalSprintRaceStarts = 0
                             this.totalSprintRaceWins = 0
+                            this.totalSprintRaceLaps = 0
+                            this.totalSprintFastestLaps = 0
                         }
                     }
 
@@ -307,6 +320,8 @@ class F1DBReader(
                             this.totalFastestLaps = 0
                             this.totalSprintRaceStarts = 0
                             this.totalSprintRaceWins = 0
+                            this.totalSprintRaceLaps = 0
+                            this.totalSprintFastestLaps = 0
                         }
                     }
 
@@ -334,6 +349,8 @@ class F1DBReader(
                             this.totalFastestLaps = 0
                             this.totalSprintRaceStarts = 0
                             this.totalSprintRaceWins = 0
+                            this.totalSprintRaceLaps = 0
+                            this.totalSprintFastestLaps = 0
                             this.totalDriverOfTheDay = 0
                             this.totalGrandSlams = 0
                         }
@@ -495,6 +512,13 @@ class F1DBReader(
                     sprintRaceResult.qualificationPositionNumber = qualificationPositionNumber
                     sprintRaceResult.qualificationPositionText = qualificationPositionText
                     sprintRaceResult.positionsGained = calculatePositionsGained(sprintRaceResult, race.sprintStartingGridPositions)
+                    sprintRaceResult.fastestLap = race.sprintFastestLaps?.any { it.positionNumber == 1 && it.driverNumber == sprintRaceResult.driverNumber && it.driverId == sprintRaceResult.driverId && it.constructorId == sprintRaceResult.constructorId && it.engineManufacturerId == sprintRaceResult.engineManufacturerId && it.tyreManufacturerId == sprintRaceResult.tyreManufacturerId }
+                }
+
+                // Enrich sprint fastest laps.
+
+                race.sprintFastestLaps?.forEachIndexed { index, sprintFastestLap ->
+                    sprintFastestLap.positionDisplayOrder = index + 1
                 }
 
                 // Enrich warming-up results.
@@ -849,6 +873,38 @@ class F1DBReader(
                     }
                 }
 
+
+                race.sprintStartingGridPositions?.forEach { sprintStartingGridPosition ->
+
+                    val driver = db.drivers.first { it.id == sprintStartingGridPosition.driverId }
+                    val constructor = db.constructors.first { it.id == sprintStartingGridPosition.constructorId }
+                    val engineManufacturer = db.engineManufacturers.first { it.id == sprintStartingGridPosition.engineManufacturerId }
+                    val tyreManufacturer = db.tyreManufacturers.first { it.id == sprintStartingGridPosition.tyreManufacturerId }
+
+                    val seasonDriver = season.drivers.first { it.driverId == sprintStartingGridPosition.driverId }
+                    val seasonConstructor = season.constructors.first { it.constructorId == sprintStartingGridPosition.constructorId }
+                    val seasonEngineManufacturer = season.engineManufacturers.first { it.engineManufacturerId == sprintStartingGridPosition.engineManufacturerId }
+                    val seasonTyreManufacturer = season.tyreManufacturers.first { it.tyreManufacturerId == sprintStartingGridPosition.tyreManufacturerId }
+
+                    // Best sprint starting grid position.
+
+                    if (sprintStartingGridPosition.positionNumber != null) {
+                        val positionNumber = sprintStartingGridPosition.positionNumber
+
+                        driver.bestSprintStartingGridPosition = resolveBestPosition(driver.bestSprintStartingGridPosition, positionNumber)
+                        constructor.bestSprintStartingGridPosition = resolveBestPosition(constructor.bestSprintStartingGridPosition, positionNumber)
+                        engineManufacturer.bestSprintStartingGridPosition = resolveBestPosition(engineManufacturer.bestSprintStartingGridPosition, positionNumber)
+                        tyreManufacturer.bestSprintStartingGridPosition = resolveBestPosition(tyreManufacturer.bestSprintStartingGridPosition, positionNumber)
+
+                        seasonDriver.bestSprintStartingGridPosition = resolveBestPosition(seasonDriver.bestSprintStartingGridPosition, positionNumber)
+                        seasonConstructor.bestSprintStartingGridPosition = resolveBestPosition(seasonConstructor.bestSprintStartingGridPosition, positionNumber)
+                        seasonEngineManufacturer.bestSprintStartingGridPosition = resolveBestPosition(seasonEngineManufacturer.bestSprintStartingGridPosition, positionNumber)
+                        seasonTyreManufacturer.bestSprintStartingGridPosition = resolveBestPosition(seasonTyreManufacturer.bestSprintStartingGridPosition, positionNumber)
+                    }
+                }
+
+
+
                 race.sprintRaceResults?.forEach { sprintRaceResult ->
 
                     val driver = db.drivers.first { it.id == sprintRaceResult.driverId }
@@ -925,6 +981,40 @@ class F1DBReader(
                             tyreManufacturer.totalSprintRaceWins++
                             seasonTyreManufacturer.totalSprintRaceWins++
                         }
+                    }
+
+                    // Total race laps.
+
+                    if (sprintRaceResult.laps != null) {
+
+                        driver.totalSprintRaceLaps += sprintRaceResult.laps
+                        seasonDriver.totalSprintRaceLaps += sprintRaceResult.laps
+
+                        if (!sprintRaceResult.sharedCar) {
+
+                            constructor.totalSprintRaceLaps += sprintRaceResult.laps
+                            engineManufacturer.totalSprintRaceLaps += sprintRaceResult.laps
+                            tyreManufacturer.totalSprintRaceLaps += sprintRaceResult.laps
+
+                            seasonConstructor.totalSprintRaceLaps += sprintRaceResult.laps
+                            seasonEngineManufacturer.totalSprintRaceLaps += sprintRaceResult.laps
+                            seasonTyreManufacturer.totalSprintRaceLaps += sprintRaceResult.laps
+                        }
+                    }
+
+                    // Total fastest laps.
+
+                    if (sprintRaceResult.fastestLap == true) {
+
+                        driver.totalSprintFastestLaps++
+                        constructor.totalSprintFastestLaps++
+                        engineManufacturer.totalSprintFastestLaps++
+                        tyreManufacturer.totalSprintFastestLaps++
+
+                        seasonDriver.totalSprintFastestLaps++
+                        seasonConstructor.totalSprintFastestLaps++
+                        seasonEngineManufacturer.totalSprintFastestLaps++
+                        seasonTyreManufacturer.totalSprintFastestLaps++
                     }
                 }
 

@@ -64,6 +64,7 @@ class CsvWriter(
         write("f1db-races-sprint-qualifying-results.csv", db.splitted.raceSprintQualifyingResults)
         write("f1db-races-sprint-starting-grid-positions.csv", db.splitted.raceSprintStartingGridPositions)
         write("f1db-races-sprint-race-results.csv", db.splitted.raceSprintRaceResults)
+        write("f1db-races-sprint-fastest-laps.csv", db.splitted.raceSprintFastestLaps)
         write("f1db-races-warming-up-results.csv", db.splitted.raceWarmingUpResults)
         write("f1db-races-starting-grid-positions.csv", db.splitted.raceStartingGridPositions)
         write("f1db-races-race-results.csv", db.splitted.raceRaceResults)
@@ -94,8 +95,12 @@ class CsvWriter(
 
         // Write the csv file.
 
-        val schemaClass = values[0].javaClass
-        val schema = mapper.schemaFor(schemaClass).withHeader()
-        mapper.writer(schema).writeValue(outputFile, values)
+        if (values.isEmpty()) {
+            outputFile.writeText("")
+        } else {
+            val schemaClass = values[0].javaClass
+            val schema = mapper.schemaFor(schemaClass).withHeader()
+            mapper.writer(schema).writeValue(outputFile, values)
+        }
     }
 }

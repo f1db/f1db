@@ -48,8 +48,12 @@ Release artifacts are available in the following formats:
 - Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
 - Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
 - Added `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
+- Added Sprint race fastest laps data ([#181](https://github.com/f1db/f1db/discussions/181)).
+- Added `sprint_fastest_lap` view to the SQL and SQLite database artifacts.
+- Added `fastest_lap` column to `sprint_race_result` view.
+- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects. 
 
-To accommodate this change the JSON Schema is updated to version `v7.0.0`.
+To accommodate these changes the JSON Schema is updated to version `v7.0.0`.
 
 
 ## F1DB JSON Schema
