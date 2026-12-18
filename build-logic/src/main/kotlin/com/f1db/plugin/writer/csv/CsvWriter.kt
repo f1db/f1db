@@ -95,12 +95,8 @@ class CsvWriter(
 
         // Write the csv file.
 
-        if (values.isEmpty()) {
-            outputFile.writeText("")
-        } else {
-            val schemaClass = values[0].javaClass
-            val schema = mapper.schemaFor(schemaClass).withHeader()
-            mapper.writer(schema).writeValue(outputFile, values)
-        }
+        val schemaClass = values[0].javaClass
+        val schema = mapper.schemaFor(schemaClass).withHeader()
+        mapper.writer(schema).writeValue(outputFile, values)
     }
 }
