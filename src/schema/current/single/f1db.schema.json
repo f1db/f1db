@@ -2805,6 +2805,12 @@
           "multipleOf": 0.01,
           "description": "The points awarded to the driver for the race."
         },
+        "constructorPoints": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "multipleOf": 0.01,
+          "description": "The points awarded to the constructor for the race."
+        },
         "polePosition": {
           "type": ["boolean", "null"],
           "default": "false",
@@ -2877,6 +2883,7 @@
         "intervalMillis",
         "reasonRetired",
         "points",
+        "constructorPoints",
         "polePosition",
         "qualificationPositionNumber",
         "qualificationPositionText",

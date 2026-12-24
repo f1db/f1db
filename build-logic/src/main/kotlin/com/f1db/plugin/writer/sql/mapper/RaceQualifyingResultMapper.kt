@@ -55,6 +55,7 @@ interface RaceQualifyingResultMapper : RecordUnmapper<QualifyingResult, RaceData
     @Mapping(target = "raceIntervalMillis", ignore = true)
     @Mapping(target = "raceReasonRetired", ignore = true)
     @Mapping(target = "racePoints", ignore = true)
+    @Mapping(target = "raceConstructorPoints", ignore = true)
     @Mapping(target = "racePolePosition", ignore = true)
     @Mapping(target = "raceQualificationPositionNumber", ignore = true)
     @Mapping(target = "raceQualificationPositionText", ignore = true)

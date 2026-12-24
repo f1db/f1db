@@ -47,7 +47,6 @@ import com.fasterxml.jackson.module.kotlin.KotlinModule
 import com.fasterxml.jackson.module.kotlin.readValue
 import java.io.File
 import java.io.FileNotFoundException
-import java.time.LocalDate
 import kotlin.math.min
 
 /**
@@ -60,6 +59,10 @@ class F1DBReader(
         private val currentSeason: Int,
         private val currentSeasonFinished: Boolean,
 ) {
+
+    private companion object {
+        const val FIRST_CONSTRUCTORS_CHAMPIONSHIP_YEAR = 1958
+    }
 
     private val mapper = createMapper()
 
@@ -419,12 +422,14 @@ class F1DBReader(
 
             val season = db.seasons.first { it.year == year }
 
-            var driversChampionshipDecider = races.firstOrNull { it.driversChampionshipDecider == true }
-            var constructorsChampionshipDecider = races.firstOrNull { it.constructorsChampionshipDecider == true }
+            val driversChampionshipDecider = races.firstOrNull { it.driversChampionshipDecider == true }
+            val constructorsChampionshipDecider = races.firstOrNull { it.constructorsChampionshipDecider == true }
+
+            // Enrich races.
 
             races.forEach { race ->
 
-                var circuit = db.circuits.firstOrNull { it.id == race.circuitId }
+                val circuit = db.circuits.firstOrNull { it.id == race.circuitId }
 
                 // Enrich circuit name and full name.
 
@@ -505,6 +510,12 @@ class F1DBReader(
                 race.sprintRaceResults?.forEachIndexed { index, sprintRaceResult ->
 
                     sprintRaceResult.positionDisplayOrder = index + 1
+                    sprintRaceResult.points = sprintRaceResult.points ?: 0.toBigDecimal()
+                    sprintRaceResult.constructorPoints = if (year >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_YEAR) {
+                        sprintRaceResult.constructorPoints ?: sprintRaceResult.points
+                    } else {
+                        0.toBigDecimal()
+                    }
 
                     val (qualificationPositionNumber, qualificationPositionText) =
                             resolveQualificationPosition(race, sprintRaceResult, true)
@@ -545,6 +556,12 @@ class F1DBReader(
                 race.raceResults?.forEachIndexed { index, raceResult ->
 
                     raceResult.positionDisplayOrder = index + 1
+                    raceResult.points = raceResult.points ?: 0.toBigDecimal()
+                    raceResult.constructorPoints = if (year >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_YEAR) {
+                        raceResult.constructorPoints ?: raceResult.points
+                    } else {
+                        0.toBigDecimal()
+                    }
 
                     val (qualificationPositionNumber, qualificationPositionText) =
                             resolveQualificationPosition(race, raceResult, false)
@@ -604,21 +621,20 @@ class F1DBReader(
                         val seasonEngineManufacturer = season.engineManufacturers.first { it.engineManufacturerId == raceResult.engineManufacturerId }
 
                         driver.totalPoints += raceResult.points
-
-                        if (year > 1957) {
-                            constructor.totalPoints += raceResult.points
-                            engineManufacturer.totalPoints += raceResult.points
-                        }
-
                         seasonDriver.totalPoints += raceResult.points
-                        seasonConstructor.totalPoints += raceResult.points
-                        seasonEngineManufacturer.totalPoints += raceResult.points
+
+                        if (year >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_YEAR) {
+                            constructor.totalPoints += raceResult.constructorPoints
+                            seasonConstructor.totalPoints += raceResult.constructorPoints
+                            engineManufacturer.totalPoints += raceResult.constructorPoints
+                            seasonEngineManufacturer.totalPoints += raceResult.constructorPoints
+                        }
                     }
                 }
 
                 // Total races held.
 
-                if (race.date.isBefore(LocalDate.now().plusDays(1))) {
+                if (!race.raceResults.isNullOrEmpty()) {
 
                     val grandPrix = db.grandsPrix.first { it.id == race.grandPrixId }
                     val circuit = db.circuits.first { it.id == race.circuitId }
@@ -903,8 +919,6 @@ class F1DBReader(
                     }
                 }
 
-
-
                 race.sprintRaceResults?.forEach { sprintRaceResult ->
 
                     val driver = db.drivers.first { it.id == sprintRaceResult.driverId }
@@ -1024,7 +1038,7 @@ class F1DBReader(
 
                     // Driver standings.
 
-                    race?.driverStandings?.forEach { driverStanding ->
+                    race.driverStandings?.forEach { driverStanding ->
 
                         // Driver standing positions gained.
 
@@ -1046,7 +1060,7 @@ class F1DBReader(
 
                     // Constructor standings.
 
-                    race?.constructorStandings?.forEach { constructorStanding ->
+                    race.constructorStandings?.forEach { constructorStanding ->
 
                         // Constructor standing positions gained.
 

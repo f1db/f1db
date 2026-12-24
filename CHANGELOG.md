@@ -23,7 +23,10 @@
 
 - Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
 - Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
-- Added `circuitName` and `circuitFullName` properties to `Race` object.
+- Added new `circuitName` and `circuitFullName` properties to `Race` object.
+- Added new `sprintFastestLaps` property to `Race` object
+- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+- Added new `constructorPoints` property to `RaceResult` object.
 
 ### `v6.5.0`
 

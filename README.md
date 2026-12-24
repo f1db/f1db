@@ -47,11 +47,12 @@ Release artifacts are available in the following formats:
 - Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
 - Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
 - Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
-- Added `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
-- Added Sprint race fastest laps data ([#181](https://github.com/f1db/f1db/discussions/181)).
-- Added `sprint_fastest_lap` view to the SQL and SQLite database artifacts.
-- Added `fastest_lap` column to `sprint_race_result` view.
-- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects. 
+- Added new `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
+- Added new `sprintFastestLaps` property to `Race` object ([#181](https://github.com/f1db/f1db/discussions/181)).
+- Added new `sprint_fastest_lap` view to the SQL and SQLite database artifacts.
+- Added new `fastest_lap` column to `sprint_race_result` view.
+- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+- Added new `constructorPoints` property to `RaceResult` object.
 
 To accommodate these changes the JSON Schema is updated to version `v7.0.0`.
 
