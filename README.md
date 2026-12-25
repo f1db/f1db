@@ -53,6 +53,10 @@ Release artifacts are available in the following formats:
 - Added new `fastest_lap` column to `sprint_race_result` view.
 - Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
 - Added new `constructorPoints` property to `RaceResult` object.
+- Added new `leadingLaps` and `sprintLeadingLaps` properties to `Race` object ([#182](https://github.com/f1db/f1db/discussions/182)).
+- Added new `leading_lap` and `sprint_leading_lap` views to the SQL and SQLite database artifacts.
+- Added new `lapsLed` property to `RaceResult` object.
+- Added new `totalRaceLapsLed` and `totalSprintRaceLapsLed` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
 
 To accommodate these changes the JSON Schema is updated to version `v7.0.0`.
 

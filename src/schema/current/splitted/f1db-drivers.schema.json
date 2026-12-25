@@ -127,6 +127,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the driver."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the driver."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -169,6 +174,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the driver."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the driver."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -210,6 +220,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPoints",
         "totalChampionshipPoints",
@@ -218,6 +229,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps",
         "totalDriverOfTheDay",
         "totalGrandSlams"
