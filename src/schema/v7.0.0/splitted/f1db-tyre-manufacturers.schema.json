@@ -65,6 +65,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the tyre manufacturer."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the tyre manufacturer."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -100,6 +105,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the tyre manufacturer."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the tyre manufacturer."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -118,6 +128,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPolePositions",
@@ -125,6 +136,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     }

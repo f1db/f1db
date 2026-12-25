@@ -38,7 +38,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+|PL$",
           "description": "The textual representation of the starting grid position, including special statuses."
         },
         "driverNumber": {

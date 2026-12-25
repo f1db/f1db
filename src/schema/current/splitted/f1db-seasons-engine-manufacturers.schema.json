@@ -71,6 +71,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the engine manufacturer during the season."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the engine manufacturer during the season."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -112,6 +117,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the engine manufacturer during the season."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the engine manufacturer during the season."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -131,6 +141,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
@@ -139,6 +150,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     }

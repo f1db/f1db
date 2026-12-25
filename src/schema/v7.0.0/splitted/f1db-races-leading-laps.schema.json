@@ -1,0 +1,96 @@
+{
+  "$id": "https://www.f1db.com/schema/v7.0.0/splitted/f1db-races-leading-laps.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "F1DB",
+  "description": "F1DB Races Leading Laps JSON Schema",
+  "type": "array",
+  "items": {
+    "$ref": "#/definitions/LeadingLap"
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "LeadingLap": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "raceId": {
+          "type": "integer",
+          "description": "The identifier of the race."
+        },
+        "year": {
+          "type": "integer",
+          "description": "The year of the season."
+        },
+        "round": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The round number of the race in the season."
+        },
+        "positionDisplayOrder": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The display order of the leading lap range"
+        },
+        "positionNumber": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The numerical position of the leading lap range."
+        },
+        "positionText": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "The textual representation of the position of the leading lap range, including special statuses."
+        },
+        "driverNumber": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "The car number of the driver."
+        },
+        "driverId": {
+          "type": "string",
+          "description": "The identifier of the driver."
+        },
+        "constructorId": {
+          "type": "string",
+          "description": "The identifier of the constructor."
+        },
+        "engineManufacturerId": {
+          "type": "string",
+          "description": "The identifier of the engine manufacturer."
+        },
+        "tyreManufacturerId": {
+          "type": "string",
+          "description": "The identifier of the tyre manufacturer."
+        },
+        "fromLap": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The first lap led by the driver in this range, inclusive."
+        },
+        "toLap": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The last lap led by the driver in this range, inclusive."
+        },
+        "lapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The number of consecutive laps led by the driver in this range."
+        }
+      },
+      "required": [
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "driverNumber",
+        "driverId",
+        "constructorId",
+        "engineManufacturerId",
+        "tyreManufacturerId",
+        "fromLap",
+        "toLap",
+        "lapsLed"
+      ]
+    }
+  }
+}

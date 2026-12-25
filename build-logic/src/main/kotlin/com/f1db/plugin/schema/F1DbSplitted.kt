@@ -18,6 +18,7 @@ import com.f1db.plugin.schema.mapper.raceConstructorStandingMapper
 import com.f1db.plugin.schema.mapper.raceDriverOfTheDayResultMapper
 import com.f1db.plugin.schema.mapper.raceDriverStandingMapper
 import com.f1db.plugin.schema.mapper.raceFastestLapMapper
+import com.f1db.plugin.schema.mapper.raceLeadingLapMapper
 import com.f1db.plugin.schema.mapper.raceMapper
 import com.f1db.plugin.schema.mapper.racePitStopMapper
 import com.f1db.plugin.schema.mapper.racePracticeResultMapper
@@ -55,6 +56,7 @@ import com.f1db.plugin.schema.splitted.EngineManufacturer
 import com.f1db.plugin.schema.splitted.Entrant
 import com.f1db.plugin.schema.splitted.FastestLap
 import com.f1db.plugin.schema.splitted.GrandPrix
+import com.f1db.plugin.schema.splitted.LeadingLap
 import com.f1db.plugin.schema.splitted.PitStop
 import com.f1db.plugin.schema.splitted.PracticeResult
 import com.f1db.plugin.schema.splitted.QualifyingResult
@@ -336,6 +338,11 @@ class F1DbSplitted(private val db: F1db) {
             .filter { it.sprintFastestLaps != null }
             .flatMap { race -> raceFastestLapMapper.toSplittedFastestLaps(race.sprintFastestLaps, race) }
 
+    val raceSprintLeadingLaps: List<LeadingLap>
+        get() = db.races
+            .filter { it.sprintLeadingLaps != null }
+            .flatMap { race -> raceLeadingLapMapper.toSplittedLeadingLaps(race.sprintLeadingLaps, race) }
+
     val raceWarmingUpResults: List<PracticeResult>
         get() = db.races
                 .filter { it.warmingUpResults != null }
@@ -355,6 +362,11 @@ class F1DbSplitted(private val db: F1db) {
         get() = db.races
                 .filter { it.fastestLaps != null }
                 .flatMap { race -> raceFastestLapMapper.toSplittedFastestLaps(race.fastestLaps, race) }
+
+    val raceLeadingLaps: List<LeadingLap>
+        get() = db.races
+            .filter { it.leadingLaps != null }
+            .flatMap { race -> raceLeadingLapMapper.toSplittedLeadingLaps(race.leadingLaps, race) }
 
     val racePitStops: List<PitStop>
         get() = db.races

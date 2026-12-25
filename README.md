@@ -25,6 +25,7 @@ Whether you are building a custom website, mobile application or just using F1DB
   - starting grid positions
   - race results
   - fastest laps
+  - leading laps
   - pit stops
   - driver of the day results
   - standings
@@ -53,6 +54,10 @@ Release artifacts are available in the following formats:
 - Added new `fastest_lap` column to `sprint_race_result` view.
 - Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
 - Added new `constructorPoints` property to `RaceResult` object.
+- Added new `leadingLaps` and `sprintLeadingLaps` properties to `Race` object ([#182](https://github.com/f1db/f1db/discussions/182)).
+- Added new `leading_lap` and `sprint_leading_lap` views to the SQL and SQLite database artifacts.
+- Added new `lapsLed` property to `RaceResult` object.
+- Added new `totalRaceLapsLed` and `totalSprintRaceLapsLed` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
 
 To accommodate these changes the JSON Schema is updated to version `v7.0.0`.
 
@@ -193,6 +198,7 @@ For a full list of all contributors, see [GitHub Contributors](https://github.co
 - 🍎 [F1nally](https://apps.apple.com/us/app/f1nally/id1618275556) – iOS app to quickly view the F1 schedule and results
 - 📅 [F1-Kalender](https://f1-kalender.nl/) – Dutch website with F1 schedule, iCal feed, weather predictions and results
 - 🌐 [F1·versus](https://f1-versus.com/) – F1 GOAT calculator: build your own formula, see the all-time ranking, share the debate
+- 🌐 [F1 GOAT](https://hound83.github.io/f1-goat/) – Compare Formula 1 drivers across eras using race pace, qualifying and teammate comparisons
 - ⚙️ [F1 GraphQL API](https://f1-graphql.davideladisa.it/) – Historical and real-time Formula 1 data accessible via GraphQL
 - 🌐 [F1 Points Tracker](https://kprinsloo-sports.github.io/f1-points-tracker/) - Driver and constructor points after every Grand Prix
 - 🌐 [F1 Speed](https://f1speed.one/) - F1® fan site, focused on presenting as much data from the beginning to today as possible
