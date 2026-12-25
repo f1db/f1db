@@ -25,6 +25,7 @@ Whether you are building a custom website, mobile application or just using F1DB
   - starting grid positions
   - race results
   - fastest laps
+  - leading laps
   - pit stops
   - driver of the day results
   - standings
