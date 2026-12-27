@@ -117,7 +117,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
-  laps: 83
+  sharedCar: true
+  laps: 43
   time:
   timePenalty:
   gap: "+7 laps"
@@ -132,7 +133,7 @@
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 40
   time:
   timePenalty:
   gap:

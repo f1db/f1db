@@ -103,7 +103,8 @@
   constructorId: ferrari
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
-  laps: 14
+  sharedCar: true
+  laps: 10
   time:
   timePenalty:
   gap:
@@ -118,7 +119,7 @@
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
   sharedCar: true
-  laps:
+  laps: 4
   time:
   timePenalty:
   gap:
@@ -160,7 +161,8 @@
   constructorId: ferrari
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
-  laps: 11
+  sharedCar: true
+  laps: 8
   time:
   timePenalty:
   gap:
@@ -175,7 +177,7 @@
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
   sharedCar: true
-  laps:
+  laps: 3
   time:
   timePenalty:
   gap:

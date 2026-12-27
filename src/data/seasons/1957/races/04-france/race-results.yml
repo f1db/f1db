@@ -88,7 +88,8 @@
   constructorId: cooper
   engineManufacturerId: climax
   tyreManufacturerId: dunlop
-  laps: 68
+  sharedCar: true
+  laps: 30
   time:
   timePenalty:
   gap: "+9 laps"
@@ -103,7 +104,7 @@
   engineManufacturerId: climax
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 38
   time:
   timePenalty:
   gap:

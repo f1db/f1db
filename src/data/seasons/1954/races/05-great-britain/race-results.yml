@@ -270,7 +270,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
-  laps: 44
+  sharedCar: true
+  laps: 42
   time:
   timePenalty:
   gap:
@@ -283,9 +284,9 @@
   driverId: ron-flockhart
   constructorId: maserati
   engineManufacturerId: maserati
-  tyreManufacturerId: dunlop
+  tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 2
   time:
   timePenalty:
   gap:
@@ -299,7 +300,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
-  laps: 40
+  sharedCar: true
+  laps: 30
   time:
   timePenalty:
   gap:
@@ -314,7 +316,7 @@
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 10
   time:
   timePenalty:
   gap:

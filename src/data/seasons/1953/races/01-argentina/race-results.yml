@@ -89,7 +89,8 @@
   constructorId: gordini
   engineManufacturerId: gordini
   tyreManufacturerId: englebert
-  laps: 91
+  sharedCar: true
+  laps: 50
   time:
   timePenalty:
   gap: "+6 laps"
@@ -104,7 +105,7 @@
   engineManufacturerId: gordini
   tyreManufacturerId: englebert
   sharedCar: true
-  laps:
+  laps: 41
   time:
   timePenalty:
   gap:

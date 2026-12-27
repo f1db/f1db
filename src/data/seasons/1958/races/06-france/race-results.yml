@@ -187,7 +187,8 @@
   constructorId: vanwall
   engineManufacturerId: vanwall
   tyreManufacturerId: dunlop
-  laps: 35
+  sharedCar: true
+  laps: 20
   time:
   timePenalty:
   gap:
@@ -202,7 +203,7 @@
   engineManufacturerId: vanwall
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 15
   time:
   timePenalty:
   gap:

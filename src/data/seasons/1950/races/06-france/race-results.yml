@@ -60,7 +60,8 @@
   constructorId: talbot-lago
   engineManufacturerId: talbot-lago
   tyreManufacturerId: dunlop
-  laps: 59
+  sharedCar: true
+  laps: 26
   time:
   timePenalty:
   gap: "+5 laps"
@@ -75,7 +76,7 @@
   engineManufacturerId: talbot-lago
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 33
   time:
   timePenalty:
   gap:
@@ -89,7 +90,8 @@
   constructorId: talbot-lago
   engineManufacturerId: talbot-lago
   tyreManufacturerId: dunlop
-  laps: 56
+  sharedCar: true
+  laps: 14
   time:
   timePenalty:
   gap: "+8 laps"
@@ -104,7 +106,7 @@
   engineManufacturerId: talbot-lago
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 42
   time:
   timePenalty:
   gap:

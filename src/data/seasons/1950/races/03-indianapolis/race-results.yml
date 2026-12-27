@@ -60,7 +60,8 @@
   constructorId: kurtis-kraft
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
-  laps: 136
+  sharedCar: true
+  laps: 82
   time:
   timePenalty:
   gap: "+2 laps"
@@ -75,7 +76,7 @@
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
   sharedCar: true
-  laps:
+  laps: 54
   time:
   timePenalty:
   gap:
@@ -355,7 +356,8 @@
   constructorId: maserati
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
-  laps: 112
+  sharedCar: true
+  laps: 71
   time:
   timePenalty:
   gap:
@@ -370,7 +372,7 @@
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
   sharedCar: true
-  laps:
+  laps: 41
   time:
   timePenalty:
   gap:
@@ -398,7 +400,8 @@
   constructorId: adams
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
-  laps: 108
+  sharedCar: true
+  laps: 105
   time:
   timePenalty:
   gap:
@@ -413,7 +416,7 @@
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
   sharedCar: true
-  laps:
+  laps: 3
   time:
   timePenalty:
   gap:

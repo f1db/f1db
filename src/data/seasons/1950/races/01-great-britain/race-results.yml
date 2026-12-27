@@ -130,7 +130,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: dunlop
-  laps: 64
+  sharedCar: true
+  laps: 45
   time:
   timePenalty:
   gap: "+6 laps"
@@ -145,7 +146,7 @@
   engineManufacturerId: maserati
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 19
   time:
   timePenalty:
   gap:
@@ -285,7 +286,8 @@
   constructorId: era
   engineManufacturerId: era
   tyreManufacturerId: dunlop
-  laps: 5
+  sharedCar: true
+  laps: 2
   time:
   timePenalty:
   gap:
@@ -300,7 +302,7 @@
   engineManufacturerId: era
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 3
   time:
   timePenalty:
   gap:

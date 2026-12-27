@@ -144,7 +144,8 @@
   constructorId: lotus
   engineManufacturerId: climax
   tyreManufacturerId: dunlop
-  laps: 92
+  sharedCar: true
+  laps: 30
   time:
   timePenalty:
   gap: "+8 laps"
@@ -159,7 +160,7 @@
   engineManufacturerId: climax
   tyreManufacturerId: dunlop
   sharedCar: true
-  laps:
+  laps: 62
   time:
   timePenalty:
   gap:

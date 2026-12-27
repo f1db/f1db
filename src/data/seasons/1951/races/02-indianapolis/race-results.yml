@@ -32,7 +32,8 @@
   constructorId: kurtis-kraft
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
-  laps: 200
+  sharedCar: true
+  laps: 100
   time: "4:00:29.440"
   timePenalty:
   gap: "+2:51.390"
@@ -47,7 +48,7 @@
   engineManufacturerId: offenhauser
   tyreManufacturerId: firestone
   sharedCar: true
-  laps:
+  laps: 100
   time:
   timePenalty:
   gap:

@@ -32,7 +32,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
-  laps: 99
+  sharedCar: true
+  laps: 42
   time:
   timePenalty:
   gap: "+1 lap"
@@ -47,7 +48,7 @@
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 57
   time:
   timePenalty:
   gap:
@@ -117,7 +118,8 @@
   constructorId: ferrari
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
-  laps: 86
+  sharedCar: true
+  laps: 50
   time:
   timePenalty:
   gap: "+14 laps"
@@ -132,7 +134,7 @@
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
   sharedCar: true
-  laps:
+  laps: 36
   time:
   timePenalty:
   gap:
@@ -160,7 +162,8 @@
   constructorId: maserati
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
-  laps: 86
+  sharedCar: true
+  laps: 40
   time:
   timePenalty:
   gap:
@@ -175,7 +178,7 @@
   engineManufacturerId: maserati
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 46
   time:
   timePenalty:
   gap:

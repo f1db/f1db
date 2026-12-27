@@ -4,7 +4,8 @@
   constructorId: vanwall
   engineManufacturerId: vanwall
   tyreManufacturerId: pirelli
-  laps: 90
+  sharedCar: true
+  laps: 26
   time: "3:06:37.800"
   timePenalty:
   gap:
@@ -19,7 +20,7 @@
   engineManufacturerId: vanwall
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 64
   time:
   timePenalty:
   gap:
@@ -61,7 +62,8 @@
   constructorId: ferrari
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
-  laps: 88
+  sharedCar: true
+  laps: 85
   time:
   timePenalty:
   gap: "+2 laps"
@@ -76,7 +78,7 @@
   engineManufacturerId: ferrari
   tyreManufacturerId: englebert
   sharedCar: true
-  laps:
+  laps: 3
   time:
   timePenalty:
   gap:
@@ -188,7 +190,8 @@
   constructorId: vanwall
   engineManufacturerId: vanwall
   tyreManufacturerId: pirelli
-  laps: 51
+  sharedCar: true
+  laps: 25
   time:
   timePenalty:
   gap:
@@ -203,7 +206,7 @@
   engineManufacturerId: vanwall
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 26
   time:
   timePenalty:
   gap:

@@ -18,7 +18,8 @@
   constructorId: ferrari
   engineManufacturerId: ferrari
   tyreManufacturerId: pirelli
-  laps: 80
+  sharedCar: true
+  laps: 47
   time: "2:52:36.000"
   timePenalty:
   gap: "+1:18.600"
@@ -33,7 +34,7 @@
   engineManufacturerId: ferrari
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 33
   time:
   timePenalty:
   gap:
@@ -187,7 +188,8 @@
   constructorId: alfa-romeo
   engineManufacturerId: alfa-romeo
   tyreManufacturerId: pirelli
-  laps: 34
+  sharedCar: true
+  laps: 25
   time:
   timePenalty:
   gap:
@@ -202,7 +204,7 @@
   engineManufacturerId: alfa-romeo
   tyreManufacturerId: pirelli
   sharedCar: true
-  laps:
+  laps: 9
   time:
   timePenalty:
   gap:

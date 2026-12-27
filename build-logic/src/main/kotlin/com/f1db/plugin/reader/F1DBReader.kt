@@ -481,7 +481,7 @@ class F1DBReader(
 
                     sprintRaceResult.qualificationPositionNumber = qualificationPositionNumber
                     sprintRaceResult.qualificationPositionText = qualificationPositionText
-                    sprintRaceResult.positionsGained = calculatePositionsGained(sprintRaceResult, race.sprintStartingGridPositions)
+                    sprintRaceResult.positionsGained = calculatePositionsGained(sprintRaceResult, race.sprintStartingGridPositions, race.sprintRaceResults)
                 }
 
                 // Enrich warming-up results.
@@ -515,7 +515,7 @@ class F1DBReader(
                     raceResult.polePosition = resolvePolePosition(race, raceResult)
                     raceResult.qualificationPositionNumber = qualificationPositionNumber
                     raceResult.qualificationPositionText = qualificationPositionText
-                    raceResult.positionsGained = calculatePositionsGained(raceResult, race.startingGridPositions)
+                    raceResult.positionsGained = calculatePositionsGained(raceResult, race.startingGridPositions, race.raceResults)
                     raceResult.pitStops = race.pitStops?.count { it.driverNumber == raceResult.driverNumber && it.driverId == raceResult.driverId && it.constructorId == raceResult.constructorId && it.engineManufacturerId == raceResult.engineManufacturerId && it.tyreManufacturerId == raceResult.tyreManufacturerId }
                     raceResult.fastestLap = race.fastestLaps?.any { it.positionNumber == 1 && it.driverNumber == raceResult.driverNumber && it.driverId == raceResult.driverId && it.constructorId == raceResult.constructorId && it.engineManufacturerId == raceResult.engineManufacturerId && it.tyreManufacturerId == raceResult.tyreManufacturerId }
                     raceResult.driverOfTheDay = race.driverOfTheDayResults?.any { it.positionNumber == 1 && it.driverNumber == raceResult.driverNumber && it.driverId == raceResult.driverId && it.constructorId == raceResult.constructorId && it.engineManufacturerId == raceResult.engineManufacturerId && it.tyreManufacturerId == raceResult.tyreManufacturerId }
@@ -727,7 +727,7 @@ class F1DBReader(
 
                         // Total 1 and 2 finishes.
 
-                        if (!raceResult.sharedCar) {
+                        if (!raceResult.sharedCar || isFirstSharedCarEntry(raceResult, race.raceResults)) {
                             val position2 = race.raceResults.firstOrNull { it.positionNumber == 2 }
                             if (position2 != null && position2.constructorId == constructor.id) {
                                 constructor.total1And2Finishes++
@@ -741,18 +741,14 @@ class F1DBReader(
                     if (raceResult.laps != null) {
 
                         driver.totalRaceLaps += raceResult.laps
+                        constructor.totalRaceLaps += raceResult.laps
+                        engineManufacturer.totalRaceLaps += raceResult.laps
+                        tyreManufacturer.totalRaceLaps += raceResult.laps
+
                         seasonDriver.totalRaceLaps += raceResult.laps
-
-                        if (!raceResult.sharedCar) {
-
-                            constructor.totalRaceLaps += raceResult.laps
-                            engineManufacturer.totalRaceLaps += raceResult.laps
-                            tyreManufacturer.totalRaceLaps += raceResult.laps
-
-                            seasonConstructor.totalRaceLaps += raceResult.laps
-                            seasonEngineManufacturer.totalRaceLaps += raceResult.laps
-                            seasonTyreManufacturer.totalRaceLaps += raceResult.laps
-                        }
+                        seasonConstructor.totalRaceLaps += raceResult.laps
+                        seasonEngineManufacturer.totalRaceLaps += raceResult.laps
+                        seasonTyreManufacturer.totalRaceLaps += raceResult.laps
                     }
 
                     // Total podiums + podium races.
@@ -764,7 +760,7 @@ class F1DBReader(
                             seasonDriver.totalPodiums++
                         }
 
-                        if (!raceResult.sharedCar) {
+                        if (!raceResult.sharedCar || isFirstSharedCarEntry(raceResult, race.raceResults)) {
 
                             constructor.totalPodiums++
                             engineManufacturer.totalPodiums++
@@ -996,7 +992,8 @@ class F1DBReader(
     }
 
     private fun resolveQualificationPosition(race: Race, raceResult: RaceResult, sprint: Boolean): Pair<Int?, String?> {
-        if (raceResult.sharedCar) {
+        val raceResults = if (sprint) race.sprintRaceResults else race.raceResults
+        if (raceResult.sharedCar && !isFirstSharedCarEntry(raceResult, raceResults)) {
             return Pair(null, null)
         }
         return resolveQualificationPosition(
@@ -1049,9 +1046,9 @@ class F1DBReader(
         return Pair(qualificationPositionNumber, qualificationPositionText)
     }
 
-    private fun calculatePositionsGained(raceResult: RaceResult, startingGridPositions: List<StartingGridPosition>): Int? {
+    private fun calculatePositionsGained(raceResult: RaceResult, startingGridPositions: List<StartingGridPosition>, raceResults: List<RaceResult>): Int? {
         var positionsGained: Int? = null
-        if (raceResult.positionNumber != null && !raceResult.sharedCar) {
+        if (raceResult.positionNumber != null && (!raceResult.sharedCar || isFirstSharedCarEntry(raceResult, raceResults))) {
             if (raceResult.gridPositionNumber != null) {
                 positionsGained = raceResult.gridPositionNumber - raceResult.positionNumber
             } else {
@@ -1063,6 +1060,17 @@ class F1DBReader(
             }
         }
         return positionsGained
+    }
+
+    private fun isFirstSharedCarEntry(raceResult: RaceResult, raceResults: List<RaceResult>): Boolean {
+        val index = raceResults.indexOf(raceResult)
+        return !raceResult.sharedCar ||
+                raceResults.take(index).none {
+                    it.driverNumber == raceResult.driverNumber &&
+                    it.constructorId == raceResult.constructorId &&
+                    it.engineManufacturerId == raceResult.engineManufacturerId &&
+                    it.tyreManufacturerId == raceResult.tyreManufacturerId
+                }
     }
 
     private fun <T> addIfAbsent(collection: MutableCollection<T>, element: T): Boolean {
