@@ -72,6 +72,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the driver."
         },
+        "lapsLed": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "description": "The total number of laps led by the driver."
+        },
         "time": {
           "type": ["string", "null"],
           "description": "The race time recorded for the driver."
@@ -189,6 +194,7 @@
         "tyreManufacturerId",
         "sharedCar",
         "laps",
+        "lapsLed",
         "time",
         "timeMillis",
         "timePenalty",

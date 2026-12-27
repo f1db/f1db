@@ -27,6 +27,10 @@
 - Added new `sprintFastestLaps` property to `Race` object
 - Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
 - Added new `constructorPoints` property to `RaceResult` object.
+- Added new `leadingLaps` and `sprintLeadingLaps` properties to `Race` object.
+- Added new `lapsLed` property to `RaceResult` object.
+- Added new `totalRaceLapsLed` and `totalSprintRaceLapsLed` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+
 
 ### `v6.5.0`
 
