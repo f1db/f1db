@@ -36,6 +36,7 @@ val raceQualifyingResultMapper = Mappers.getMapper(RaceQualifyingResultMapper::c
 val raceRaceResultMapper = Mappers.getMapper(RaceRaceResultMapper::class.java)
 val raceStartingGridPositionMapper = Mappers.getMapper(RaceStartingGridPositionMapper::class.java)
 val raceFastestLapMapper = Mappers.getMapper(RaceFastestLapMapper::class.java)
+val raceLeadingLapMapper = Mappers.getMapper(RaceLeadingLapMapper::class.java)
 val racePitStopMapper = Mappers.getMapper(RacePitStopMapper::class.java)
 val raceDriverOfTheDayResultMapper = Mappers.getMapper(RaceDriverOfTheDayResultMapper::class.java)
 val raceDriverStandingMapper = Mappers.getMapper(RaceDriverStandingMapper::class.java)

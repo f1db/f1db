@@ -237,6 +237,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the driver."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the driver."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -278,6 +283,11 @@
           "type": "integer",
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the driver."
+        },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the driver."
         },
         "totalSprintFastestLaps": {
           "type": "integer",
@@ -321,6 +331,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPoints",
         "totalChampionshipPoints",
@@ -329,6 +340,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps",
         "totalDriverOfTheDay",
         "totalGrandSlams"
@@ -440,6 +452,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the constructor."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the constructor."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -487,6 +504,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the constructor."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the constructor."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -510,6 +532,7 @@
         "totalRaceWins",
         "total1And2Finishes",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
@@ -519,6 +542,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -645,6 +669,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the engine manufacturer."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the engine manufacturer."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -692,6 +721,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the engine manufacturer."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the engine manufacturer."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -712,6 +746,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
@@ -721,6 +756,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -825,6 +861,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the tyre manufacturer."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the tyre manufacturer."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -860,6 +901,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the tyre manufacturer."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the tyre manufacturer."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -878,6 +924,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPolePositions",
@@ -885,6 +932,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -1393,6 +1441,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the constructor during the season."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the constructor during the season."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -1434,6 +1487,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the constructor during the season."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the constructor during the season."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -1454,6 +1512,7 @@
         "totalRaceWins",
         "total1And2Finishes",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
@@ -1462,6 +1521,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -1527,6 +1587,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the engine manufacturer during the season."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the engine manufacturer during the season."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -1568,6 +1633,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the engine manufacturer during the season."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the engine manufacturer during the season."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -1587,6 +1657,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
@@ -1595,6 +1666,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -1650,6 +1722,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the tyre manufacturer during the season."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the tyre manufacturer during the season."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -1685,6 +1762,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the tyre manufacturer during the season."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the tyre manufacturer during the season."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -1702,6 +1784,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPolePositions",
@@ -1709,6 +1792,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps"
       ]
     },
@@ -1774,6 +1858,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the driver during the season."
         },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the driver during the season."
+        },
         "totalPodiums": {
           "type": "integer",
           "minimum": 0,
@@ -1810,6 +1899,11 @@
           "minimum": 0,
           "description": "The total number of sprint race laps completed by the driver during the season."
         },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the driver during the season."
+        },
         "totalSprintFastestLaps": {
           "type": "integer",
           "minimum": 0,
@@ -1839,6 +1933,7 @@
         "totalRaceStarts",
         "totalRaceWins",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPoints",
         "totalPolePositions",
@@ -1846,6 +1941,7 @@
         "totalSprintRaceStarts",
         "totalSprintRaceWins",
         "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
         "totalSprintFastestLaps",
         "totalDriverOfTheDay",
         "totalGrandSlams"
@@ -2275,7 +2371,14 @@
           "items": {
             "$ref": "#/definitions/FastestLap"
           },
-          "description": "The fastest laps recorded during the sprint race.."
+          "description": "The fastest laps recorded during the sprint race."
+        },
+        "sprintLeadingLaps": {
+          "type": ["array", "null"],
+          "items": {
+            "$ref": "#/definitions/LeadingLap"
+          },
+          "description": "The consecutive ranges of laps led during the sprint race."
         },
         "warmingUpDate": {
           "type": ["string", "null"],
@@ -2315,7 +2418,14 @@
           "items": {
             "$ref": "#/definitions/FastestLap"
           },
-          "description": "The fastest laps recorded during the race.."
+          "description": "The fastest laps recorded during the race."
+        },
+        "leadingLaps": {
+          "type": ["array", "null"],
+          "items": {
+            "$ref": "#/definitions/LeadingLap"
+          },
+          "description": "The consecutive ranges of laps led during the race."
         },
         "pitStops": {
           "type": ["array", "null"],
@@ -2432,7 +2542,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the driver's position in the practice session, including special statuses."
         },
         "driverNumber": {
@@ -2520,7 +2630,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+|NC|DSQ|EX$",
           "description": "The textual representation of the driver's position in the qualifying session, including special statuses."
         },
         "driverNumber": {
@@ -2638,7 +2748,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+|PL$",
           "description": "The textual representation of the starting grid position, including special statuses."
         },
         "driverNumber": {
@@ -2758,6 +2868,11 @@
           "minimum": 0,
           "description": "The total number of laps completed by the driver."
         },
+        "lapsLed": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "description": "The total number of laps led by the driver."
+        },
         "time": {
           "type": ["string", "null"],
           "description": "The race time recorded for the driver."
@@ -2872,6 +2987,7 @@
         "tyreManufacturerId",
         "sharedCar",
         "laps",
+        "lapsLed",
         "time",
         "timeMillis",
         "timePenalty",
@@ -2912,7 +3028,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the driver's position in the fastest laps, including special statuses."
         },
         "driverNumber": {
@@ -2984,6 +3100,76 @@
         "intervalMillis"
       ]
     },
+    "LeadingLap": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "positionDisplayOrder": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The display order of the leading lap range"
+        },
+        "positionNumber": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The numerical position of the leading lap range."
+        },
+        "positionText": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "The textual representation of the position of the leading lap range, including special statuses."
+        },
+        "driverNumber": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "The car number of the driver."
+        },
+        "driverId": {
+          "type": "string",
+          "description": "The identifier of the driver."
+        },
+        "constructorId": {
+          "type": "string",
+          "description": "The identifier of the constructor."
+        },
+        "engineManufacturerId": {
+          "type": "string",
+          "description": "The identifier of the engine manufacturer."
+        },
+        "tyreManufacturerId": {
+          "type": "string",
+          "description": "The identifier of the tyre manufacturer."
+        },
+        "fromLap": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The first lap led by the driver in this range, inclusive."
+        },
+        "toLap": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The last lap led by the driver in this range, inclusive."
+        },
+        "lapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The number of consecutive laps led by the driver in this range."
+        }
+      },
+      "required": [
+        "positionDisplayOrder",
+        "positionNumber",
+        "positionText",
+        "driverNumber",
+        "driverId",
+        "constructorId",
+        "engineManufacturerId",
+        "tyreManufacturerId",
+        "fromLap",
+        "toLap",
+        "lapsLed"
+      ]
+    },
     "PitStop": {
       "type": "object",
       "additionalProperties": false,
@@ -3000,7 +3186,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the position of the pit stop, including special statuses."
         },
         "driverNumber": {
@@ -3074,7 +3260,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the driver's position in the Driver of the Day vote, including special statuses."
         },
         "driverNumber": {

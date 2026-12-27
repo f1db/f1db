@@ -38,7 +38,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the position of the pit stop, including special statuses."
         },
         "driverNumber": {
