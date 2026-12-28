@@ -218,6 +218,7 @@ For a full list of all contributors, see [GitHub Contributors](https://github.co
 - 🌐 [RaceDataHub](http://www.racedatahub.com/) – Formula 1 results, standings and statistics
 - ⚙️ [RacingHub API](https://racinghub.net/api/v1/docs) – Free & open-source F1 REST API with Python/JS clients and MCP support
 - 🌐 [Scorewit F1](https://www.scorewit.com/f1) – Free daily Formula 1 history trivia with computed driver, constructor, season and circuit reference pages
+- 💻 [Vettel](https://github.com/cebem1nt/vettel) - A CLI tool to get season/race/sprint results, circuit records, season calendar, and other info about Formula 1 
 
 Are you using F1DB? We'd love to feature your project!\
 Please send us a message, create an [issue](https://github.com/f1db/f1db/issues/new), or open a pull request to add it here.
