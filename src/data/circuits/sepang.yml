@@ -1,7 +1,11 @@
 id: sepang
 name: Sepang
-fullName: Sepang International Circuit
+fullName: Petronas Sepang International Circuit
 previousNames:
+  - name: Sepang
+    fullName: Sepang International Circuit
+    yearFrom: 2014
+    yearTo: 2023
 type: RACE
 direction: CLOCKWISE
 placeName: Sepang

@@ -14,5 +14,5 @@ interface RaceMapper {
 
     fun toSplittedRace(race: Race): SplittedRace
 
-    fun toSplittedRaces(race: List<Race>): List<SplittedRace>
+    fun toSplittedRaces(races: List<Race>): List<SplittedRace>
 }

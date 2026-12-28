@@ -1,5 +1,5 @@
 {
-  "$id": "https://www.f1db.com/schema/v6.5.0/splitted/f1db-races-pit-stops.schema.json",
+  "$id": "https://www.f1db.com/schema/v7.0.0/splitted/f1db-races-pit-stops.schema.json",
   "$schema": "http://json-schema.org/draft-07/schema",
   "title": "F1DB",
   "description": "F1DB Races Pit Stops JSON Schema",
@@ -38,7 +38,7 @@
         },
         "positionText": {
           "type": "string",
-          "pattern": "^[0-9]+|DNP|DNPQ|DNQ|DNS|DNF|NC|DSQ|EX|PL$",
+          "pattern": "^[0-9]+$",
           "description": "The textual representation of the position of the pit stop, including special statuses."
         },
         "driverNumber": {

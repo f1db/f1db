@@ -1,8 +1,11 @@
 id: jerez
 name: Jerez
-fullName: Circuito de Jerez
+fullName: Circuito de Jerez-Ángel Nieto
 previousNames:
-  - Circuito Permanente de Jerez
+  - name: Jerez
+    fullName: Circuito de Jerez
+    yearFrom: 1985
+    yearTo: 2017
 type: RACE
 direction: CLOCKWISE
 placeName: Jerez de la Frontera

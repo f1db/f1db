@@ -2,8 +2,14 @@ id: mosport
 name: Mosport
 fullName: Canadian Tire Motorsport Park
 previousNames:
-  - Mosport Park
-  - Mosport International Raceway
+  - name: Mosport
+    fullName: Mosport Park
+    yearFrom: 1961
+    yearTo: 1996
+  - name: Mosport
+    fullName: Mosport International Raceway
+    yearFrom: 1997
+    yearTo: 2011
 type: RACE
 direction: CLOCKWISE
 placeName: Bowmanville

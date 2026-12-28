@@ -2,7 +2,10 @@ id: montreal
 name: Gilles Villeneuve
 fullName: Circuit Gilles Villeneuve
 previousNames:
-  - Île Notre-Dame Circuit
+  - name: Île Notre-Dame
+    fullName: Île Notre-Dame Circuit
+    yearFrom: 1978
+    yearTo: 1981
 type: STREET
 direction: CLOCKWISE
 placeName: Montreal

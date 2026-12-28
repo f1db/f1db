@@ -2,8 +2,10 @@ id: jarama
 name: Jarama
 fullName: Circuito de Madrid Jarama - RACE
 previousNames:
-  - Circuito Permanente del Jarama
-  - Circuito del Jarama
+  - name: Jarama
+    fullName: Circuito del Jarama
+    yearFrom: 1967
+    yearTo: 2021
 type: RACE
 direction: CLOCKWISE
 placeName: Madrid

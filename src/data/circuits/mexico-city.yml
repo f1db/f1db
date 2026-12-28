@@ -2,7 +2,14 @@ id: mexico-city
 name: Hermanos Rodríguez
 fullName: Autódromo Hermanos Rodríguez
 previousNames:
-  - Autódromo Magdalena Mixhuca
+  - name: Magdalena Mixhuca
+    fullName: Autódromo Magdalena Mixhuca
+    yearFrom: 1959
+    yearTo: 1969
+  - name: Ricardo Rodríguez
+    fullName: Autódromo Ricardo Rodríguez
+    yearFrom: 1970
+    yearTo: 1972
 type: RACE
 direction: CLOCKWISE
 placeName: Mexico City

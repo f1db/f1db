@@ -17,6 +17,7 @@ fun getAllTables(): List<TableImpl<*>> {
         TYRE_MANUFACTURER,
         ENTRANT,
         CIRCUIT,
+        CIRCUIT_PREVIOUS_NAME,
         CIRCUIT_LAYOUT,
         GRAND_PRIX,
         SEASON,
@@ -52,10 +53,13 @@ fun getAllViews(): List<TableImpl<*>> {
         SPRINT_QUALIFYING_RESULT,
         SPRINT_STARTING_GRID_POSITION,
         SPRINT_RACE_RESULT,
+        SPRINT_FASTEST_LAP,
+        SPRINT_LEADING_LAP,
         WARMING_UP_RESULT,
         STARTING_GRID_POSITION,
         RACE_RESULT,
         FASTEST_LAP,
+        LEADING_LAP,
         PIT_STOP,
         DRIVER_OF_THE_DAY_RESULT
     )

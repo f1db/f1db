@@ -4,6 +4,7 @@
 
 | Version                | Schema Version                                                                                                                                                                                                                     |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `>=` `v2027.0.0`       | [`f1db.schema.json v7.0.0`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/v7.0.0/single/f1db.schema.json), [`f1db-*.schema.json v7.0.0 splitted`](https://github.com/f1db/f1db/tree/main/src/schema/v7.0.0/splitted) |
 | `>=` `v2026.8.2`       | [`f1db.schema.json v6.5.0`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/v6.5.0/single/f1db.schema.json), [`f1db-*.schema.json v6.5.0 splitted`](https://github.com/f1db/f1db/tree/main/src/schema/v6.5.0/splitted) |
 | `>=` `v2026.0.1`       | [`f1db.schema.json v6.4.0`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/v6.4.0/single/f1db.schema.json), [`f1db-*.schema.json v6.4.0 splitted`](https://github.com/f1db/f1db/tree/main/src/schema/v6.4.0/splitted) |
 | `>=` `v2026.0.0.beta2` | [`f1db.schema.json v6.3.0`](https://raw.githubusercontent.com/f1db/f1db/main/src/schema/v6.3.0/single/f1db.schema.json), [`f1db-*.schema.json v6.3.0 splitted`](https://github.com/f1db/f1db/tree/main/src/schema/v6.3.0/splitted) |
@@ -17,6 +18,19 @@
 
 
 ### Changelog
+
+### `v7.0.0`
+
+- Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
+- Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
+- Added new `circuitName` and `circuitFullName` properties to `Race` object.
+- Added new `sprintFastestLaps` property to `Race` object
+- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+- Added new `constructorPoints` property to `RaceResult` object.
+- Added new `leadingLaps` and `sprintLeadingLaps` properties to `Race` object.
+- Added new `lapsLed` property to `RaceResult` object.
+- Added new `totalRaceLapsLed` and `totalSprintRaceLapsLed` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+
 
 ### `v6.5.0`
 

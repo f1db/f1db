@@ -7,6 +7,7 @@ import com.f1db.plugin.writer.sql.Tables.*
 import com.f1db.plugin.writer.sql.mapper.chassisMapper
 import com.f1db.plugin.writer.sql.mapper.circuitLayoutMapper
 import com.f1db.plugin.writer.sql.mapper.circuitMapper
+import com.f1db.plugin.writer.sql.mapper.circuitPreviousNameMapper
 import com.f1db.plugin.writer.sql.mapper.constructorChronologyMapper
 import com.f1db.plugin.writer.sql.mapper.constructorMapper
 import com.f1db.plugin.writer.sql.mapper.continentMapper
@@ -21,6 +22,7 @@ import com.f1db.plugin.writer.sql.mapper.raceConstructorStandingMapper
 import com.f1db.plugin.writer.sql.mapper.raceDriverOfTheDayResultMapper
 import com.f1db.plugin.writer.sql.mapper.raceDriverStandingMapper
 import com.f1db.plugin.writer.sql.mapper.raceFastestLapMapper
+import com.f1db.plugin.writer.sql.mapper.raceLeadingLapMapper
 import com.f1db.plugin.writer.sql.mapper.raceMapper
 import com.f1db.plugin.writer.sql.mapper.racePitStopMapper
 import com.f1db.plugin.writer.sql.mapper.racePracticeResultMapper
@@ -110,6 +112,7 @@ class SqliteDatabaseWriter(
             batchInsert(ctx, TYRE_MANUFACTURER, tyreManufacturerMapper.unmap(db.splitted.tyreManufacturers))
             batchInsert(ctx, ENTRANT, entrantMapper.unmap(db.splitted.entrants))
             batchInsert(ctx, CIRCUIT, circuitMapper.unmap(db.splitted.circuits))
+            batchInsert(ctx, CIRCUIT_PREVIOUS_NAME, circuitPreviousNameMapper.unmap(db.splitted.circuitPreviousNames))
             batchInsert(ctx, CIRCUIT_LAYOUT, circuitLayoutMapper.unmap(db.splitted.circuitLayouts))
             batchInsert(ctx, GRAND_PRIX, grandPrixMapper.unmap(db.splitted.grandsPrix))
             batchInsert(ctx, SEASON, seasonMapper.unmap(db.splitted.seasons))
@@ -137,10 +140,13 @@ class SqliteDatabaseWriter(
             batchInsert(ctx, RACE_DATA, raceQualifyingResultMapper.unmap(db.splitted.raceSprintQualifyingResults, RaceDataType.SPRINT_QUALIFYING_RESULT))
             batchInsert(ctx, RACE_DATA, raceStartingGridPositionMapper.unmap(db.splitted.raceSprintStartingGridPositions, RaceDataType.SPRINT_STARTING_GRID_POSITION))
             batchInsert(ctx, RACE_DATA, raceRaceResultMapper.unmap(db.splitted.raceSprintRaceResults, RaceDataType.SPRINT_RACE_RESULT))
+            batchInsert(ctx, RACE_DATA, raceFastestLapMapper.unmap(db.splitted.raceSprintFastestLaps, RaceDataType.SPRINT_FASTEST_LAP))
+            batchInsert(ctx, RACE_DATA, raceLeadingLapMapper.unmap(db.splitted.raceSprintLeadingLaps, RaceDataType.SPRINT_LEADING_LAP))
             batchInsert(ctx, RACE_DATA, racePracticeResultMapper.unmap(db.splitted.raceWarmingUpResults, RaceDataType.WARMING_UP_RESULT))
             batchInsert(ctx, RACE_DATA, raceStartingGridPositionMapper.unmap(db.splitted.raceStartingGridPositions, RaceDataType.STARTING_GRID_POSITION))
             batchInsert(ctx, RACE_DATA, raceRaceResultMapper.unmap(db.splitted.raceRaceResults, RaceDataType.RACE_RESULT))
             batchInsert(ctx, RACE_DATA, raceFastestLapMapper.unmap(db.splitted.raceFastestLaps, RaceDataType.FASTEST_LAP))
+            batchInsert(ctx, RACE_DATA, raceLeadingLapMapper.unmap(db.splitted.raceLeadingLaps, RaceDataType.LEADING_LAP))
             batchInsert(ctx, RACE_DATA, racePitStopMapper.unmap(db.splitted.racePitStops, RaceDataType.PIT_STOP))
             batchInsert(ctx, RACE_DATA, raceDriverOfTheDayResultMapper.unmap(db.splitted.raceDriverOfTheDayResults, RaceDataType.DRIVER_OF_THE_DAY_RESULT))
             batchInsert(ctx, RACE_DRIVER_STANDING, raceDriverStandingMapper.unmap(db.splitted.raceDriverStandings))

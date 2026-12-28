@@ -3,6 +3,7 @@ package com.f1db.plugin.schema
 import com.f1db.plugin.schema.mapper.chassisMapper
 import com.f1db.plugin.schema.mapper.circuitLayoutMapper
 import com.f1db.plugin.schema.mapper.circuitMapper
+import com.f1db.plugin.schema.mapper.circuitPreviousNameMapper
 import com.f1db.plugin.schema.mapper.constructorChronologyMapper
 import com.f1db.plugin.schema.mapper.constructorMapper
 import com.f1db.plugin.schema.mapper.continentMapper
@@ -17,6 +18,7 @@ import com.f1db.plugin.schema.mapper.raceConstructorStandingMapper
 import com.f1db.plugin.schema.mapper.raceDriverOfTheDayResultMapper
 import com.f1db.plugin.schema.mapper.raceDriverStandingMapper
 import com.f1db.plugin.schema.mapper.raceFastestLapMapper
+import com.f1db.plugin.schema.mapper.raceLeadingLapMapper
 import com.f1db.plugin.schema.mapper.raceMapper
 import com.f1db.plugin.schema.mapper.racePitStopMapper
 import com.f1db.plugin.schema.mapper.racePracticeResultMapper
@@ -41,6 +43,7 @@ import com.f1db.plugin.schema.single.F1db
 import com.f1db.plugin.schema.splitted.Chassis
 import com.f1db.plugin.schema.splitted.Circuit
 import com.f1db.plugin.schema.splitted.CircuitLayout
+import com.f1db.plugin.schema.splitted.CircuitPreviousName
 import com.f1db.plugin.schema.splitted.Constructor
 import com.f1db.plugin.schema.splitted.ConstructorChronology
 import com.f1db.plugin.schema.splitted.Continent
@@ -53,6 +56,7 @@ import com.f1db.plugin.schema.splitted.EngineManufacturer
 import com.f1db.plugin.schema.splitted.Entrant
 import com.f1db.plugin.schema.splitted.FastestLap
 import com.f1db.plugin.schema.splitted.GrandPrix
+import com.f1db.plugin.schema.splitted.LeadingLap
 import com.f1db.plugin.schema.splitted.PitStop
 import com.f1db.plugin.schema.splitted.PracticeResult
 import com.f1db.plugin.schema.splitted.QualifyingResult
@@ -116,6 +120,11 @@ class F1DbSplitted(private val db: F1db) {
 
     val circuits: List<Circuit>
         get() = circuitMapper.toSplittedCircuits(db.circuits)
+
+    val circuitPreviousNames: List<CircuitPreviousName>
+        get() = db.circuits
+                .filter { it.previousNames != null }
+                .flatMap { circuit -> circuitPreviousNameMapper.toSplittedCircuitPreviousNames(circuit.previousNames, circuit) }
 
     val circuitLayouts: List<CircuitLayout>
         get() = db.circuits
@@ -324,6 +333,16 @@ class F1DbSplitted(private val db: F1db) {
                 .filter { it.sprintRaceResults != null }
                 .flatMap { race -> raceRaceResultMapper.toSplittedRaceResults(race.sprintRaceResults, race) }
 
+    val raceSprintFastestLaps: List<FastestLap>
+        get() = db.races
+            .filter { it.sprintFastestLaps != null }
+            .flatMap { race -> raceFastestLapMapper.toSplittedFastestLaps(race.sprintFastestLaps, race) }
+
+    val raceSprintLeadingLaps: List<LeadingLap>
+        get() = db.races
+            .filter { it.sprintLeadingLaps != null }
+            .flatMap { race -> raceLeadingLapMapper.toSplittedLeadingLaps(race.sprintLeadingLaps, race) }
+
     val raceWarmingUpResults: List<PracticeResult>
         get() = db.races
                 .filter { it.warmingUpResults != null }
@@ -343,6 +362,11 @@ class F1DbSplitted(private val db: F1db) {
         get() = db.races
                 .filter { it.fastestLaps != null }
                 .flatMap { race -> raceFastestLapMapper.toSplittedFastestLaps(race.fastestLaps, race) }
+
+    val raceLeadingLaps: List<LeadingLap>
+        get() = db.races
+            .filter { it.leadingLaps != null }
+            .flatMap { race -> raceLeadingLapMapper.toSplittedLeadingLaps(race.leadingLaps, race) }
 
     val racePitStops: List<PitStop>
         get() = db.races

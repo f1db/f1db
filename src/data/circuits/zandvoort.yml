@@ -1,8 +1,27 @@
 id: zandvoort
 name: Zandvoort
-fullName: Circuit Zandvoort
+fullName: MASCOT Circuit Zandvoort
 previousNames:
-  - Circuit Park Zandvoort
+  - name: Zandvoort
+    fullName: Circuit van Zandvoort
+    yearFrom: 1948
+    yearTo: 1988
+  - name: Zandvoort
+    fullName: Circuit Park Zandvoort
+    yearFrom: 1989
+    yearTo: 2016
+  - name: Zandvoort
+    fullName: Circuit Zandvoort
+    yearFrom: 2017
+    yearTo: 2019
+  - name: Zandvoort
+    fullName: CM.com Circuit Zandvoort
+    yearFrom: 2020
+    yearTo: 2023
+  - name: Zandvoort
+    fullName: Circuit Zandvoort
+    yearFrom: 2024
+    yearTo: 2024
 type: RACE
 direction: CLOCKWISE
 placeName: Zandvoort

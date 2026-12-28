@@ -2,7 +2,10 @@ id: catalunya
 name: Catalunya
 fullName: Circuit de Barcelona-Catalunya
 previousNames:
-  - Circuit de Catalunya
+  - name: Catalunya
+    fullName: Circuit de Catalunya
+    yearFrom: 1991
+    yearTo: 2013
 type: RACE
 direction: CLOCKWISE
 placeName: Montmeló

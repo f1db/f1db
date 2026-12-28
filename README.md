@@ -25,6 +25,7 @@ Whether you are building a custom website, mobile application or just using F1DB
   - starting grid positions
   - race results
   - fastest laps
+  - leading laps
   - pit stops
   - driver of the day results
   - standings
@@ -45,6 +46,20 @@ Release artifacts are available in the following formats:
 
 - Switched from `.zip` to (npm-compatible) `.tgz` release artifacts and removed Smile artifacts ([#167](https://github.com/f1db/f1db/discussions/167)).
 - Added `*_normalized` columns for case- and accent-insensitive filtering and sorting in the SQL and SQLite database artifacts ([#171](https://github.com/f1db/f1db/discussions/171)).
+- Added new `CircuitPreviousName` object including `name`, `fullName`, `yearFrom` and `yearTo` properties.
+- Changed `previousNames` property of `Circuit` object to be an array of `CircuitPreviousName` objects instead of strings.
+- Added new `circuitName` and `circuitFullName` properties to `Race` object ([#162](https://github.com/f1db/f1db/discussions/162)).
+- Added new `sprintFastestLaps` property to `Race` object ([#181](https://github.com/f1db/f1db/discussions/181)).
+- Added new `sprint_fastest_lap` view to the SQL and SQLite database artifacts.
+- Added new `fastest_lap` column to `sprint_race_result` view.
+- Added new `bestSprintStartingGridPosition`, `totalSprintRaceLaps` and `totalSprintFastestLaps` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+- Added new `constructorPoints` property to `RaceResult` object.
+- Added new `leadingLaps` and `sprintLeadingLaps` properties to `Race` object ([#182](https://github.com/f1db/f1db/discussions/182)).
+- Added new `leading_lap` and `sprint_leading_lap` views to the SQL and SQLite database artifacts.
+- Added new `lapsLed` property to `RaceResult` object.
+- Added new `totalRaceLapsLed` and `totalSprintRaceLapsLed` properties to `Driver`, `SeasonDriver`, `Constructor`, `SeasonConstructor`, `EngineManufacturer`, `SeasonEngineManufacturer`, `TyreManufacturer` and `SeasonTyreManufacturer` objects.
+
+To accommodate these changes the JSON Schema is updated to version `v7.0.0`.
 
 
 ## F1DB JSON Schema
@@ -80,7 +95,7 @@ Releases are versioned using a "customized" [CalVer] versioning scheme:
 
 which uses the following conventions:
 
-- **YYYY** – Full year of the season – `2026`, ..
+- **YYYY** – Full year of the season – `2027`, ..
 - **RR** – Round number within the season – `0`, `1`, `2`, .., `10`, `11`, ..
 - **MICRO** – Patch version – `0`, `1`, `2`, ..
 - **MODIFIER** – An optional text tag like `dev`, `alpha`, `beta`, `rc`, ..
@@ -89,14 +104,14 @@ Note this is basically the `YYYY.MINOR.MICRO(-MODIFIER)` pattern where `MINOR` i
 
 Examples:
 
-- **2026.0.0** – Pre-season release before the 1<sup>st</sup> race round of the 2026 season.
-- **2026.0.1** – First pre-season patch release before the 1<sup>st</sup> race round of the 2026 season.
-- **2026.1.0** – Final release after the 1<sup>st</sup> race round of the 2026 season.
-- **2026.2.0** – Final release after the 2<sup>nd</sup> race round of the 2026 season.
-- **2026.2.1** – First patch release after the 2<sup>nd</sup> race round of the 2026 season.
-- **2026.2.2** – Second patch release after the 2<sup>nd</sup> race round of the 2026 season.
+- **2027.0.0** – Pre-season release before the 1<sup>st</sup> race round of the 2026 season.
+- **2027.0.1** – First pre-season patch release before the 1<sup>st</sup> race round of the 2026 season.
+- **2027.1.0** – Final release after the 1<sup>st</sup> race round of the 2026 season.
+- **2027.2.0** – Final release after the 2<sup>nd</sup> race round of the 2026 season.
+- **2027.2.1** – First patch release after the 2<sup>nd</sup> race round of the 2026 season.
+- **2027.2.2** – Second patch release after the 2<sup>nd</sup> race round of the 2026 season.
 
-As you can see we use a special **RR** `00` for pre-season releases.
+As you can see we use a special **RR** `0` for pre-season releases.
 
 
 ## Circuit SVG Assets

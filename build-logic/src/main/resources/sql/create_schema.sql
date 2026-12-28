@@ -54,12 +54,14 @@ CREATE TABLE "driver"
 , "best_championship_position" INTEGER
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_championship_wins" INTEGER NOT NULL
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
 , "total_championship_points" DECIMAL(8,2) NOT NULL
@@ -67,6 +69,9 @@ CREATE TABLE "driver"
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , "total_driver_of_the_day" INTEGER NOT NULL
 , "total_grand_slams" INTEGER NOT NULL
 , CONSTRAINT "drvr_pk" PRIMARY KEY ("id")
@@ -119,6 +124,7 @@ CREATE TABLE "constructor"
 , "best_championship_position" INTEGER
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_championship_wins" INTEGER NOT NULL
 , "total_race_entries" INTEGER NOT NULL
@@ -126,6 +132,7 @@ CREATE TABLE "constructor"
 , "total_race_wins" INTEGER NOT NULL
 , "total_1_and_2_finishes" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
@@ -134,6 +141,9 @@ CREATE TABLE "constructor"
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "cnst_pk" PRIMARY KEY ("id")
 , CONSTRAINT "cnst_country_id_fk" FOREIGN KEY ("country_id") REFERENCES "country" ("id")
 );
@@ -185,12 +195,14 @@ CREATE TABLE "engine_manufacturer"
 , "best_championship_position" INTEGER
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_championship_wins" INTEGER NOT NULL
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
@@ -199,6 +211,9 @@ CREATE TABLE "engine_manufacturer"
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "enmf_pk" PRIMARY KEY ("id")
 , CONSTRAINT "enmf_country_id_fk" FOREIGN KEY ("country_id") REFERENCES "country" ("id")
 );
@@ -237,17 +252,22 @@ CREATE TABLE "tyre_manufacturer"
 , "country_id" VARCHAR(100) NOT NULL
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_pole_positions" INTEGER NOT NULL
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "tymf_pk" PRIMARY KEY ("id")
 , CONSTRAINT "tymf_country_id_fk" FOREIGN KEY ("country_id") REFERENCES "country" ("id")
 );
@@ -272,8 +292,6 @@ CREATE TABLE "circuit"
 , "name_normalized" VARCHAR(100) NOT NULL
 , "full_name" VARCHAR(100) NOT NULL
 , "full_name_normalized" VARCHAR(100) NOT NULL
-, "previous_names" VARCHAR(255)
-, "previous_names_normalized" VARCHAR(255)
 , "type" VARCHAR(6) NOT NULL
 , "direction" VARCHAR(14) NOT NULL
 , "place_name" VARCHAR(100) NOT NULL
@@ -297,6 +315,23 @@ CREATE INDEX "crct_direction_idx" ON "circuit" ("direction");
 CREATE INDEX "crct_place_name_idx" ON "circuit" ("place_name");
 CREATE INDEX "crct_place_name_normalized_idx" ON "circuit" ("place_name_normalized");
 CREATE INDEX "crct_country_id_idx" ON "circuit" ("country_id");
+
+CREATE TABLE "circuit_previous_name"
+( "circuit_id" VARCHAR(100) NOT NULL
+, "position_display_order" INTEGER NOT NULL
+, "name" VARCHAR(100) NOT NULL
+, "name_normalized" VARCHAR(100) NOT NULL
+, "full_name" VARCHAR(100) NOT NULL
+, "full_name_normalized" VARCHAR(100) NOT NULL
+, "year_from" INTEGER NOT NULL
+, "year_to" INTEGER NOT NULL
+, CONSTRAINT "ctpn" PRIMARY KEY ("circuit_id", "position_display_order")
+, CONSTRAINT "ctpn_circuit_id_year_from_uk" UNIQUE ("circuit_id", "year_from")
+, CONSTRAINT "ctpn_circuit_id_fk" FOREIGN KEY ("circuit_id") REFERENCES "circuit" ("id")
+);
+
+CREATE INDEX "ctpn_position_display_order_idx" ON "circuit_previous_name" ("position_display_order");
+CREATE INDEX "ctpn_circuit_id_idx" ON "circuit_previous_name" ("circuit_id");
 
 CREATE TABLE "circuit_layout"
 ( "id" VARCHAR(100) NOT NULL
@@ -460,12 +495,14 @@ CREATE TABLE "season_constructor"
 , "position_text" VARCHAR(4)
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_1_and_2_finishes" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
@@ -473,6 +510,9 @@ CREATE TABLE "season_constructor"
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "sscn_pk" PRIMARY KEY ("year", "constructor_id")
 , CONSTRAINT "sscn_year_fk" FOREIGN KEY ("year") REFERENCES "season" ("year")
 , CONSTRAINT "sscn_constructor_id_fk" FOREIGN KEY ("constructor_id") REFERENCES "constructor" ("id")
@@ -488,11 +528,13 @@ CREATE TABLE "season_engine_manufacturer"
 , "position_text" VARCHAR(4)
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
@@ -500,6 +542,9 @@ CREATE TABLE "season_engine_manufacturer"
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "ssem_pk" PRIMARY KEY ("year", "engine_manufacturer_id")
 , CONSTRAINT "ssem_year_fk" FOREIGN KEY ("year") REFERENCES "season" ("year")
 , CONSTRAINT "ssem_engine_manufacturer_id_fk" FOREIGN KEY ("engine_manufacturer_id") REFERENCES "engine_manufacturer" ("id")
@@ -513,17 +558,22 @@ CREATE TABLE "season_tyre_manufacturer"
 , "tyre_manufacturer_id" VARCHAR(100) NOT NULL
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_podium_races" INTEGER NOT NULL
 , "total_pole_positions" INTEGER NOT NULL
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , CONSTRAINT "sstm_pk" PRIMARY KEY ("year", "tyre_manufacturer_id")
 , CONSTRAINT "sstm_year_fk" FOREIGN KEY ("year") REFERENCES "season" ("year")
 , CONSTRAINT "sstm_tyre_manufacturer_id_fk" FOREIGN KEY ("tyre_manufacturer_id") REFERENCES "tyre_manufacturer" ("id")
@@ -539,17 +589,22 @@ CREATE TABLE "season_driver"
 , "position_text" VARCHAR(4)
 , "best_starting_grid_position" INTEGER
 , "best_race_result" INTEGER
+, "best_sprint_starting_grid_position" INTEGER
 , "best_sprint_race_result" INTEGER
 , "total_race_entries" INTEGER NOT NULL
 , "total_race_starts" INTEGER NOT NULL
 , "total_race_wins" INTEGER NOT NULL
 , "total_race_laps" INTEGER NOT NULL
+, "total_race_laps_led" INTEGER NOT NULL
 , "total_podiums" INTEGER NOT NULL
 , "total_points" DECIMAL(8,2) NOT NULL
 , "total_pole_positions" INTEGER NOT NULL
 , "total_fastest_laps" INTEGER NOT NULL
 , "total_sprint_race_starts" INTEGER NOT NULL
 , "total_sprint_race_wins" INTEGER NOT NULL
+, "total_sprint_race_laps" INTEGER NOT NULL
+, "total_sprint_race_laps_led" INTEGER NOT NULL
+, "total_sprint_fastest_laps" INTEGER NOT NULL
 , "total_driver_of_the_day" INTEGER NOT NULL
 , "total_grand_slams" INTEGER NOT NULL
 , CONSTRAINT "ssdr_pk" PRIMARY KEY ("year", "driver_id")
@@ -614,6 +669,10 @@ CREATE TABLE "race"
 , "sprint_qualifying_format" VARCHAR(20)
 , "circuit_id" VARCHAR(100) NOT NULL
 , "circuit_layout_id" VARCHAR(100) NOT NULL
+, "circuit_name" VARCHAR(100) NOT NULL
+, "circuit_name_normalized" VARCHAR(100) NOT NULL
+, "circuit_full_name" VARCHAR(100) NOT NULL
+, "circuit_full_name_normalized" VARCHAR(100) NOT NULL
 , "circuit_type" VARCHAR(6) NOT NULL
 , "direction" VARCHAR(14) NOT NULL
 , "course_length" DECIMAL(6,3) NOT NULL
@@ -667,6 +726,10 @@ CREATE INDEX "race_official_name_normalized_idx" ON "race" ("official_name_norma
 CREATE INDEX "race_qualifying_format_idx" ON "race" ("qualifying_format");
 CREATE INDEX "race_sprint_qualifying_format_idx" ON "race" ("sprint_qualifying_format");
 CREATE INDEX "race_circuit_id_idx" ON "race" ("circuit_id");
+CREATE INDEX "race_circuit_name_idx" ON "race" ("circuit_name");
+CREATE INDEX "race_circuit_name_normalized_idx" ON "race" ("circuit_name_normalized");
+CREATE INDEX "race_circuit_full_name_idx" ON "race" ("circuit_full_name");
+CREATE INDEX "race_circuit_full_name_normalized_idx" ON "race" ("circuit_full_name_normalized");
 CREATE INDEX "race_circuit_layout_id_idx" ON "race" ("circuit_layout_id");
 CREATE INDEX "race_circuit_type_idx" ON "race" ("circuit_type");
 CREATE INDEX "race_direction_idx" ON "race" ("direction");
@@ -710,6 +773,7 @@ CREATE TABLE "race_data"
 , "starting_grid_position_time_millis" INTEGER
 , "race_shared_car" BOOLEAN
 , "race_laps" INTEGER
+, "race_laps_led" INTEGER
 , "race_time" VARCHAR(20)
 , "race_time_millis" INTEGER
 , "race_time_penalty" VARCHAR(20)
@@ -721,6 +785,7 @@ CREATE TABLE "race_data"
 , "race_interval_millis" INTEGER
 , "race_reason_retired" VARCHAR(100)
 , "race_points" DECIMAL(8,2)
+, "race_constructor_points" DECIMAL(8,2)
 , "race_pole_position" BOOLEAN
 , "race_qualification_position_number" INTEGER
 , "race_qualification_position_text" VARCHAR(4)
@@ -738,6 +803,9 @@ CREATE TABLE "race_data"
 , "fastest_lap_gap_millis" INTEGER
 , "fastest_lap_interval" VARCHAR(20)
 , "fastest_lap_interval_millis" INTEGER
+, "leading_lap_from_lap" INTEGER
+, "leading_lap_to_lap" INTEGER
+, "leading_lap_laps_led" INTEGER
 , "pit_stop_stop" INTEGER
 , "pit_stop_lap" INTEGER
 , "pit_stop_time" VARCHAR(20)
@@ -1027,6 +1095,7 @@ SELECT   "race_data"."race_id"
 ,        "race_data"."engine_manufacturer_id"
 ,        "race_data"."tyre_manufacturer_id"
 ,        "race_data"."race_laps" AS "laps"
+,        "race_data"."race_laps_led" AS "laps_led"
 ,        "race_data"."race_time" AS "time"
 ,        "race_data"."race_time_millis" AS "time_millis"
 ,        "race_data"."race_time_penalty" AS "time_penalty"
@@ -1038,13 +1107,51 @@ SELECT   "race_data"."race_id"
 ,        "race_data"."race_interval_millis" AS "interval_millis"
 ,        "race_data"."race_reason_retired" AS "reason_retired"
 ,        "race_data"."race_points" AS "points"
+,        "race_data"."race_constructor_points" AS "constructor_points"
 ,        "race_data"."race_qualification_position_number" AS "qualification_position_number"
 ,        "race_data"."race_qualification_position_text" AS "qualification_position_text"
 ,        "race_data"."race_grid_position_number" AS "grid_position_number"
 ,        "race_data"."race_grid_position_text" AS "grid_position_text"
 ,        "race_data"."race_positions_gained" AS "positions_gained"
+,        "race_data"."race_fastest_lap" AS "fastest_lap"
 FROM     "race_data"
 WHERE    "race_data"."type" = 'SPRINT_RACE_RESULT';
+
+CREATE VIEW "sprint_fastest_lap" AS
+SELECT   "race_data"."race_id"
+,        "race_data"."position_display_order"
+,        "race_data"."position_number"
+,        "race_data"."position_text"
+,        "race_data"."driver_number"
+,        "race_data"."driver_id"
+,        "race_data"."constructor_id"
+,        "race_data"."engine_manufacturer_id"
+,        "race_data"."tyre_manufacturer_id"
+,        "race_data"."fastest_lap_lap" AS "lap"
+,        "race_data"."fastest_lap_time" AS "time"
+,        "race_data"."fastest_lap_time_millis" AS "time_millis"
+,        "race_data"."fastest_lap_gap" AS "gap"
+,        "race_data"."fastest_lap_gap_millis" AS "gap_millis"
+,        "race_data"."fastest_lap_interval" AS "interval"
+,        "race_data"."fastest_lap_interval_millis" AS "interval_millis"
+FROM     "race_data"
+WHERE    "race_data"."type" = 'SPRINT_FASTEST_LAP';
+
+CREATE VIEW "sprint_leading_lap" AS
+SELECT   "race_data"."race_id"
+,        "race_data"."position_display_order"
+,        "race_data"."position_number"
+,        "race_data"."position_text"
+,        "race_data"."driver_number"
+,        "race_data"."driver_id"
+,        "race_data"."constructor_id"
+,        "race_data"."engine_manufacturer_id"
+,        "race_data"."tyre_manufacturer_id"
+,        "race_data"."leading_lap_from_lap" AS "from_lap"
+,        "race_data"."leading_lap_to_lap" AS "to_lap"
+,        "race_data"."leading_lap_laps_led" AS "laps_led"
+FROM     "race_data"
+WHERE    "race_data"."type" = 'SPRINT_LEADING_LAP';
 
 CREATE VIEW "warming_up_result" AS
 SELECT   "race_data"."race_id"
@@ -1097,6 +1204,7 @@ SELECT   "race_data"."race_id"
 ,        "race_data"."tyre_manufacturer_id"
 ,        "race_data"."race_shared_car" AS "shared_car"
 ,        "race_data"."race_laps" AS "laps"
+,        "race_data"."race_laps_led" AS "laps_led"
 ,        "race_data"."race_time" AS "time"
 ,        "race_data"."race_time_millis" AS "time_millis"
 ,        "race_data"."race_time_penalty" AS "time_penalty"
@@ -1108,6 +1216,7 @@ SELECT   "race_data"."race_id"
 ,        "race_data"."race_interval_millis" AS "interval_millis"
 ,        "race_data"."race_reason_retired" AS "reason_retired"
 ,        "race_data"."race_points" AS "points"
+,        "race_data"."race_constructor_points" AS "constructor_points"
 ,        "race_data"."race_pole_position" AS "pole_position"
 ,        "race_data"."race_qualification_position_number" AS "qualification_position_number"
 ,        "race_data"."race_qualification_position_text" AS "qualification_position_text"
@@ -1140,6 +1249,22 @@ SELECT   "race_data"."race_id"
 ,        "race_data"."fastest_lap_interval_millis" AS "interval_millis"
 FROM     "race_data"
 WHERE    "race_data"."type" = 'FASTEST_LAP';
+
+CREATE VIEW "leading_lap" AS
+SELECT   "race_data"."race_id"
+,        "race_data"."position_display_order"
+,        "race_data"."position_number"
+,        "race_data"."position_text"
+,        "race_data"."driver_number"
+,        "race_data"."driver_id"
+,        "race_data"."constructor_id"
+,        "race_data"."engine_manufacturer_id"
+,        "race_data"."tyre_manufacturer_id"
+,        "race_data"."leading_lap_from_lap" AS "from_lap"
+,        "race_data"."leading_lap_to_lap" AS "to_lap"
+,        "race_data"."leading_lap_laps_led" AS "laps_led"
+FROM     "race_data"
+WHERE    "race_data"."type" = 'LEADING_LAP';
 
 CREATE VIEW "pit_stop" AS
 SELECT   "race_data"."race_id"

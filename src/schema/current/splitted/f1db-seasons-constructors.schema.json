@@ -1,5 +1,5 @@
 {
-  "$id": "https://www.f1db.com/schema/v6.5.0/splitted/f1db-seasons-constructors.schema.json",
+  "$id": "https://www.f1db.com/schema/v7.0.0/splitted/f1db-seasons-constructors.schema.json",
   "$schema": "http://json-schema.org/draft-07/schema",
   "title": "F1DB",
   "description": "F1DB Seasons Constructors JSON Schema",
@@ -41,6 +41,11 @@
           "minimum": 1,
           "description": "The best finishing position achieved by the constructor during the season."
         },
+        "bestSprintStartingGridPosition": {
+          "type": ["integer", "null"],
+          "minimum": 1,
+          "description": "The best sprint race starting grid position achieved by the constructor during the season."
+        },
         "bestSprintRaceResult": {
           "type": ["integer", "null"],
           "minimum": 1,
@@ -70,6 +75,11 @@
           "type": "integer",
           "minimum": 0,
           "description": "The total number of laps completed by the constructor during the season."
+        },
+        "totalRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of laps led by the constructor during the season."
         },
         "totalPodiums": {
           "type": "integer",
@@ -106,6 +116,21 @@
           "type": "integer",
           "minimum": 0,
           "description": "The total number of sprint races won by the constructor during the season."
+        },
+        "totalSprintRaceLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps completed by the constructor during the season."
+        },
+        "totalSprintRaceLapsLed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint race laps led by the constructor during the season."
+        },
+        "totalSprintFastestLaps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The total number of sprint fastest laps set by the constructor during the season."
         }
       },
       "required": [
@@ -115,19 +140,24 @@
         "positionText",
         "bestStartingGridPosition",
         "bestRaceResult",
+        "bestSprintStartingGridPosition",
         "bestSprintRaceResult",
         "totalRaceEntries",
         "totalRaceStarts",
         "totalRaceWins",
         "total1And2Finishes",
         "totalRaceLaps",
+        "totalRaceLapsLed",
         "totalPodiums",
         "totalPodiumRaces",
         "totalPoints",
         "totalPolePositions",
         "totalFastestLaps",
         "totalSprintRaceStarts",
-        "totalSprintRaceWins"
+        "totalSprintRaceWins",
+        "totalSprintRaceLaps",
+        "totalSprintRaceLapsLed",
+        "totalSprintFastestLaps"
       ]
     }
   }
